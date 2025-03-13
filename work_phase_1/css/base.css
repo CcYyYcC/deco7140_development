@@ -1,10 +1,23 @@
+/* colour */
+:root {
+    --color-primary: #999ac6;  
+    --color-secondary: #0b3954;  
+    --color-dark: #798071;  
+    --color-bright: #FF5A5F;
+    --color-light: #FFF9EC;
+    --color-background: #FCFAFA;
+
+
+
+}
+
 /* global style */
 body {
     background-color: var(--color-background);
     color: var (--color-dark);
     font-family: "Urbanist", sans-serif;
 }
-/*typography*/
+
 h1 {
     font-size: 4rem; /* 64px */
     color: #999ac6; /* primary color */

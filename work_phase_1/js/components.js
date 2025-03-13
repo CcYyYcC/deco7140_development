@@ -3,12 +3,14 @@
  * Keep track of external modules being used
  * */
 import { logMessage } from "./modules/logging.js";
+import { fetchTemperature } from "./modules/temperature.js";
 
 /**
  * CONSTANTS
  * Define values that don't change e.g. page titles, URLs, etc.
  * */
 const PAGE_NAME = "components.js";
+
 /**
  * VARIABLES
  * Define values that will change e.g. user inputs, counters, etc.
@@ -27,4 +29,5 @@ let message = "Page has fully loaded";
 //when the page fully loads
 window.addEventListener("load", () => {
     logMessage(PAGE_NAME, message);
+    fetchTemperature();
 });
