@@ -14,7 +14,7 @@
 /* global style */
 body {
     background-color: var(--color-background);
-    color: var (--color-dark);
+    color: (var(--color-dark));
     font-family: "Urbanist", sans-serif;
 }
 
