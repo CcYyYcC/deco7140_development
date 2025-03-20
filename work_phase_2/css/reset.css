@@ -1,0 +1,83 @@
+/* CSS Reset */
+
+/* Remove default margin, padding, and border */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* Reset font styles */
+body, button, input, textarea, select {
+    font-family: inherit;
+    font-size: 100%;
+    font-weight: normal;
+    line-height: 1;
+    color: inherit;
+}
+
+/* Remove list styles */
+ul, ol {
+    list-style: none;
+}
+
+/* Reset heading and paragraph styles */
+h1, h2, h3, h4, h5, h6, p {
+    font-size: 100%;
+    font-weight: normal;
+}
+
+/* Remove default styles from links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Remove table spacing */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Remove button default styles */
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Remove outline on focus for accessibility, but allow for custom focus styles */
+*:focus {
+    outline: none;
+}
+
+/* Remove default appearance on form elements */
+input, button, textarea, select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: none;
+    border-radius: 0;
+}
+
+/* Reset animations and transitions */
+* {
+    animation: none !important;
+    transition: none !important;
+}
+
+/* Ensure images and media are responsive */
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Set a base style for HTML and Body */
+html, body {
+    height: 100%;
+    width: 100%;
+    background: #fff;
+    color: #000;
+}

@@ -1,0 +1,14 @@
+/*Layout*/
+
+.container {
+    height: 100vh;
+    width: 80vm;
+    margin: 0 auto;
+    background-color: #45e20b;
+}
+/*Larger screems(e.r., tables or desktop*/
+@media (min-width: 768px) {
+    .container {
+        width: 60vw;
+    }
+}
