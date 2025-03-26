@@ -42,3 +42,121 @@
 .interactive-highlight:active::after {
     opacity: 1;
 }
+
+/**/
+/* Style of valuebox */
+.value-box {
+    background-color: var(--background-color); /* White background */
+    color: black; /* High contrast for readability */
+    padding: 20px; /* Adequate padding for spacing */
+    border-radius: 10px; /* Rounded corners for a softer appearance */
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    text-align: center; /* Center align text */
+    max-width: 1200px; /* Prevent excessive width */
+    margin: 20px auto; /* Center horizontally */
+    border-left: 6px solid var(--accent-color); /* Red left border for emphasis */
+    font-size: 1.1rem; /* Slightly larger font for readability */
+    font-weight: 400;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation */
+}
+
+/* Hover effect (Modified: No background color change) */
+.value-box:hover {
+    transform: translateY(-5px); /* Slight lift on hover */
+    box-shadow: 4px 6px 15px rgba(0, 0, 0, 0.2); /* Stronger shadow for emphasis */
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .value-box {
+        max-width: 100%; /* Adjust width for smaller screens */
+        padding: 15px;
+        font-size: 1rem;
+    }
+}
+
+/* Flip Cards - Client Needs analysis*/
+/* Mobile-First Grid (Default: 1 Column) */
+.flip-card-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: Single column */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* 3 columns on larger screens */
+@media (min-width: 768px) {
+    .flip-card-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/*Flip Card Base Styles */
+.flip-card {
+    width: 100%;
+    height: 180px;
+    perspective: 1000px; /* Adds depth to make the flip look 3D */
+    cursor: pointer; /* Adds indication of interactivity */
+    outline: none; /* Removes default focus outline */
+}
+
+/* Flip Card Inner - the rotating part of the card */
+.flip-card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d; /* creates a 3D space */
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Front & Back Common Styles */
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex; /* we are using flex inside our cards */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* set the colour for the front */
+.flip-card-front {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* set the colour for the back */
+.flip-card-back {
+    background: var(--secondary-color);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+/* Flip Card Inner */
+.flip-card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Flip Animation (Desktop Hover) */
+@media (hover: hover) {
+    .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+}
+
+/* Mobile-Friendly Flip (Focus & Tap) */
+.flip-card:focus .flip-card-inner,
+.flip-card:active .flip-card-inner {
+    transform: rotateY(180deg);
+}
