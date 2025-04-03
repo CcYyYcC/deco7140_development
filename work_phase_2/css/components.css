@@ -227,6 +227,12 @@
     }
 }
 
+/*margin helper*/
+.p-x-3 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
 /* 采访模块容器 */
 .interview {
     background: white;
@@ -354,3 +360,4 @@
         left: -2.5rem;
     }
 }
+
