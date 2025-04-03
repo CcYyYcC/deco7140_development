@@ -226,3 +226,131 @@
         padding: 0 15px;
     }
 }
+
+/* 采访模块容器 */
+.interview {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 800px;
+}
+
+/* 用户身份标识 */
+.user.name { /* 注意HTML中class="user name"需改为user-name */
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin: 0 0 1.5rem;
+    position: relative;
+    padding-bottom: 0.8rem;
+}
+
+.user.name::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+}
+
+/* 初始描述段落 */
+.initial-prompt {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--text-color);
+    margin-bottom: 1.8rem;
+    opacity: 0.9;
+}
+
+/* 需求列表样式 */
+.interview ul {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 2.5rem;
+}
+
+.interview li {
+    padding: 0.8rem 1rem;
+    margin: 0.6rem 0;
+    background: var(--background-color);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 4px;
+    transition: transform 0.2s ease;
+}
+
+.interview li:hover {
+    transform: translateX(5px);
+}
+
+/* 问题样式 */
+.question {
+    color: var(--accent-color);
+    font-size: 1.2rem;
+    margin: 2rem 0 1rem;
+    padding: 0.8rem 1.2rem;
+    background: linear-gradient(
+        to right,
+        rgba(231,76,60,0.1) 0%,
+        rgba(231,76,60,0.05) 100%
+    );
+    border-radius: 6px;
+    position: relative;
+}
+
+.question::before {
+    content: "Q";
+    position: absolute;
+    left: -1.8rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--accent-color);
+    color: white;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+/* 回答样式 */
+.response {
+    padding: 1.2rem 1.5rem;
+    margin: 1rem 0 2rem;
+    border-left: 3px solid var(--secondary-color);
+    background: rgba(52,152,219,0.03);
+    border-radius: 4px;
+    line-height: 1.7;
+}
+
+.response p {
+    margin: 0.8rem 0;
+    color: var(--text-color);
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+    .interview {
+        padding: 1.5rem;
+        margin: 1rem;
+        border-radius: 8px;
+    }
+    
+    .user.name {
+        font-size: 1.5rem;
+        padding-bottom: 0.6rem;
+    }
+    
+    .question {
+        font-size: 1.1rem;
+        margin-left: 2rem;
+    }
+    
+    .question::before {
+        left: -2.5rem;
+    }
+}

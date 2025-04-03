@@ -1,4 +1,3 @@
-
 /*Urbanist: CSS class for a variable style*/
 .oswald-custom {
     font-family: "Oswald", sans-serif;
@@ -6,7 +5,6 @@
     font-weight: 400;
     font-style: normal;
 }
-
 
 /* CSS Variables to Define Colour Scheme */
 :root {
@@ -17,46 +15,21 @@
     --background-color: #f5f5f5; /* Light Grey */
 }
 
-
-
-
 body {
     font-family: "Oswald", sans-serif;
+    min-height: 100vh;
     color: var(--text-color); /* color applies to text */
     background-color: var(--background-color);
+    
 }
 
-/* Typography (Using Golden Ratio) */
-h1 {
-    font-size: 4.2rem; /* 2.6 x 1.618 rounded */
-    color: var(--primary-color);
+/* 修复全局背景 */
+html {
+    height: 100%; /* 关键属性 */
+    background: #f5f5f5; /* 设置全局背景 */
 }
 
-h2 {
-    font-size: 3rem; /* 48px */
-}
-h3 {
-    font-size: 1.5rem; /* 24px */
-}
-h4 {
-    font-size: 1rem; /* 32px */
+/* bold */
+.bold {
     font-weight: bold;
-    color: var(--secondary-color); /* secondary color */
-}
-h5 {
-    font-size: 0.75rem; /* 12px */
-    font-weight: bold;
-    color: var(--secondary-color); /* secondary color */
-}
-p {
-    font-size: 1rem; /* 16px */
-}
-/*line height*/
-h1,
-h2,
-h3,
-h4,
-h5,
-p {
-    line-height: 1.5;
 }
