@@ -1,9 +1,13 @@
-
 /* INTERACTIVE HIGHLIGHTING */
 /* Base Highlight Style */
 .interactive-highlight {
     position: relative; /* Allows for positioning of extra elements (e.g., tooltip numbers) */
-    background-color: rgba(255, 215, 0, 0.3); /* Light yellow highlight with 30% transparency */
+    background-color: rgba(
+        255,
+        215,
+        0,
+        0.3
+    ); /* Light yellow highlight with 30% transparency */
     cursor: pointer; /* Changes cursor to indicate interactivity */
     padding: 2px 5px; /* Adds small space inside the highlight for better readability */
     border-radius: 5px; /* Rounds the corners slightly for a softer look */
@@ -46,7 +50,7 @@
 /**/
 /* Style of valuebox */
 .value-box {
-    background-color: var(--background-color); /* White background */
+    background-color: white; /* White background */
     color: black; /* High contrast for readability */
     padding: 20px; /* Adequate padding for spacing */
     border-radius: 10px; /* Rounded corners for a softer appearance */
@@ -110,7 +114,8 @@
 }
 
 /* Front & Back Common Styles */
-.flip-card-front, .flip-card-back {
+.flip-card-front,
+.flip-card-back {
     position: absolute;
     width: 100%;
     height: 100%;
@@ -123,7 +128,7 @@
     border-radius: 10px;
     padding: 10px;
     font-size: 1rem;
-    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
 }
 
 /* set the colour for the front */
@@ -145,7 +150,7 @@
     height: 100%;
     position: relative;
     transform-style: preserve-3d;
-    transition: transform 0.5s ease-in-out;
+    transition: transform 0.5s ease-in-out !important;
 }
 
 /* Flip Animation (Desktop Hover) */
@@ -160,7 +165,6 @@
 .flip-card:active .flip-card-inner {
     transform: rotateY(180deg);
 }
-
 
 /* NAVBAR */
 .navbar {
@@ -237,14 +241,15 @@
 .interview {
     background: white;
     border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
     padding: 2rem;
     margin: 2rem auto;
     max-width: 800px;
 }
 
 /* 用户身份标识 */
-.user.name { /* 注意HTML中class="user name"需改为user-name */
+.user.name {
+    /* 注意HTML中class="user name"需改为user-name */
     color: var(--primary-color);
     font-size: 1.8rem;
     margin: 0 0 1.5rem;
@@ -299,8 +304,8 @@
     padding: 0.8rem 1.2rem;
     background: linear-gradient(
         to right,
-        rgba(231,76,60,0.1) 0%,
-        rgba(231,76,60,0.05) 100%
+        rgba(231, 76, 60, 0.1) 0%,
+        rgba(231, 76, 60, 0.05) 100%
     );
     border-radius: 6px;
     position: relative;
@@ -328,7 +333,7 @@
     padding: 1.2rem 1.5rem;
     margin: 1rem 0 2rem;
     border-left: 3px solid var(--secondary-color);
-    background: rgba(52,152,219,0.03);
+    background: rgba(52, 152, 219, 0.03);
     border-radius: 4px;
     line-height: 1.7;
 }
@@ -345,19 +350,124 @@
         margin: 1rem;
         border-radius: 8px;
     }
-    
+
     .user.name {
         font-size: 1.5rem;
         padding-bottom: 0.6rem;
     }
-    
+
     .question {
         font-size: 1.1rem;
         margin-left: 2rem;
     }
-    
+
     .question::before {
         left: -2.5rem;
     }
 }
 
+/*  通用样式  */
+.analysis-card {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/*  数据列表  */
+.data-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.data-list li {
+    padding: 0.8rem 1rem;
+    margin: 0.6rem 0;
+    background: var(--background-color);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 4px;
+}
+
+/*  危害列表  */
+.harm-list {
+    padding-left: 1.5rem;
+}
+
+.harm-item {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #fff5f5;
+    border-radius: 4px;
+}
+
+/*  解决方案区块  */
+.solution-group {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.strategy-list {
+    padding-left: 1.5rem;
+    list-style-type: square;
+}
+
+/*  引用区块  */
+.response {
+    padding: 1.2rem;
+    margin: 1rem 0;
+    background: rgba(52, 152, 219, 0.05);
+    border-left: 3px solid var(--secondary-color);
+    border-radius: 4px;
+}
+
+/*  tension  */
+.tension-card {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* introduce */
+.introduce {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/*  移动端适配  */
+@media (max-width: 768px) {
+    .container {
+        width: 90vw;
+        padding: 1rem;
+    }
+
+    .analysis-card {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+
+    .data-list li {
+        padding: 0.6rem;
+        font-size: 0.9rem;
+    }
+}
+
+
+/* ai reflection */
+.ai-refection {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}

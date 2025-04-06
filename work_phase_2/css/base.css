@@ -25,8 +25,8 @@ body {
 
 /* 修复全局背景 */
 html {
-    height: 100%; /* 关键属性 */
-    background: #f5f5f5; /* 设置全局背景 */
+    height: 100%; 
+    background: #f5f5f5; 
 }
 
 /* bold */

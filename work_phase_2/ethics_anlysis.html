@@ -54,14 +54,296 @@
                 <!-- add links  -->
             </ul>
         </nav>
-        <header>
-            <h1>Ethics anlysis</h1>
-        </header>
-        <section>
-            <h2></h2>
-            <p>
+        <!-- Main Content Container -->
+        <div class="container">
+            <header>
+                <h1>Ethics Anlysis</h1>
+            </header>
+
+            <section class="ethics anlysis">
+                <article class="analysis-card">
+                    <div class="initial-prompt">
+                        <!-- Background -->
+                        <h2>Overview</h2>
+                        <p>
+                            As part of this project, we have been asked to
+                            integrate a third-party newsletter subscription
+                            plug-in sponsored by a funding partner. This plug-in
+                            collects a wide range of user data, including highly
+                            sensitive information. According to the ACS Code of
+                            Ethics and Code of Professional Conduct, it is our
+                            responsibility to evaluate this request through the
+                            lens of professional ethics, public interest, and
+                            user well-being.
+                        </p>
+                    </div>
+                </article>
+                <article class="analysis-card">
+                    <!-- a third-party plug-in -->
+                    <h2>Newsletter Subscription Plug-in</h2>
+                    <p>
+                        When subscribing, users will be asked to fill out the
+                        following information:
+                    </p>
+                    <ul class="data-list">
+                        <li>Full name</li>
+                        <li>Email address</li>
+                        <li>Occupation</li>
+                        <li>Annual income</li>
+                        <li>Household size</li>
+                        <li>Sexual orientation</li>
+                        <li>Gender</li>
+                        <li>Spending habits</li>
+                        <li>The type of phone they currently use</li>
+                        <li>Monthly spending on dining out/takeaway food</li>
+                        <li>
+                            The number of credit cards they have and the credit
+                            limit on each card
+                        </li>
+                    </ul>
+                    <p>
+                        The funder said this information will help them better
+                        understand the site's audience for reporting and to
+                        tailor future resources.
+                    </p>
+                </article>
+                <!-- Harms -->
+                <article class="analysis-card">
+                    <h2>Identified Potential Harms</h2>
+                    <ul class="harm-list">
+                        <li class="harm-item">
+                            <strong>Invasion of privacy:</strong> Unexpected
+                            collection of data like sexual orientation or income
+                            may breach user expectations.The plug-in collects
+                            sensitive data like sexual orientation, income, and
+                            credit card details—far beyond what users expect for
+                            a simple newsletter sign-up.This may violate privacy
+                            expectations and ethical standards of informed
+                            consent.
+                        </li>
+
+                        <li class="harm-item">
+                            <strong>Loss of user trust:</strong> Unexpected
+                            personal questions may make users feel uncomfortable
+                            or misled.User trust in the site may decrease,
+                            leading to a drop in users and negative feedback.
+                        </li>
+                        <li class="harm-item">
+                            <strong>Discrimination risk:</strong> Collected data
+                            could be used to segment users unfairly, resulting
+                            in biased treatment.This could unintentionally lead
+                            to social bias or inequality.
+                        </li>
+                        <li class="harm-item">
+                            <strong>Psychological harm:</strong> Intrusive
+                            questions may cause anxiety or discomfort,
+                            especially around identity and financial
+                            status.Emotional distress can occur when users are
+                            pushed to share sensitive details.
+                        </li>
+                        <li class="harm-item">
+                            <strong>Data breach risk:</strong> Collecting large
+                            amounts of sensitive data increases the damage if
+                            the system is hacked.This creates serious risks for
+                            user safety and project liability.
+                        </li>
+                    </ul>
+                </article>
                 
-            </p>
-        </section>
+                <!-- Solutions -->
+                <article class="solution-group">
+                    <h2>ACS Values and Principles</h2>
+                    
+                    <!-- 隐私与公共利益 -->
+                    <h6>1. Privacy & Public Interest</h6>
+                    <p class="principle">
+                        <strong>Principle:</strong> Respect individuals' rights
+                        to privacy and collect only what is necessary for public
+                        benefit.
+                    </p>
+
+                    <div class="strategy">
+                        <h4>Strategy:</h4>
+                        <ul class="strategy-list">
+                            <li>
+                                Only require name and email for newsletter
+                                sign-up by default.
+                            </li>
+                            <li>
+                                Clearly label all sensitive fields (e.g. sexual
+                                orientation, income, spending) as optional.
+                            </li>
+                            <li>
+                                Provide short explanations beside each sensitive
+                                question, stating why it's asked and how it
+                                benefits users or the community.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="response">
+                        <h4>Example:</h4>
+                        <blockquote>
+                            "Optional - Helps us tailor content to different
+                            income levels. You can skip this."
+                        </blockquote>
+                    </div>
+
+                    <!-- 诚实与透明 -->
+
+                    <h6>2. Honesty & Transparency</h6>
+                    <p class="principle">
+                        <strong>Principle:</strong> Be honest about how user
+                        data is handled and let users make informed choices.
+                    </p>
+
+                    <div class="strategy">
+                        <h4>Strategy:</h4>
+                        <ul class="strategy-list">
+                            <li>
+                                Include a clear, accessible privacy policy next
+                                to the form.
+                            </li>
+                            <li>
+                                Use plain language to explain data usage (e.g.,
+                                “Your data may be used for resource
+                                personalization and reporting to our sponsor.”).
+                            </li>
+                            <li>
+                                Add a summary statement or checklist before
+                                submission.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="response">
+                        <h4>Example:</h4>
+                        <blockquote>
+                            "By subscribing, you agree to receive updates and
+                            allow us to analyze anonymous trends. You can opt
+                            out anytime."
+                        </blockquote>
+                    </div>
+
+                    <!-- 尊严与心理安全 -->
+
+                    <h6>3. Dignity & Psychological Safety</h6>
+                    <p class="principle">
+                        <strong>Principle:</strong> Respect user comfort,
+                        autonomy, and emotional wellbeing.
+                    </p>
+
+                    <div class="strategy">
+                        <h4>Strategy:</h4>
+                        <ul class="strategy-list">
+                            <li>
+                                Avoid making sensitive fields feel mandatory.
+                            </li>
+                            <li>
+                                Group sensitive questions under a collapsible
+                                section (e.g., “Tell us more about yourself --
+                                optional”)
+                            </li>
+                            <li>
+                                Allow users to skip questions without penalty.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="response">
+                        <h4>Example:</h4>
+                        <blockquote>
+                            If a user skips "sexual orientation", the form
+                            proceeds without error.
+                        </blockquote>
+                    </div>
+
+                    <!-- 安全与保护 -->
+
+                    <h6>4. Security & Protection</h6>
+                    <p class="principle">
+                        <strong>Principle:</strong> Safeguard all collected data
+                        to prevent harm from misuse or breaches.
+                    </p>
+
+                    <div class="strategy">
+                        <h4>Strategy:</h4>
+                        <ul class="strategy-list">
+                            <li>
+                                Ensure submissions are encrypted (HTTPS & secure
+                                APIs).
+                            </li>
+                            <li>Restrict access to sensitive data.</li>
+                            <li>
+                                Request data protection agreements from third
+                                parties.
+                            </li>
+                            <li>Regularly audit data handling processes.</li>
+                        </ul>
+                    </div>
+
+                    <div class="response">
+                        <h4>Example:</h4>
+                        <blockquote>
+                            "We comply with GDPR and only access anonymized data
+                            for reporting."
+                        </blockquote>
+                    </div>
+                </article>
+
+                <!-- Navigating Tensions -->
+                <article class="tension-card">
+                    <h2>Managing Tensions with the Client</h2>
+                    <div class="tension-item">
+                        
+                        <h6>
+                            Conflict between Data Demand and Privacy Protection
+                        </h6>
+                        <p>
+                            Sponsors want to collect as much user data as
+                            possible (such as income, sexual orientation, etc.)
+                            to better optimize reports and resource
+                            customization. However, this may violate the
+                            principle of privacy minimization - that is, only
+                            collect the minimum data required to achieve the
+                            goal. The collection of a large amount of sensitive
+                            data not only increases privacy risks, but may also
+                            cause users' privacy concerns, leading to user churn
+                            or loss of trust.
+                        </p>
+                        <div class="response">
+                            <h6>
+                                Response Strategy: Phase-Based Data Collection
+                            </h6>
+                            <p>
+                                <strong>Strategy:</strong> In the initial stage,
+                                only collect basic information from users (such
+                                as name, email, etc.), and ensure that the
+                                collection and use of this information complies
+                                with the principle of privacy minimization. Over
+                                time, other less sensitive options (such as
+                                occupation, family size, etc.) can be gradually
+                                opened, and ensure that users need to actively
+                                authorize when providing more sensitive data.
+                            </p>
+
+                            <p>
+                                <strong>Goal:</strong> This approach can balance
+                                initial user retention and long-term data value
+                                accumulation. In the early stage, only necessary
+                                data is collected to reduce the invasion of user
+                                privacy, while gradually obtaining more detailed
+                                user portraits to provide customers with more
+                                personalized report content. In this way, user
+                                trust can also be established to avoid user
+                                churn caused by excessive data collection.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+        <!-- Linking External JavaScript -->
+        <script type="module" src="js/index.js"></script>
     </body>
-</html>     
+</html>
