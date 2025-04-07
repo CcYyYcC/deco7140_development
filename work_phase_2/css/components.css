@@ -237,7 +237,7 @@
     padding-right: 1rem;
 }
 
-/* 采访模块容器 */
+/* interview section */
 .interview {
     background: white;
     border-radius: 12px;
@@ -247,9 +247,9 @@
     max-width: 800px;
 }
 
-/* 用户身份标识 */
+/* username */
 .user.name {
-    /* 注意HTML中class="user name"需改为user-name */
+    
     color: var(--primary-color);
     font-size: 1.8rem;
     margin: 0 0 1.5rem;
@@ -267,7 +267,7 @@
     background: var(--accent-color);
 }
 
-/* 初始描述段落 */
+/* initial  */
 .initial-prompt {
     font-size: 1.1rem;
     line-height: 1.7;
@@ -276,7 +276,7 @@
     opacity: 0.9;
 }
 
-/* 需求列表样式 */
+/* interview */
 .interview ul {
     list-style: none;
     padding: 0;
@@ -296,7 +296,7 @@
     transform: translateX(5px);
 }
 
-/* 问题样式 */
+/* question */
 .question {
     color: var(--accent-color);
     font-size: 1.2rem;
@@ -328,7 +328,7 @@
     font-size: 1.1rem;
 }
 
-/* 回答样式 */
+/* response */
 .response {
     padding: 1.2rem 1.5rem;
     margin: 1rem 0 2rem;
@@ -343,7 +343,7 @@
     color: var(--text-color);
 }
 
-/* 移动端适配 */
+/* moblie */
 @media (max-width: 768px) {
     .interview {
         padding: 1.5rem;
@@ -375,7 +375,7 @@
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-/*  数据列表  */
+/*  data list for plug */
 .data-list {
     list-style: none;
     padding: 0;
@@ -390,7 +390,7 @@
     border-radius: 4px;
 }
 
-/*  危害列表  */
+/*  harms list  */
 .harm-list {
     padding-left: 1.5rem;
 }
@@ -402,7 +402,7 @@
     border-radius: 4px;
 }
 
-/*  解决方案区块  */
+/*  solution  */
 .solution-group {
     margin: 2rem 0;
     padding: 1.5rem;
@@ -416,7 +416,7 @@
     list-style-type: square;
 }
 
-/*  引用区块  */
+/* response  */
 .response {
     padding: 1.2rem;
     margin: 1rem 0;
@@ -443,7 +443,7 @@
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-/*  移动端适配  */
+/*  for mobile */
 @media (max-width: 768px) {
     .container {
         width: 90vw;
@@ -479,4 +479,19 @@
     background: white;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/*  tech list  */
+.tech-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.tech-list li {
+    padding: 0.8rem 1rem;
+    margin: 0.6rem 0;
+    background: var(--background-color);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 4px;
 }

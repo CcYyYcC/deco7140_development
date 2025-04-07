@@ -88,90 +88,110 @@
                 <!-- Perceivable Section -->
                 <div class="accessbility-box">
                     <h3>1. Perceivable</h3>
-                    <ul class="criteria-list">
+
+                    <h4 class="bold">
+                        1.1.1 Alternative Text for Non-Text Content
+                    </h4>
+
+                    <p class="bold">Tech:</p>
+                    <ul class="tech-list">
+                        <li>Using aria-label to provide labels for objects</li>
                         <li>
-                            <h4 class="bold">
-                                1.1.1 Alternative Text for Non-Text Content
-                            </h4>
-                            <p>
-                                <span class="bold">Rationale:</span>
-                                All non-text elements (e.g., user-uploaded
-                                images in forums, tournament maps, or video
-                                thumbnails) must include descriptive alt text to
-                                ensure screen reader compatibility. For dynamic
-                                content (e.g., auto-generated charts), provide
-                                real-time text descriptions or ARIA labels. This
-                                addresses users who rely on assistive
-                                technologies to interpret visual information.
-                            </p>
-                            <p>
-                                <span class="bold">Linked to:</span> Sharing
-                                Highlights (Value 2), Dynamic Tournament Maps
-                                (Value 3).
-                            </p>
-                        </li>
-                        <li>
-                            <h4 class="bold">
-                                1.4.3 Perceivable Text Contrast
-                            </h4>
-                            <p>
-                                <span class="bold">Rationale:</span>
-                                Ensure a contrast ratio of at least 4.5:1
-                                between text and background for all critical
-                                content (e.g., tutorial text, forum posts, and
-                                statistical data). Use tools like color contrast
-                                checkers to validate compliance. This mitigates
-                                readability barriers for users with low vision
-                                or color blindness.
-                            </p>
-                            <p>
-                                <span class="bold">Linked to:</span> Tutorial
-                                Section (Value 2), Community Forums (Value 1).
-                            </p>
-                        </li>
-                        <li>
-                            <h4 class="bold">1.4.4 Resize Text without Loss</h4>
-                            <p>
-                                <span class="bold">Rationale:</span> Implement
-                                responsive layouts that adapt to text scaling up
-                                to 200% without overlapping elements or
-                                truncating content. Use relative units (e.g.,
-                                rem, %) for fonts and containers. This ensures
-                                users with low vision can customize text size
-                                while retaining functionality.
-                            </p>
-                            <p>
-                                <span class="bold">Linked to:</span> Player
-                                Profiles (Value 1), Tutorial Accessibility
-                                (Value 2).
-                            </p>
+                            Combining adjacent image and text links for the same
+                            resource
                         </li>
                     </ul>
+                    <p>
+                        <span class="bold">Rationale:</span>
+                        All non-text elements (e.g., user-uploaded images in
+                        forums, tournament maps, or video thumbnails) must
+                        include descriptive alt text to ensure screen reader
+                        compatibility. For dynamic content (e.g., auto-generated
+                        charts), provide real-time text descriptions or ARIA
+                        labels. This addresses users who rely on assistive
+                        technologies to interpret visual information.
+                    </p>
+                    <p>
+                        <span class="bold">Linked to:</span> Sharing Highlights
+                        (Value 2), Dynamic Tournament Maps (Value 3).
+                    </p>
+
+                    <h4 class="bold">1.4.3 Perceivable Text Contrast</h4>
+
+                    <ul class="tech-list">
+                        <li>
+                            Providing a control with a sufficient contrast ratio
+                            that allows users to switch to a presentation that
+                            uses sufficient contrast
+                        </li>
+                        <li>
+                            Ensuring that a contrast ratio of at least 4.5:1
+                            exists between text (and images of text) and
+                            background behind the text
+                        </li>
+                    </ul>
+                    <p>
+                        <span class="bold">Rationale:</span>
+                        Ensure a contrast ratio of at least 4.5:1 between text
+                        and background for all critical content (e.g., tutorial
+                        text, forum posts, and statistical data). Use tools like
+                        color contrast checkers to validate compliance. This
+                        mitigates readability barriers for users with low vision
+                        or color blindness.
+                    </p>
+                    <p>
+                        <span class="bold">Linked to:</span> Tutorial Section
+                        (Value 2), Community Forums (Value 1).
+                    </p>
+
+                    <h4 class="bold">1.4.4 Resize Text without Loss</h4>
+                    <ul class="tech-list">
+                        <li>
+                            Specifying the size of text containers using em
+                            units
+                        </li>
+                        <li>
+                            Calculating size and position in a way that scales
+                            with text size
+                        </li>
+                    </ul>
+                    <p>
+                        <span class="bold">Rationale:</span> Implement
+                        responsive layouts that adapt to text scaling up to 200%
+                        without overlapping elements or truncating content. Use
+                        relative units (e.g., rem, %) for fonts and containers.
+                        This ensures users with low vision can customize text
+                        size while retaining functionality.
+                    </p>
+                    <p>
+                        <span class="bold">Linked to:</span> Player Profiles
+                        (Value 1), Tutorial Accessibility (Value 2).
+                    </p>
                 </div>
 
                 <!-- Operable Section -->
                 <div class="accessbility-box">
                     <h3>2. Operable</h3>
-                    <ul class="criteria-list">
-                        <li>
-                            <h4 class="bold">2.1.1 Keyboard Navigability</h4>
-                            <p>
-                                <span class="bold">Rationale:</span> Ensure full
-                                keyboard operability for all interactive
-                                components (e.g., forum navigation menus,
-                                tournament registration forms, and matchmaking
-                                filters). Implement logical focus order,
-                                tabindex for custom widgets, and keyboard
-                                shortcuts (e.g., Enter to submit). Test with
-                                screen readers to validate seamless navigation.
-                            </p>
-                            <p>
-                                <span class="bold">Linked to:</span> Forum
-                                Navigation (Value 1), Tournament Entry (Value
-                                3).
-                            </p>
-                        </li>
+
+                    <h4 class="bold">2.1.1 Keyboard Navigability</h4>
+                    <p class="bold">Tech:</p>
+                    <ul class="tech-list">
+                        <li>Using HTML form controls and links</li>
+                        <li>Providing keyboard-triggered event handlers</li>
                     </ul>
+                    <p>
+                        <span class="bold">Rationale:</span> Ensure full
+                        keyboard operability for all interactive components
+                        (e.g., forum navigation menus, tournament registration
+                        forms, and matchmaking filters). Implement logical focus
+                        order, tabindex for custom widgets, and keyboard
+                        shortcuts (e.g., Enter to submit). Test with screen
+                        readers to validate seamless navigation.
+                    </p>
+                    <p>
+                        <span class="bold">Linked to:</span> Forum Navigation
+                        (Value 1), Tournament Entry (Value 3).
+                    </p>
                 </div>
 
                 <!-- Understandable Section -->
@@ -180,6 +200,15 @@
                     <ul class="criteria-list">
                         <li>
                             <h4 class="bold">3.1.5 Reading Level</h4>
+                            <p class="bold">Tech:</p>
+                            <ul class="tech-list">
+                                <li>
+                                    Providing a text summary that can be
+                                    understood by people with lower secondary
+                                    education level reading ability
+                                </li>
+                            </ul>
+
                             <p>
                                 <span class="bold">Rationale:</span>
                                 Tutorials must use simplified language (e.g.,
@@ -201,6 +230,19 @@
                                 3.2.3/3.2.4 Consistent Navigation &
                                 Identification
                             </h4>
+                            <p class="bold">Tech:</p>
+                            <ul class="tech-list">
+                                <li>
+                                    Presenting repeated components in the same
+                                    relative order each time they appear
+                                </li>
+                                <li>
+                                    Using labels, names, and text alternatives
+                                    consistently for content that has the same
+                                    functionality
+                                </li>
+                            </ul>
+
                             <p>
                                 <span class="bold">Rationale:</span>
                                 Maintain uniform navigation structures (e.g.,
@@ -222,6 +264,21 @@
                             <h4 class="bold">
                                 3.3.1/3.3.2/3.3.4 Form Accessibility
                             </h4>
+                            <p class="bold">Tech:</p>
+                            <ul class="tech-list">
+                                <li>
+                                    Providing text descriptions to identify
+                                    required fields that were not completed
+                                </li>
+                                <li>
+                                    Providing text descriptions to identify
+                                    required fields that were not completed
+                                </li>
+                                <li>
+                                    Providing the ability for the user to review
+                                    and correct answers before submitting
+                                </li>
+                            </ul>
                             <p>
                                 <span class="bold">Rationale:</span>
                                 Forms must include real-time input validation
