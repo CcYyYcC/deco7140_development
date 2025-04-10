@@ -1,0 +1,15 @@
+/* PAGE CONTAINER */
+/* Mobile */
+.container {
+    min-height: 100vh;
+    width: 90vw;
+    margin: 0 auto;
+    
+}
+/* Desktop */
+@media (min-width: 768px) {
+    .container {
+        width: 70vw; /* 70% of viewport width */
+        margin: 0 auto;
+    }
+}

@@ -1,0 +1,72 @@
+/*Font Settings*/
+.rubik-heading {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Define Color Variables */
+:root {
+    --background-color: #000000; /* Black, main background color */
+    --primary-color: #ff0000; /* Red, primary highlight color */
+    --secondary-color: #ffffff; /* White, secondary highlight color */
+    --accent-color: #ffd700; /* Gold, accent color */
+    --text-color: #ffffff; /* White, primary text color */
+    --link-color: #00bfff; /* Deep blue, link color */
+    --hover-color: #ff4500; /* Orange-red, hover effect color */
+}
+
+/*辅助类*/
+/*here*/
+
+/* Apply Background Color and Text Color */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: "Rubik", sans-serif;
+}
+
+
+/* Typography (Using Golden Ratio) */
+h1 {
+    font-size: 4.2rem; /* 2.6 x 1.618 rounded */
+    color: var(--secondary-color);
+}
+
+h2 {
+    font-size: 3rem; /* 48px */
+}
+h3 {
+    font-size: 1.5rem; /* 24px */
+}
+h4 {
+    font-size: 1rem; /* 32px */
+    font-weight: bold;
+    color: var(--secondary-color); /* secondary color */
+}
+h5 {
+    font-size: 0.75rem; /* 12px */
+    font-weight: bold;
+    color: var(--secondary-color); /* secondary color */
+}
+h6 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--secondary-color); /* secondary color */
+}
+
+
+
+
+
+
+
+
+/* Page Title */
+.page-title {
+    text-align: center;
+    font-size: 2rem; /* Mobile font size */
+}
+
+

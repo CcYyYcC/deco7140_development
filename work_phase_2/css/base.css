@@ -23,6 +23,64 @@ body {
     
 }
 
+
+/* Typography (Using Golden Ratio) */
+h1 {
+    font-size: 4.2rem; /* 2.6 x 1.618 rounded */
+    color: var(--primary-color);
+}
+
+h2 {
+    font-size: 3rem; /* 48px */
+}
+h3 {
+    font-size: 1.5rem; /* 24px */
+}
+h4 {
+    font-size: 1rem; /* 32px */
+    font-weight: bold;
+    color: var(--secondary-color); /* secondary color */
+}
+h5 {
+    font-size: 0.75rem; /* 12px */
+    font-weight: bold;
+    color: var(--secondary-color); /* secondary color */
+}
+h6 {
+    font-size: 1.5rem; 
+    font-weight: bold;
+    color: var(--secondary-color); /* secondary color */
+}
+p, li{
+    font-size: 1rem; /* 16px */
+}
+
+/* Ensure  items have proper spacing */
+p {
+    margin-bottom: 1.6rem;
+}
+ul li:last-child {
+    margin-bottom: 1.6rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+/*line height*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li 
+{
+    line-height: 1.5;
+}
+
+
 /* 修复全局背景 */
 html {
     height: 100%; 
