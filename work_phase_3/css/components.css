@@ -40,8 +40,6 @@ a:hover {
     margin-bottom: 30px;
 }
 
-
-
 /* Desktop-specific Media Query */
 @media (min-width: 768px) {
     .page-title {
@@ -52,5 +50,101 @@ a:hover {
     .hero-text {
         text-align: left; /* Align left on desktop */
         font-size: 1.5rem; /* Larger font size for desktop */
+    }
+}
+
+/* MENUS */
+/* Base styles */
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* 底部菜单栏：紫色渐变背景，透明效果，模糊玻璃效果 */
+#nav-mobile {
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+    background: linear-gradient(
+        0deg,
+        rgba(128, 0, 128, 0.8) 0%,
+        /* 深紫色，80% 不透明度 */ rgba(75, 0, 130, 0.6) 60%,
+        /* 靛蓝色，60% 不透明度 */ transparent 100% /* 顶部完全透明 */
+    );
+    backdrop-filter: blur(8px); /* 背景模糊效果，增强玻璃质感 */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1); /* 添加阴影，提升层次感 */
+    z-index: 1000; /* 确保菜单栏位于其他内容之上 */
+}
+
+#nav-mobile ul li a {
+    display: block;
+    padding: 1rem 0;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease; /* 平滑过渡背景颜色变化 */
+}
+
+/* 顶部菜单栏：紫色渐变背景，透明效果，模糊玻璃效果 */
+#nav-desktop {
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    background: linear-gradient(
+        180deg,
+        rgba(128, 0, 128, 0.8) 0%,
+        /* 深紫色，80% 不透明度 */ rgba(75, 0, 130, 0.6) 60%,
+        /* 靛蓝色，60% 不透明度 */ transparent 100% /* 底部完全透明 */
+    );
+    backdrop-filter: blur(8px); /* 背景模糊效果，增强玻璃质感 */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* 添加阴影，提升层次感 */
+    display: none;
+    z-index: 1000; /* 确保菜单栏位于其他内容之上 */
+}
+#nav-desktop ul li a {
+    display: block;
+    padding: 1rem 0;
+    font-size: 1.25rem;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: background-color 0.3s ease; /* 平滑过渡背景颜色变化 */
+}
+
+/* 微交互：选中状态显示加深阴影区域 */
+#nav-desktop ul li a:hover {
+    background: linear-gradient(
+        180deg,
+        rgba(128, 0, 128, 0.9) 0%,
+        /* 稍微加深顶端颜色 */ rgba(75, 0, 130, 0.7) 60%,
+        /* 稍微加深中部颜色 */ transparent 100%
+    );
+    transform: scale(1.05);
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+/* 微交互：点击时轻微缩放反馈 */
+#nav-desktop ul li a:active,
+#nav-mobile ul li a:active {
+    transform: scale(0.98); /* 缩小至98%，提供点击反馈 */
+}
+
+/* 修复内容被菜单栏覆盖的问题：添加顶部和底部内边距 */
+body {
+    padding-top: 60px; /* 为顶部菜单栏留出空间 */
+    padding-bottom: 60px; /* 为底部菜单栏留出空间（尤其在移动端） */
+}
+
+/* MENUS */
+/* Responsive control */
+@media screen and (min-width: 768px) {
+    #nav-desktop {
+        display: block;
+    }
+
+    #nav-mobile {
+        display: none;
     }
 }
