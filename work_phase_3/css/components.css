@@ -133,6 +133,14 @@ nav ul {
     transform: scale(0.98); /* 缩小至98%，提供点击反馈 */
 }
 
+/*当前页菜单效果*/
+nav a.active,
+nav li.active > a {
+    text-shadow: 0 0 6px var(--accent-color), 0 0 12px var(--accent-color),
+        0 0 18px var(--accent-color), 0 0 24px var(--accent-color);
+    font-weight: bold;
+}
+
 /* 修复内容被菜单栏覆盖的问题：添加顶部和底部内边距 */
 body {
     padding-top: 60px; /* 为顶部菜单栏留出空间 */
@@ -149,6 +157,172 @@ body {
     #nav-mobile {
         display: none;
     }
+}
+
+
+/* 父元素相对定位，方便下拉绝对定位 */
+.has-dropdown-desktop,
+.has-dropdown-mobile {
+    position: relative;
+}
+
+/* 通用列表布局 */
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* 链接基础 */
+nav a {
+    display: block;
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: bold;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* 点击反馈 */
+nav a:active {
+    transform: scale(0.98);
+}
+
+/* 当前页高亮 */
+nav a.active {
+    text-shadow: 0 0 6px var(--accent-color), 0 0 12px var(--accent-color),
+        0 0 18px var(--accent-color), 0 0 24px var(--accent-color);
+}
+
+/* ========== 底部移动栏 ========== */
+#nav-mobile {
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+    background: linear-gradient(
+        0deg,
+        rgba(128, 0, 128, 0.8) 0%,
+        rgba(75, 0, 130, 0.6) 60%,
+        transparent 100%
+    );
+    backdrop-filter: blur(8px);
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+#nav-mobile a {
+    padding: 1rem 0;
+    font-size: 1.5rem;
+}
+
+/* ========== 顶部桌面栏 ========== */
+#nav-desktop {
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    background: linear-gradient(
+        180deg,
+        rgba(128, 0, 128, 0.8) 0%,
+        rgba(75, 0, 130, 0.6) 60%,
+        transparent 100%
+    );
+    backdrop-filter: blur(8px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    display: none;
+    z-index: 1000;
+}
+#nav-desktop a {
+    padding: 1rem 0;
+    font-size: 1.25rem;
+}
+
+/* 悬停微交互：轻微放大 */
+#nav-desktop a:hover {
+    transform: scale(1.05);
+}
+
+/* ========== 响应式切换 ========== */
+@media (min-width: 768px) {
+    #nav-desktop {
+        display: block;
+    }
+    #nav-mobile {
+        display: none;
+    }
+}
+@media (max-width: 767px) {
+    #nav-desktop {
+        display: none;
+    }
+    #nav-mobile {
+        display: block;
+    }
+
+    /* 隐藏点击控制复选框 */
+    .toggle-dropdown-mobile {
+        display: none;
+    }
+
+    /* 箭头图标 */
+    .dropdown-arrow {
+        cursor: pointer;
+        margin-left: 0.5rem;
+        transition: transform 0.3s;
+    }
+    .dropdown-arrow::after {
+        content: "▼";
+    }
+
+    /* 点击切换展开下拉 */
+    .toggle-dropdown-mobile:checked + .dropdown-arrow + .dropdown-mobile {
+        display: block;
+        position: absolute;
+        bottom: 2.5rem;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* ========== 下拉菜单样式（保持与父栏一致的玻璃质感） ========== */
+.dropdown-desktop,
+.dropdown-mobile {
+    display: none;
+    margin: 0;
+    padding: 0.5rem 0;
+    list-style: none;
+    background: linear-gradient(
+        180deg,
+        rgba(128, 0, 128, 0.6) 0%,
+        rgba(75, 0, 130, 0.4) 60%,
+        transparent 100%
+    );
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    z-index: 1000;
+}
+
+/* 桌面：悬停显示 */
+.has-dropdown-desktop:hover .dropdown-desktop {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+
+/* 子项基础 */
+.dropdown-desktop li a,
+.dropdown-mobile li a {
+    padding: 0.5rem 1rem;
+    white-space: nowrap;
+    transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+/* 子项悬停：紫色荧光边框 */
+.dropdown-desktop li a:hover,
+.dropdown-mobile li a:hover {
+    border: 2px solid var(--accent-color);
+    box-shadow: 0 0 8px var(--accent-color), 0 0 16px rgba(128, 0, 128, 0.6);
 }
 
 /* site map*/
@@ -389,21 +563,21 @@ body {
     }
 }
 
-/*按钮*/
+/*白色more按钮*/
 .button-container {
     display: flex;
     justify-content: center; /* 让按钮在水平方向居中 */
-    align-items: center;     /* 垂直方向也居中（如果有需要） */
-    gap: 1rem;               /* 按钮之间留空 */
+    align-items: center; /* 垂直方向也居中（如果有需要） */
+    gap: 1rem; /* 按钮之间留空 */
     margin-top: var(--space-3);
 }
 .button {
-    background-color: var(--secondary-color); /* 白底 */
+    background-color: var(--text-color); /* 白底 */
     color: var(--background-color); /* 黑字 */
     font-family: "Rubik", sans-serif;
     font-weight: bold;
-    padding: var(--space-2) var(--space-5); /* 上下8px，左右16px */
-    border: 2px solid var(--secondary-color); /* 初始边框也是白色 */
+    padding: 0.5rem 1.5rem; /* 上下8px，左右16px */
+    border: 2px solid var(--text-color); /* 初始边框也是白色 */
     border-radius: 0; /* 直角 */
     cursor: pointer;
     transition: all 0.3s ease;
@@ -416,7 +590,7 @@ body {
 .button:hover {
     box-shadow: 0 0 12px var(--accent-color); /* 紫色光晕 */
     border-color: var(--accent-color); /* 边框变成紫色 */
-    background-color: var(--secondary-color); /* 背景继续是白色 */
+    background-color: var(--text-color); /* 背景继续是白色 */
     color: var(--background-color); /* 保持黑字 */
 }
 
@@ -425,7 +599,7 @@ body {
     transform: scale(1.05);
 }
 
-/* 第二个按钮 */
+/* 第二个紫色search按钮 */
 .button-secondary {
     background: var(--primary-color);
     color: var(--text-color);
@@ -446,13 +620,13 @@ body {
 .button-secondary::after {
     content: "";
     position: absolute;
-    bottom: 10px;  /* 调整箭头位置到按钮内部 */
-    right: 10px;   /* 调整箭头位置到按钮内部 */
+    bottom: 10px; /* 调整箭头位置到按钮内部 */
+    right: 10px; /* 调整箭头位置到按钮内部 */
     width: 0;
     height: 0;
     /* 创建直角三角形 */
     border-style: solid;
-    border-width: 0 0 10px 10px;  /* 右下角三角形 */
+    border-width: 0 0 10px 10px; /* 右下角三角形 */
     border-color: transparent transparent white transparent;
     transition: all 0.3s ease;
 }
@@ -464,8 +638,8 @@ body {
 
 .button-secondary:hover::after {
     border-width: 0 0 12px 12px;
-    bottom: 8px;   /* 改变箭头位置 */
-    right: 8px;    /* 改变箭头位置 */
+    bottom: 8px; /* 改变箭头位置 */
+    right: 8px; /* 改变箭头位置 */
 }
 
 .button-secondary:active {
@@ -481,4 +655,32 @@ body {
 .button-secondary:focus {
     outline: 2px solid white;
     outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+    .button-container {
+        flex-direction: column; /* 按钮纵向排列 */
+        gap: 0.75rem; /* 按钮之间间距稍微小点 */
+        margin-top: var(--space-2); /* 上边距更小 */
+    }
+
+    .button,
+    .button-secondary {
+        width: 90%; /* 按钮宽度更宽，占屏幕90% */
+        max-width: 300px; /* 但最大不超过300px，避免太长 */
+        padding: 0.75rem 1rem; /* 上下12px，左右16px，更适合手指点击 */
+        font-size: 0.95rem; /* 字体略小一点 */
+    }
+
+    .button-secondary::after {
+        bottom: 8px; /* 调整小屏箭头位置 */
+        right: 8px;
+        border-width: 0 0 8px 8px; /* 三角形稍微小一点 */
+    }
+
+    .button-secondary:hover::after {
+        border-width: 0 0 10px 10px;
+        bottom: 6px;
+        right: 6px;
+    }
 }

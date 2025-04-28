@@ -25,9 +25,30 @@
                 <li>
                     <a href="site_map.html"><span class="icon">🧭</span></a>
                 </li>
-                <li>
+
+                <!-- [改动]：给 style guide 加 has-dropdown-mobile -->
+                <li class="has-dropdown-mobile">
                     <a href="style_guide.html"><span class="icon">🎨</span></a>
+
+                    <!-- [新增] 隐藏的复选框，用于切换下拉 -->
+                    <input
+                        type="checkbox"
+                        id="toggle-style"
+                        class="toggle-dropdown-mobile"
+                    />
+
+                    <!-- [新增] 箭头，绑定到上面复选框 -->
+                    <label for="toggle-style" class="dropdown-arrow"></label>
+
+                    <!-- 下拉菜单 -->
+                    <ul class="dropdown-mobile">
+                        <li>
+                            <a href="visceral_design.html">Visceral Design</a>
+                        </li>
+                        
+                    </ul>
                 </li>
+
                 <li>
                     <a href="ethical_response.html"
                         ><span class="icon">⚖️</span></a
@@ -40,29 +61,37 @@
                 </li>
             </ul>
         </nav>
+
+        <!-- 桌面端导航 -->
         <nav id="nav-desktop" aria-label="Main Navigation">
             <ul>
-                <li>
-                    <a href="index.html">WP3 Home</a>
+                <li><a href="index.html" >WP3 Home</a></li>
+                <li><a href="site_map.html">Site Map</a></li>
+
+                <li class="has-dropdown-desktop">
+                    <a href="style_guide.html" class="active">Style Guide</a>
+                    <ul class="dropdown-desktop">
+                        <li>
+                            <a href="visceral_design.html">Visceral Design</a>
+                        </li>
+                        
+                    </ul>
                 </li>
-                <li>
-                    <a href="site_map.html">Site Map</a>
-                </li>
-                <li>
-                    <a href="style_guide.html">Style Guide</a>
-                </li>
-                <li>
-                    <a href="ethical_response.html">Ethics Respone</a>
-                </li>
-                <li>
-                    <a href="genai_mt_acknowledgement.html">Gen AI</a>
-                </li>
+
+                <li><a href="ethical_response.html">Ethics Response</a></li>
+                <li><a href="genai_mt_acknowledgement.html">Gen AI</a></li>
             </ul>
         </nav>
 
         <main>
             <div class="container">
                 <h1>Style Guide</h1>
+                <h2>Basic functional style</h2>
+                <p>
+                    The following is the card style of the website, with hover
+                    effect and click to enlarge effect. And another set of card
+                    styles is specially designed for mobile terminals
+                </p>
                 <div class="cards-container">
                     <div class="feature-card">
                         <img
@@ -119,6 +148,12 @@
                     <a href="#" class="button">More</a>
                     <a href="#" class="button-secondary">Search</a>
                 </div>
+                <h2>Page Layout</h2>
+                <p>
+                    The following is the card style of the website, with hover
+                    effect and click to enlarge effect. And another set of card
+                    styles is specially designed for mobile terminals
+                </p>
             </div>
         </main>
 

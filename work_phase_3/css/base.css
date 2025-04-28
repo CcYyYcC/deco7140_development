@@ -15,11 +15,10 @@
         rgba(75, 0, 130, 0.4) 60%,
         transparent 100%
     );
-    --secondary-color: #ffffff; /* White, secondary highlight color */
+    --secondary-color: grey; /* White, secondary highlight color */
     --accent-color: #800080; /* purple, accent color */
     --text-color: #ffffff; /* White, primary text color */
     --link-color: #00bfff; /* Deep blue, link color */
-    --hover-color: #ff4500; /* Orange-red, hover effect color */
     
     --space-1: 0.25rem; /* 4px */
     --space-2: 0.5rem; /* 8px */
@@ -76,7 +75,7 @@ body {
 /* Typography (Using Golden Ratio) */
 h1 {
     font-size: 4.2rem; /* 2.6 x 1.618 rounded */
-    color: var(--secondary-color);
+    color: var(--text-color);
 }
 
 h2 {

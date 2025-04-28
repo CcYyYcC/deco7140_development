@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>work phase 3</title>
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/style_guide.css" />
+        <link rel="stylesheet" href="css/page_css/visceral_design.css" />
+
+        <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
+    </head>
+
+    <body>
+        <!-- START: PAGE STRUCTURE -->
+        <!-- 添加到其他界面 -->
+
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html"><span class="icon">🏠</span></a>
+                </li>
+                <li>
+                    <a href="site_map.html"><span class="icon">🧭</span></a>
+                </li>
+
+                <!-- [改动]：给 style guide 加 has-dropdown-mobile -->
+                <li class="has-dropdown-mobile">
+                    <a href="style_guide.html"><span class="icon">🎨</span></a>
+
+                    <!-- [新增] 隐藏的复选框，用于切换下拉 -->
+                    <input
+                        type="checkbox"
+                        id="toggle-style"
+                        class="toggle-dropdown-mobile"
+                    />
+
+                    <!-- [新增] 箭头，绑定到上面复选框 -->
+                    <label for="toggle-style" class="dropdown-arrow"></label>
+
+                    <!-- 下拉菜单 -->
+                    <ul class="dropdown-mobile">
+                        <li>
+                            <a href="style_guide.html">Style Guide</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="ethical_response.html"
+                        ><span class="icon">⚖️</span></a
+                    >
+                </li>
+                <li>
+                    <a href="genai_mt_acknowledgement.html"
+                        ><span class="icon">🤖</span></a
+                    >
+                </li>
+            </ul>
+        </nav>
+
+        <!-- 桌面端导航 -->
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">WP3 Home</a></li>
+                <li><a href="site_map.html">Site Map</a></li>
+
+                <li class="has-dropdown-desktop">
+                    <a href="visceral_design.html" class="active"
+                        >Visceral Design</a
+                    >
+                    <ul class="dropdown-desktop">
+                        <li>
+                            <a href="style_guide.html">Style Guide</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a href="ethical_response.html">Ethics Response</a></li>
+                <li><a href="genai_mt_acknowledgement.html">Gen AI</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="container">
+                <!--index-->
+                <h4>Style Guide > Visceral Design</h4>
+
+                <h1 class="m-y-5">Visceral Design</h1>
+                <p>
+                    This section presents the Visceral Design concepts developed
+                    for both the desktop and mobile versions of the website. All
+                    following pictures were created using Miro. 
+                </p>
+                
+
+                <article>
+                    <h2 class="m-t-3">Page Layouts</h2>
+                    <p>
+                        The website
+                        adopts a primary color scheme of deep purple and black,
+                        featuring gradient purple accents that mimic the effect of
+                        neon lighting. This design approach enhances the overall
+                        atmosphere, aligning with the theme of a fighting game
+                        community website.
+                    </p>
+                    <h3>For desktop</h3>
+
+                    <!-- gallery of small images -->
+                    <section class="gallery m-t-3">
+                        <!--desktop-->
+
+                        <img
+                            src="assets/frame/bigscreen_homepage.jpg"
+                            alt="Homepage for desktop"
+                        />
+                        <img
+                            src="assets/frame/bigscreen_about & tutorial page.jpg"
+                            alt="About & tutorial page for nav-desktop"
+                        />
+                        <img
+                            src="assets/frame/bigscreen_contact page.jpg"
+                            alt="Contact page for desktop"
+                        />
+                        <img
+                            src="assets/frame/bigscreen_tier match page.jpg"
+                            alt="Rank page for desktop"
+                        />
+                        <img
+                            src="assets/frame/bigscreen_forum page.jpg"
+                            alt="Forum page for desktop"
+                        />
+                    </section>
+                    <h3>For mobile</h3>
+
+                    <!-- gallery of small images -->
+                    <section class="gallery m-t-3">
+                        <!--moblie-->
+                        <img
+                            src="assets/frame/mobile_ log in page.jpg"
+                            alt="YOUR ANNOTATION HERE"
+                        />
+                        <img
+                            src="assets/frame/mobile_ home page.jpg"
+                            alt="YOUR ANNOTATION HERE"
+                        />
+                        <img
+                            src="assets/frame/mobile_ about&tutrial page.jpg"
+                            alt="YOUR ANNOTATION HERE"
+                        />
+
+                        <img
+                            src="assets/frame/mobile_ contact Page.jpg"
+                            alt="YOUR ANNOTATION HERE"
+                        />
+                        <img
+                            src="assets/frame/mobile_ forum Page.jpg"
+                            alt="YOUR ANNOTATION HERE"
+                        />
+
+                        <img
+                            src="assets/frame/mobile_ tier match page.jpg"
+                            alt="YOUR ANNOTATION HERE"
+                        />
+                    </section>
+                    <!-- Large Image Viewer -->
+                    <aside class="viewer" id="viewer" aria-hidden="true">
+                        <button
+                            id="close-viewer"
+                            aria-label="Close image viewer"
+                        >
+                            ✖
+                        </button>
+                        <img id="viewer-img" src="" alt="" />
+                        <p id="viewer-caption"></p>
+                    </aside>
+                </article>
+            </div>
+        </main>
+
+        <!-- END: PAGE STRUCTURE -->
+        <!--linking external javacripts-->
+        <script type="module" src="js/visceral_design.js"></script>
+    </body>
+</html>
