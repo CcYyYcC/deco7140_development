@@ -9,7 +9,8 @@
         <link rel="stylesheet" href="css/base.css" />
         <link rel="stylesheet" href="css/layout.css" />
         <link rel="stylesheet" href="css/components.css" />
-
+        <link rel="stylesheet" href="css/component_skeletons/accordion.css" />
+        <link rel="stylesheet" href="css/page_css/site_map.css" />
         <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
     </head>
 
@@ -63,6 +64,16 @@
         <main>
             <div class="container">
                 <h1>Site Map</h1>
+                <p>This is the website site-map made by Sticky Notes</p>
+                <img
+                    src="assets/site-map.jpg"
+                    class="responsive-img"
+                    alt="Card sort site map"
+                />
+                <p>
+                    Then the following is the site map after improvement and
+                    supplementation according to the guidance in class
+                </p>
                 <div class="category">
                     <div class="category-title">
                         🎮 Player Identity & Profiles
@@ -110,15 +121,203 @@
                         <div class="note">Tournament Map</div>
                         <div class="note">Competitions Entry Channels</div>
                         <div class="note">Match Tier System</div>
-                        <div class="note">Reporting System</div>
                     </div>
                 </div>
 
-                
+                <div class="category">
+                    <div class="category-title">📢 Feedback & Support</div>
+                    <div class="notes">
+                        <div class="note">Bug Report</div>
+                        <div class="note">Submit technical issues</div>
+                        <div class="note">Suggest new features</div>
+                        <div class="note">Report toxic behavior</div>
+                    </div>
                 </div>
+
+                <section class="accordion m-y-5">
+                    <!--intro-->
+                    <div class="accordion-item">
+                        <button class="accordion-header">▷About</button>
+                        <div class="accordion-content">
+                            <p class="m-y-3">
+                                User needs can be found in this section to see a
+                                basic introduction to the website's functions
+                                and the website's organizers and sponsors.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!--rank-->
+                    <div class="accordion-item">
+                        <button class="accordion-header">▷Rank</button>
+                        <div class="accordion-content">
+                            <p class="m-y-3">
+                                Users can enter this section to participate in a
+                                points-based competition.
+                            </p>
+                            <!-- Nested Accordion for Sub-pages -->
+                            <div class="accordion nested">
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        ▹▷ Create and Search a competition room
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p class="m-y-3">
+                                            Users can create and search for
+                                            rooms by themselves in the points
+                                            ranking. When creating a room, you
+                                            can wait for other users with
+                                            similar points to enter, and the
+                                            search function can randomly match a
+                                            room with players with similar
+                                            points.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Events-->
+                    <div class="accordion-item">
+                        <button class="accordion-header">▷Events</button>
+                        <div class="accordion-content">
+                            <p class="m-y-3">
+                                The event module provides the recent popular
+                                competition schedule, where users can view the
+                                competition scale, location, time, registration
+                                channels, etc.
+                            </p>
+                            <!-- Nested Accordion for Sub-pages -->
+                            <div class="accordion nested">
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        ▹▷ more info
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p class="m-y-3">
+                                            Go to the official website of the
+                                            competition via the link.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Tutorial-->
+                    <div class="accordion-item">
+                        <button class="accordion-header">▷How to play</button>
+                        <div class="accordion-content">
+                            <p class="m-y-3">
+                                Users can find tutorials suitable for beginners
+                                to advanced players in the 'how to play' module
+                            </p>
+                            <!-- Nested Accordion for Sub-pages -->
+                            <div class="accordion nested">
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        ▹▷ Basic Content
+                                    </button>
+                                    <p class="m-y-3">
+                                        Go to the official website of the
+                                        competition via the link.
+                                    </p>
+                                    <div class="accordion nested level-2">
+                                        <div class="accordion-item">
+                                            <button class="accordion-header">
+                                                ▹▹▷ Character move list
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="accordion nested level-2">
+                                        <div class="accordion-item">
+                                            <button class="accordion-header">
+                                                ▹▹▷ Character frame rate
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="accordion nested level-2">
+                                        <div class="accordion-item">
+                                            <button class="accordion-header">
+                                                ▹▹▷ Basic combo
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion nested">
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        ▹▷ Advanced Content
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p class="m-y-3">
+                                            Users can find strategies for
+                                            popular characters and teaching
+                                            videos from pro players here.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Forum-->
+                    <div class="accordion-item">
+                        <button class="accordion-header">▷Forum</button>
+                        <div class="accordion-content">
+                            <p class="m-y-3"></p>
+                            <!-- Nested Accordion for Sub-pages -->
+                            <div class="accordion nested">
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        ▹▷ Communication
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p class="m-y-3">
+                                            Users can find all kinds of
+                                            communities here, like ones for
+                                            fighting equipment, countermeasure
+                                            research, and character research.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion nested">
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        ▹▷ Create & Search
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p class="m-y-3">
+                                            The website allows players to create
+                                            their own communities and provides
+                                            search functions
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Contact-->
+                    <div class="accordion-item">
+                        <button class="accordion-header">▷Contact</button>
+                        <div class="accordion-content">
+                            <p class="m-y-3">Users can submit suggestions for
+                                website modifications, feature bug
+                                reports, or complaints about other
+                                users of the website in this
+                                section.</p>
+                            
+                            </div>
+                        </div>
+                    </div>
+                </section>
             </div>
         </main>
 
         <!-- END: PAGE STRUCTURE -->
+
+        <!--linking external javacripts-->
+        <script type="module" src="js/site_map.js"></script>
     </body>
 </html>

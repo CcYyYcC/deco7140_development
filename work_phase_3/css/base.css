@@ -6,19 +6,65 @@
     font-style: normal;
 }
 
-/* Define Color Variables */
+/* Define Color & space Variables */
 :root {
     --background-color: #000000; /* Black, main background color */
-    --primary-color: #ff0000; /* Red, primary highlight color */
+    --primary-color: linear-gradient(
+        0deg,
+        rgba(128, 0, 128, 0.6) 0%,
+        rgba(75, 0, 130, 0.4) 60%,
+        transparent 100%
+    );
     --secondary-color: #ffffff; /* White, secondary highlight color */
-    --accent-color: #ffd700; /* Gold, accent color */
+    --accent-color: #800080; /* purple, accent color */
     --text-color: #ffffff; /* White, primary text color */
     --link-color: #00bfff; /* Deep blue, link color */
     --hover-color: #ff4500; /* Orange-red, hover effect color */
+    
+    --space-1: 0.25rem; /* 4px */
+    --space-2: 0.5rem; /* 8px */
+    --space-3: 0.75rem; /* 12px */
+    --space-4: 1rem; /* 16px */
+    --space-5: 1.5rem;
+    --card-size: 120px;
 }
 
 /*辅助类*/
-/*here*/
+/* 垂直边距 */
+.m-y-1 {
+    margin-top: var(--space-1);
+    margin-bottom: var(--space-1);
+}
+.m-y-2 {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-2);
+}
+.m-y-3 {
+    margin-top: var(--space-3);
+    margin-bottom: var(--space-3);
+}
+.m-y-4 {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+/* 水平边距 */
+.m-x-1 {
+    margin-left: var(--space-1);
+    margin-right: var(--space-1);
+}
+.m-x-2 {
+    margin-left: var(--space-2);
+    margin-right: var(--space-2);
+}
+.m-x-3 {
+    margin-left: var(--space-3);
+    margin-right: var(--space-3);
+}
+.m-x-4 {
+    margin-left: var(--space-4);
+    margin-right: var(--space-4);
+}
 
 /* Apply Background Color and Text Color */
 body {
@@ -26,7 +72,6 @@ body {
     color: var(--text-color);
     font-family: "Rubik", sans-serif;
 }
-
 
 /* Typography (Using Golden Ratio) */
 h1 {
@@ -56,17 +101,8 @@ h6 {
     color: var(--secondary-color); /* secondary color */
 }
 
-
-
-
-
-
-
-
 /* Page Title */
 .page-title {
     text-align: center;
     font-size: 2rem; /* Mobile font size */
 }
-
-

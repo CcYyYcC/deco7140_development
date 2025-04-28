@@ -1,3 +1,5 @@
+@import "../component_skeletons/accordion.css";
+
 /* Link Styles */
 a {
     color: var(--link-color);
@@ -150,6 +152,13 @@ body {
 }
 
 /* site map*/
+/* img*/
+.responsive-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
 /* 分类容器 */
 .category {
     margin-bottom: 3rem;
@@ -162,7 +171,7 @@ body {
     font-size: 1.75rem;
     margin-bottom: 1rem;
     color: #c792ea;
-    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
     padding-left: 1rem;
 }
 
@@ -176,10 +185,12 @@ body {
 
 /* 单个便利贴样式 */
 .note {
-    background: linear-gradient(180deg, 
+    background: linear-gradient(
+        180deg,
         rgba(128, 0, 128, 0.8),
         rgba(75, 0, 130, 0.6),
-        transparent);
+        transparent
+    );
     backdrop-filter: blur(4px);
     color: var(--text-color);
     border: 1px solid rgba(128, 0, 128, 0.7);
@@ -199,11 +210,13 @@ body {
 /* 悬停效果 */
 .note:hover {
     transform: scale(1.05) rotate(2deg);
-    background: linear-gradient(180deg,
+    background: linear-gradient(
+        180deg,
         rgba(148, 0, 211, 0.9),
         rgba(75, 0, 130, 0.7),
-        transparent);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        transparent
+    );
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
 }
 
 /* 响应式设计 */
@@ -211,13 +224,261 @@ body {
     .category {
         width: 95%;
     }
-    
+
     .notes {
         justify-content: center;
     }
-    
+
     .note {
         width: 45%;
         min-width: 160px;
     }
+}
+
+/*test*/
+/*style guide*/
+/* ===== 卡片容器 ===== */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(6, 120px); /* 新增：固定6列布局 */
+    justify-content: center;
+    gap: 8px; /* 修改：间隔缩小到8px */
+    padding: 1rem 0;
+    overflow: visible; /* 允许卡片超出容器边界显示 */
+}
+
+/* ===== 卡片基础样式 ===== */
+.feature-card {
+    /* 尺寸 */
+    width: 120px;
+    height: 120px;
+
+    /* 背景与边框 */
+    background: var(--primary-color);
+    border: 2px solid var(--accent-color);
+    box-shadow: 0 0 15px 3px rgba(128, 0, 128, 0.5);
+
+    /* 定位 */
+    position: relative;
+    overflow: hidden;
+
+    /* 过渡动画 */
+    transition: transform 0.3s ease,
+        box-shadow 0.5s cubic-bezier(0.4, 0, 0.2, 1); /* 新增：阴影过渡 */
+
+    /* 创建层叠上下文 */
+    isolation: isolate;
+}
+/*卡片图片*/
+.feature-card img {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    margin-top: var(--space-5);
+}
+/* 图片与渐变背景的混合效果 */
+.feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.4) 0%,
+        transparent 100%
+    );
+    z-index: 1;
+}
+
+/* ===== 悬停特效 ===== */ /* 新增区块 */
+.feature-card:hover {
+    /* 光效增强 */
+    box-shadow: 0 0 25px 8px rgba(128, 0, 128, 0.6),
+        /* 外发光加强 */ inset 0 0 15px 2px rgba(255, 255, 255, 0.1); /* 新增：内发光 */
+
+    /* 动态效果 */
+    transform: scale(1.05);
+    z-index: 10;
+    opacity: 0.9;
+    filter: brightness(1.1);
+}
+
+/* ===== 文字标签 ===== */ /* 修改定位 */
+.card-label {
+    /* 定位 */
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    /* 文字样式 */
+    color: var(--text-color);
+    font: 700 1rem/1.2 "Rubik", sans-serif;
+    text-shadow: 0 0 12px var(--accent-color);
+
+    /* 布局限制 */
+    width: 90%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    /* 新增动画 */
+    animation: text-glow 1s infinite alternate;
+}
+
+/* ===== 动画定义 ===== */ /* 新增区块 */
+@keyframes text-glow {
+    from {
+        text-shadow: 0 0 10px var(--accent-color);
+    }
+    to {
+        text-shadow: 0 0 20px var(--accent-color), 0 0 5px var(--text-color);
+    } /* 复合光效 */
+}
+
+/* ===== 响应式设计 ===== */
+@media (max-width: 768px) {
+    .card-image {
+        height: 60%; /* 移动端图片区域缩小 */
+    }
+    .cards-container {
+        /* 初始移动端设定 */
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 100px 50px;
+        gap: 6px;
+        padding: 10px;
+        overflow-x: visible;
+    }
+
+    .feature-card {
+        width: 100%;
+        height: 100%;
+    }
+
+    /* 第二行特殊样式 */
+    .feature-card:nth-child(n + 4) {
+        background: linear-gradient(
+            0deg,
+            rgba(128, 0, 128, 0.7) 0%,
+            rgba(75, 0, 130, 0.5) 50%,
+            transparent 100%
+        );
+    }
+    .feature-card:nth-child(n + 4) .card-image {
+        height: 50%; /* 第二行图片更小 */
+    }
+
+    .feature-card:nth-child(n + 4) .card-label {
+        font-size: 0.7rem;
+        bottom: 4px;
+        text-shadow: 0 0 5px var(--accent-color);
+        animation: text-glow-mobile 1s ease-in-out infinite;
+    }
+
+    @keyframes text-glow-mobile {
+        0%,
+        100% {
+            text-shadow: 0 0 8px var(--accent-color);
+        }
+        50% {
+            text-shadow: 0 0 12px var(--accent-color);
+        }
+    }
+}
+
+/*按钮*/
+.button-container {
+    display: flex;
+    justify-content: center; /* 让按钮在水平方向居中 */
+    align-items: center;     /* 垂直方向也居中（如果有需要） */
+    gap: 1rem;               /* 按钮之间留空 */
+    margin-top: var(--space-3);
+}
+.button {
+    background-color: var(--secondary-color); /* 白底 */
+    color: var(--background-color); /* 黑字 */
+    font-family: "Rubik", sans-serif;
+    font-weight: bold;
+    padding: var(--space-2) var(--space-5); /* 上下8px，左右16px */
+    border: 2px solid var(--secondary-color); /* 初始边框也是白色 */
+    border-radius: 0; /* 直角 */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* 悬停：边框发紫色荧光，背景不变 */
+.button:hover {
+    box-shadow: 0 0 12px var(--accent-color); /* 紫色光晕 */
+    border-color: var(--accent-color); /* 边框变成紫色 */
+    background-color: var(--secondary-color); /* 背景继续是白色 */
+    color: var(--background-color); /* 保持黑字 */
+}
+
+/* 点击：轻微放大 */
+.button:active {
+    transform: scale(1.05);
+}
+
+/* 第二个按钮 */
+.button-secondary {
+    background: var(--primary-color);
+    color: var(--text-color);
+    padding: 1rem 2.5rem;
+    border: 2px solid var(--accent-color);
+    border-radius: 0;
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: "Rubik", sans-serif;
+    font-weight: bold;
+    position: relative;
+    /* 新增间距防止箭头被截断 */
+    margin-right: 12px;
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+}
+
+.button-secondary::after {
+    content: "";
+    position: absolute;
+    bottom: 10px;  /* 调整箭头位置到按钮内部 */
+    right: 10px;   /* 调整箭头位置到按钮内部 */
+    width: 0;
+    height: 0;
+    /* 创建直角三角形 */
+    border-style: solid;
+    border-width: 0 0 10px 10px;  /* 右下角三角形 */
+    border-color: transparent transparent white transparent;
+    transition: all 0.3s ease;
+}
+
+.button-secondary:hover {
+    background-color: #6a006a;
+    transform: translateY(-2px);
+}
+
+.button-secondary:hover::after {
+    border-width: 0 0 12px 12px;
+    bottom: 8px;   /* 改变箭头位置 */
+    right: 8px;    /* 改变箭头位置 */
+}
+
+.button-secondary:active {
+    transform: translateY(0);
+    background-color: #500050;
+}
+
+.button-secondary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.button-secondary:focus {
+    outline: 2px solid white;
+    outline-offset: 2px;
 }

@@ -1,0 +1,51 @@
+.accordion-header {
+    background-color: var(--background-color);
+
+    color: var(--text-color);
+
+    border: 3px solid var(--accent-color); 
+
+    box-sizing: border-box;
+}
+.accordion.nested .accordion-header {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 10px 10px 0 0;
+}
+
+.accordion.nested .accordion-content {
+    color: var(--text-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 0 0 10px 10px;
+}
+
+/* 二级嵌套专属样式 */
+.accordion.nested.level-2 {
+    margin-left: 2rem;  /* 比一级嵌套多缩进0.5rem */
+    border-left: 3px solid var(--background-color); /* 左侧引导线 */
+    padding-left: 1rem;
+}
+
+.accordion.nested.level-2 .accordion-item {
+    position: relative;
+}
+
+/* 二级头部样式 */
+.accordion.nested.level-2 .accordion-header {
+    background-color: rgba(128,0,128,0.1); /* 浅紫色背景 */
+    border: 2px solid var(--accent-color); /* 边框 */
+    border-radius: 8px 8px 0 0;
+    padding-left: 2.5rem; /* 图标留空 */
+    font-size: 0.9em;     /* 字号缩小 */
+}
+
+/* 二级内容区域 */
+.accordion.nested.level-2 .accordion-content {
+    border: 2px dashed var(--accent-color);
+    border-radius: 0 0 8px 8px;
+    border-top: none;
+    background-color: rgba(0,0,0,0.05); /* 浅灰色背景 */
+    margin-bottom: 1rem;  /* 底部留白 */
+}
+
