@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>work phase 3</title>
+        <title>style_guide</title>
         <!-- CSS Linking -->
         <link rel="stylesheet" href="css/reset.css" />
         <link rel="stylesheet" href="css/base.css" />
@@ -26,18 +26,18 @@
                     <a href="site_map.html"><span class="icon">🧭</span></a>
                 </li>
 
-                <!-- [改动]：给 style guide 加 has-dropdown-mobile -->
+                <!-- 给 style guide 加 has-dropdown-mobile -->
                 <li class="has-dropdown-mobile">
                     <a href="style_guide.html"><span class="icon">🎨</span></a>
 
-                    <!-- [新增] 隐藏的复选框，用于切换下拉 -->
+                    <!-- 隐藏的复选框，用于切换下拉 -->
                     <input
                         type="checkbox"
                         id="toggle-style"
                         class="toggle-dropdown-mobile"
                     />
 
-                    <!-- [新增] 箭头，绑定到上面复选框 -->
+                    <!-- 箭头，绑定到上面复选框 -->
                     <label for="toggle-style" class="dropdown-arrow"></label>
 
                     <!-- 下拉菜单 -->
@@ -45,7 +45,11 @@
                         <li>
                             <a href="visceral_design.html">Visceral Design</a>
                         </li>
-                        
+                        <li>
+                            <a href="behavioural_design.html"
+                                >Behavioural Guide</a
+                            >
+                        </li>
                     </ul>
                 </li>
 
@@ -65,7 +69,7 @@
         <!-- 桌面端导航 -->
         <nav id="nav-desktop" aria-label="Main Navigation">
             <ul>
-                <li><a href="index.html" >WP3 Home</a></li>
+                <li><a href="index.html">WP3 Home</a></li>
                 <li><a href="site_map.html">Site Map</a></li>
 
                 <li class="has-dropdown-desktop">
@@ -74,7 +78,12 @@
                         <li>
                             <a href="visceral_design.html">Visceral Design</a>
                         </li>
-                        
+
+                        <li>
+                            <a href="behavioural_design.html"
+                                >Behavioural Guide</a
+                            >
+                        </li>
                     </ul>
                 </li>
 
@@ -85,75 +94,62 @@
 
         <main>
             <div class="container">
-                <h1>Style Guide</h1>
-                <h2>Basic functional style</h2>
-                <p>
-                    The following is the card style of the website, with hover
-                    effect and click to enlarge effect. And another set of card
-                    styles is specially designed for mobile terminals
-                </p>
-                <div class="cards-container">
-                    <div class="feature-card">
-                        <img
-                            src="assets/about.svg"
-                            alt="About"
-                            class="card-image"
-                        />
-                        <div class="card-label">About</div>
-                    </div>
-                    <div class="feature-card">
-                        <img
-                            src="assets/rank.svg"
-                            alt="Rank"
-                            class="card-image"
-                        />
-                        <div class="card-label">Rank</div>
-                    </div>
-                    <div class="feature-card">
-                        <img
-                            src="assets/events.svg"
-                            alt="Events"
-                            class="card-image"
-                        />
-                        <div class="card-label">Events</div>
-                    </div>
-                    <div class="feature-card">
-                        <img
-                            src="assets/howtoplay.svg"
-                            alt="How to Play"
-                            class="card-image"
-                        />
-                        <div class="card-label">How to Play</div>
-                    </div>
-                    <div class="feature-card">
-                        <img
-                            src="assets/forum.svg"
-                            alt="Forum"
-                            class="card-image"
-                        />
-                        <div class="card-label">Forum</div>
-                    </div>
-                    <div class="feature-card">
-                        <img
-                            src="assets/contact.svg"
-                            alt="Contact"
-                            class="card-image"
-                        />
-                        <div class="card-label">Contact</div>
-                    </div>
-                </div>
+                <h4>Homepage > Style Guide</h4>
 
-                <p>The following is the button style of the website</p>
-                <div class="button-container">
-                    <a href="#" class="button">More</a>
-                    <a href="#" class="button-secondary">Search</a>
-                </div>
-                <h2>Page Layout</h2>
+                <h1>Style Guide</h1>
+
                 <p>
-                    The following is the card style of the website, with hover
-                    effect and click to enlarge effect. And another set of card
-                    styles is specially designed for mobile terminals
+                    This page presents the style guide for the website,
+                    including design parts such as Visceral Design, Behavioural
+                    Design, Reflective Design. These standardized styles help
+                    ensure visual consistency and improve the overall user
+                    experience.
                 </p>
+                <div class="card-grid">
+                    <div class="feature-card-2">
+                        <h3>Visceral Design</h3>
+                        <h5>
+                            Visceral Design focuses on the visual appeal and
+                            emotional response a user has when interacting with
+                            a website. It includes elements such as the site
+                            structure, color scheme, and formatting.
+                        </h5>
+                        <div class="card-button-wrapper">
+                            <a href="visceral_design.html" class="button"
+                                >More</a
+                            >
+                        </div>
+                    </div>
+                    <div class="feature-card-2">
+                        <h3>Behavioural Design</h3>
+                        <h5>
+                            This page showcases the website's Behavioural
+                            Design, which focuses on guiding user actions
+                            through interface layout, interaction feedback, and
+                            navigation structure.
+                        </h5>
+                        <div class="card-button-wrapper">
+                            <a href="behavioural_design.html" class="button"
+                                >More</a
+                            >
+                        </div>
+                    </div>
+                    <div class="feature-card-2">
+                        <h3>Reflective Design</h3>
+                        <h5>
+                            Reflective Design focuses on how users form a
+                            personal connection with a website over time. It
+                            involves how they interpret their experiences, what
+                            the design represents to them, and how it aligns
+                            with their values and identity.
+                        </h5>
+                        <div class="card-button-wrapper">
+                            <a href="reflective_design.html" class="button"
+                                >More</a
+                            >
+                        </div>
+                    </div>
+                </div>
             </div>
         </main>
 

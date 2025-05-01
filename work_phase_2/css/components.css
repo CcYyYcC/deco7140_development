@@ -495,3 +495,11 @@
     border-left: 4px solid var(--secondary-color);
     border-radius: 4px;
 }
+
+.highlight-star {
+    color: gold;
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6); /* 阴影增强醒目效果 */
+    vertical-align: middle;
+}

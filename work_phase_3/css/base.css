@@ -82,24 +82,28 @@ h2 {
     font-size: 3rem; /* 48px */
 }
 h3 {
-    font-size: 1.5rem; /* 24px */
+    font-size: 1.75rem;
+    color: #c792ea /* 24px */
 }
 h4 {
     font-size: 1rem; /* 32px */
     font-weight: bold;
-    color: var(--secondary-color); /* secondary color */
+    color: var(--secondary-color);
+    flex-grow: 1; 
 }
 h5 {
-    font-size: 0.75rem; /* 12px */
+    font-size: 1rem; /* 12px */
     font-weight: bold;
-    color: var(--secondary-color); /* secondary color */
+    color: var(--text-color); 
 }
 h6 {
-    font-size: 1.5rem;
+    font-size: 0.75;
     font-weight: bold;
-    color: var(--secondary-color); /* secondary color */
+    color: var(--secondary-color); 
 }
-
+p{
+    font-size: 1rem;
+}
 /* Page Title */
 .page-title {
     text-align: center;
