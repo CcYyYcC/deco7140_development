@@ -104,6 +104,29 @@ h6 {
 p{
     font-size: 1rem;
 }
+p {
+    margin-bottom: 1.6rem;
+}
+ul li:last-child {
+    margin-bottom: 1.6rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+/*line height*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li 
+{
+    line-height: 1.5;
+}
 /* Page Title */
 .page-title {
     text-align: center;

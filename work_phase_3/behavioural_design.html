@@ -11,6 +11,7 @@
         <link rel="stylesheet" href="css/components.css" />
         <link rel="stylesheet" href="css/page_css/style_guide.css" />
         <link rel="stylesheet" href="css/page_css/visceral_design.css" />
+        <link rel="stylesheet" href="css/page_css/behavioural_guide.css" />
 
         <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
     </head>
@@ -97,36 +98,382 @@
                 <h4>Homepage > Style Guide > Behavioural Guide</h4>
 
                 <h1 class="m-y-5">Behavioural Guide</h1>
+                <div class="glow-divider"></div>
                 <p>
                     This section presents the Visceral Design concepts developed
                     for both the desktop and mobile versions of the website. All
                     following pictures were created using Miro.
+                    
                 </p>
+                <section class="jump-links m-y-4">
+                    <a href="#link-style" class="jump-button">Link Style</a>
+                    <a href="#nav-menus" class="jump-button">Navigation</a>
+                    <a href="#card-components" class="jump-button">Cards</a>
+                    <a href="#button-components" class="jump-button">Buttons</a>
+                    <a href="#forms" class="jump-button">Forms</a>
+                </section>
+                <div class="glow-divider"></div>
                 <!--link-->
-                <article>
+                <article id="link-style">
                     <h2 class="m-t-3">Link Style</h2>
-                    <p></p>
-                    <h3>For desktop</h3>
+                    <div class="glow-divider"></div>
+                    <p>
+                        Links on this website follow a classic and accessible
+                        style for clear recognition and usability. All
+                        hyperlinks are displayed in blue text with an underline,
+                        indicating they are clickable elements.
+                    </p>
 
-                    <!-- gallery of small images -->
-                    <section class="gallery m-t-3">
-                        <!--desktop-->
+                    <ul>
+                        <li>
+                            <strong>Default State:</strong> Blue color (#0000EE)
+                            with an underline for high visibility.
+                        </li>
+                        <li>
+                            <strong>Hover State:</strong> A slightly lighter
+                            blue (#00bfff) with the underline retained to
+                            maintain consistency.
+                        </li>
+                        <li>
+                            <strong>Visited State:</strong> Purple (#800080) to
+                            help users identify previously visited pages.
+                        </li>
+                        <li>
+                            <strong>Focus State:</strong> A visible outline for
+                            keyboard users to support accessibility.
+                        </li>
+                    </ul>
 
-                        <img
-                            src="assets/frame/bigscreen_homepage.jpg"
-                            alt="Homepage for desktop"
-                        />
-                    </section>
-                    <h3>For mobile</h3>
+                    <p>
+                        This link style ensures users can easily identify links
+                        across the site and interact with them confidently,
+                        following common web conventions and WCAG accessibility
+                        standards.
+                    </p>
+                    <p>
+                        Here is an link example
+                        <a href="index.html" class="link">Homepage</a>.
+                    </p>
+                    <div class="glow-divider"></div>
 
-                    <!-- gallery of small images -->
-                    <section class="gallery m-t-3">
-                        <!--moblie-->
-                        <img
-                            src="assets/frame/mobile_ log in page.jpg"
-                            alt="YOUR ANNOTATION HERE"
-                        />
-                    </section>
+                    <!--Menu-->
+                    <article id="nav-menus">
+                        <h2 class="m-t-3">Navigation & Menus</h2>
+                        <div class="glow-divider"></div>
+                        <p>
+                            The website uses a vertically gradient navigation
+                            bar transitioning from purple (#800080) at the top,
+                            through dark burgundy (#4B0022), to black (#000000)
+                            at the bottom. This design provides a bold visual
+                            identity and supports accessibility. On desktop
+                            screens, the menu appears at the top; on mobile
+                            devices, it moves to the bottom for ease of access.
+                        </p>
+                        <p>
+                            The navigation structure is divided into two parts:
+                            the left side displays the site logo alongside the
+                            main links (Home, About, Contact), while the right
+                            side contains user actions (Login, Sign In). All
+                            menu items are designed with clear focus outlines,
+                            color contrast, and hover states that meet WCAG 2.2
+                            standards.
+                        </p>
+                        <ul>
+                            <li>
+                                Gradient colors: #800080 → #4B0022 → #000000
+                                (vertical direction)
+                            </li>
+                            <li>Desktop: horizontal top navigation layout</li>
+                            <li>
+                                Mobile: navigation bar fixed at the bottom of
+                                the screen
+                            </li>
+                            <li>
+                                Interactive states include hover, visited, and
+                                focus styles
+                            </li>
+                            <li>
+                                Keyboard accessible with visible focus
+                                indicators
+                            </li>
+                        </ul>
+                        <p>
+                            The screenshot below illustrates the design and
+                            layout of the navigation menu.
+                        </p>
+
+                        <!-- gallery of small images -->
+                        <h3>For desktop</h3>
+                        <section class="gallery m-t-3">
+                            <!--desktop-->
+
+                            <img
+                                src="assets/frame/bigscreen_menu.png"
+                                alt="Menu for desktop"
+                            />
+                        </section>
+                        <h3>For mobile</h3>
+
+                        <!-- gallery of small images -->
+                        <section class="gallery m-t-3">
+                            <!--mobile-->
+
+                            <img
+                                src="assets/frame/mobile_menu.png"
+                                alt="Menu fo mobile"
+                            />
+                        </section>
+                        <div class="glow-divider"></div>
+                    </article>
+
+                    <!--Card-->
+                    <article id="card-components">
+                        <h2 class="m-t-3">Card Components</h2>
+                        <div class="glow-divider"></div>
+
+                        <p>
+                            Each card features a bold purple-to-black gradient
+                            background ( #800080 → #4b0022"→#000000), matching
+                            the site's overall aesthetic. Cards are outlined
+                            with a subtle purple border to enhance separation
+                            and visual clarity.
+                        </p>
+                        <p>
+                            Below are screenshots and brief descriptions of the
+                            different card types used throughout the interface.
+                        </p>
+
+                        <!--example-->
+                        <div class="event-card">
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/figma/events card.png"
+                                    alt="card for events"
+                                />
+                            </section>
+                            <hr class="event-card-divider" />
+                            <h3>Events Card</h3>
+                            <p>
+                                The Events Card is designed to showcase key
+                                details about upcoming or ongoing tournaments.
+                                On the left side, it displays an event-related
+                                image, providing visual context. On the right
+                                side, users can find essential information such
+                                as the event name, date, location, and a brief
+                                description.
+                            </p>
+                        </div>
+
+                        <div class="event-card">
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/figma/room card.png"
+                                    alt="card for rooms"
+                                />
+                            </section>
+                            <hr class="event-card-divider" />
+                            <h3>Rooms Card</h3>
+                            <p>
+                                The RoomCard showcases a battle room with a
+                                semi-transparent background image and a purple
+                                border. It displays the room number and a
+                                "Enter" button at the bottom, allowing users to
+                                quickly enter the room.
+                            </p>
+                        </div>
+                        <div class="event-card">
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/figma/community buttons.png"
+                                    alt="card for communities"
+                                />
+                            </section>
+                            <hr class="event-card-divider" />
+                            <h3>Community Card</h3>
+                            <p>
+                                The CommunityCard features a purple-to-black
+                                gradient background with a purple border. It
+                                includes an icon and the community name in the
+                                center, and the entire card is clickable to
+                                enter the related community page.
+                            </p>
+                        </div>
+                        <div class="glow-divider"></div>
+                    </article>
+
+                    <!--Buttons-->
+                    <article id="button-components">
+                        <h2 class="m-t-3">Buttons Components</h2>
+                        <div class="glow-divider"></div>
+                        <p>
+                            The website uses three main button styles to suit
+                            different purposes and enhance user interaction:
+                        </p>
+                        <ul>
+                            <li>
+                                <strong>Purple Gradient Buttons</strong>: Bold
+                                and eye-catching, featuring a purple-to-black
+                                gradient background (<code
+                                    >#800080 → #4B0022 → #000000</code
+                                >) with white text. These buttons are used for
+                                primary actions and to draw user attention.
+                            </li>
+                            <li>
+                                <strong>White Buttons with Black Text</strong>:
+                                Minimal and neutral, featuring a white
+                                background, black borders, and black text. These
+                                are used for secondary or supporting actions
+                                where a cleaner look is needed.
+                            </li>
+                            <li>
+                                <strong>Special Colored Buttons</strong>:
+                                Customized with unique background colors to
+                                match specific themes or content contexts, such
+                                as event types or community roles. These enhance
+                                visual communication while maintaining
+                                accessibility and consistency in size and
+                                behavior.
+                            </li>
+                        </ul>
+                        <p>
+                            All button styles follow consistent padding, font
+                            sizing, and hover/focus behaviors to ensure
+                            accessibility and visual coherence across devices.
+                        </p>
+                        <!--example-->
+                        <div class="event-card">
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/figma/section button.png"
+                                    alt="section button"
+                                />
+                            </section>
+                            <hr class="event-card-divider" />
+                            <h3>Partition Button</h3>
+                            <p>
+                                These large, eye-catching buttons appear on the
+                                main interface and follow the same bold
+                                purple-to-black vertical gradient style as the
+                                menu bar (#800080 → #4B0022 → #000000). Each
+                                button contains a centered icon with a label
+                                below. On larger screens, six buttons are
+                                displayed in a single horizontal row; on mobile
+                                devices, they adjust to a 2x3 grid layout. The
+                                second column of buttons appears slightly
+                                smaller to support responsive layout
+                                consistency.
+                            </p>
+                            <p>
+                                All buttons feature an interactive hover (or
+                                tap) effect: they slightly scale up and emit a
+                                soft purple glow from the border. This effect
+                                enhances visual feedback and applies both on
+                                desktop (via hover) and mobile devices (via
+                                tap), ensuring a consistent user experience
+                                across platforms.
+                            </p>
+                        </div>
+                        <div class="event-card">
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/figma/small buttons.png"
+                                    alt="small buttons"
+                                />
+                            </section>
+                            <hr class="event-card-divider" />
+                            <h3>Small buttons</h3>
+                            <p>
+                                This group includes various utility buttons used
+                                throughout the interface. Examples include the
+                                white-background “More” button from the card
+                                components, the "Enter" button, a purple
+                                gradient "Search" button, and a dedicated button
+                                linking to the official Facebook page. These
+                                buttons are smaller in size but maintain the
+                                site's unified design language.
+                            </p>
+                            <p>
+                                Buttons with a purple gradient background scale
+                                up on hover and shift to a solid purple color.
+                                Other button styles trigger a glowing purple
+                                border effect on hover. On mobile devices, these
+                                effects are activated via tap, maintaining
+                                consistent interactive feedback across all
+                                platforms.
+                            </p>
+                        </div>
+                        <div class="event-card">
+                            <div class="cards-container">
+                                <div class="feature-card">
+                                    <img
+                                        src="assets/about.svg"
+                                        alt="About"
+                                        class="card-image"
+                                    />
+                                    <div class="card-label">About</div>
+                                </div>
+                                <div class="feature-card">
+                                    <img
+                                        src="assets/rank.svg"
+                                        alt="Rank"
+                                        class="card-image"
+                                    />
+                                    <div class="card-label">Rank</div>
+                                </div>
+                                <div class="feature-card">
+                                    <img
+                                        src="assets/events.svg"
+                                        alt="Events"
+                                        class="card-image"
+                                    />
+                                    <div class="card-label">Events</div>
+                                </div>
+                                <div class="feature-card">
+                                    <img
+                                        src="assets/howtoplay.svg"
+                                        alt="How to Play"
+                                        class="card-image"
+                                    />
+                                    <div class="card-label">How to Play</div>
+                                </div>
+                                <div class="feature-card">
+                                    <img
+                                        src="assets/forum.svg"
+                                        alt="Forum"
+                                        class="card-image"
+                                    />
+                                    <div class="card-label">Forum</div>
+                                </div>
+                                <div class="feature-card">
+                                    <img
+                                        src="assets/contact.svg"
+                                        alt="Contact"
+                                        class="card-image"
+                                    />
+                                    <div class="card-label">Contact</div>
+                                </div>
+                            </div>
+                            <div class="button-container">
+                                <a href="#" class="button">More</a>
+                                <a href="#" class="button-secondary">Search</a>
+                            </div>
+
+                            <hr class="event-card-divider" />
+
+                            <h3>
+                                Here are some buttons have implemented functions
+                            </h3>
+                        </div>
+
+                        <div class="glow-divider"></div>
+                    </article>
+
+                    <!--Form-->
+                    <article id="forms">
+                        <h2 class="m-t-3">Forms</h2>
+                        <div class="glow-divider"></div>
+                    </article>
+
                     <!-- Large Image Viewer -->
                     <aside class="viewer" id="viewer" aria-hidden="true">
                         <button
@@ -139,86 +486,11 @@
                         <p id="viewer-caption"></p>
                     </aside>
                 </article>
-
-                <!--Menu-->
-                <article>
-                    <h2 class="m-t-3">Navigation & Menus</h2>
-                </article>
-
-                <!--Card-->
-                <article>
-                    <h2 class="m-t-3">Card Components</h2>
-                    <div class="cards-container">
-                        <div class="feature-card">
-                            <img
-                                src="assets/about.svg"
-                                alt="About"
-                                class="card-image"
-                            />
-                            <div class="card-label">About</div>
-                        </div>
-                        <div class="feature-card">
-                            <img
-                                src="assets/rank.svg"
-                                alt="Rank"
-                                class="card-image"
-                            />
-                            <div class="card-label">Rank</div>
-                        </div>
-                        <div class="feature-card">
-                            <img
-                                src="assets/events.svg"
-                                alt="Events"
-                                class="card-image"
-                            />
-                            <div class="card-label">Events</div>
-                        </div>
-                        <div class="feature-card">
-                            <img
-                                src="assets/howtoplay.svg"
-                                alt="How to Play"
-                                class="card-image"
-                            />
-                            <div class="card-label">How to Play</div>
-                        </div>
-                        <div class="feature-card">
-                            <img
-                                src="assets/forum.svg"
-                                alt="Forum"
-                                class="card-image"
-                            />
-                            <div class="card-label">Forum</div>
-                        </div>
-                        <div class="feature-card">
-                            <img
-                                src="assets/contact.svg"
-                                alt="Contact"
-                                class="card-image"
-                            />
-                            <div class="card-label">Contact</div>
-                        </div>
-                    </div>
-                </article>
-
-                <!--Buttons-->
-                <article>
-                    <h2 class="m-t-3">Buttons Components</h2>
-                    <p>The following is the button style of the website</p>
-                    <div class="button-container">
-                        <a href="#" class="button">More</a>
-                        <a href="#" class="button-secondary">Search</a>
-                    </div>
-                </article>
-
-                <!--Form-->
-                <article>
-                    <h2 class="m-t-3">Forms</h2>
-                </article>
             </div>
         </main>
 
         <!-- END: PAGE STRUCTURE -->
         <!--linking external javacripts-->
-        <script type="module" src="js/visceral_design.js"></script>
+        <script type="module" src="js/behavioural_design.js"></script>
     </body>
 </html>

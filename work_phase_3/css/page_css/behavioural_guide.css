@@ -1,0 +1,112 @@
+.link {
+    color: #0000ee !important; /* 标准蓝色 */
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+/* 鼠标悬停时变亮一点 */
+.link:hover {
+    color: var(--link-color) !important; /* DodgerBlue */
+}
+
+/* 用户访问过的链接 */
+.link:visited {
+    color: var(--accent-color); /* 紫色，常用于已访问链接 */
+}
+
+/* 键盘聚焦时可见轮廓，提升可访问性 */
+.link:focus {
+    outline: 2px solid var(--link-color) !important;
+    outline-offset: 2px;
+}
+
+/* 事件卡片的主体样式 */
+.event-card {
+    width: 90vw;
+    background: #000000; /* 黑色背景 */
+    border: 2px solid #800080; /* 紫色边框 */
+    box-shadow: none;
+    border-radius: 0; /* 去除圆角 */
+    color: white;
+    text-align: center;
+    margin: 1rem auto;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    max-width: 900px; /* 限制最大宽度，避免过大 */
+}
+
+.event-card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.event-card-description {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+.event-card-divider {
+    border: 0;
+    height: 2px;
+    background-color: #800080; /* 紫色分界线 */
+    margin: 1rem auto;
+    width: 80%; /* 分界线宽度占卡片的80% */
+}
+
+/* 鼠标悬停效果 */
+.event-card:hover {
+    border-color: #da70d6; /* 悬停时紫色边框发亮 */
+    box-shadow: 0 0 10px #da70d6; /* 发光效果 */
+}
+
+/* 移动端优化 */
+@media (max-width: 600px) {
+    .event-card {
+        width: 95vw; /* 在移动设备上使卡片宽度接近视口 */
+        margin: 0.5rem auto;
+    }
+
+    .event-card-description {
+        font-size: 0.9rem; /* 在小屏幕上减少字体大小 */
+    }
+}
+
+.jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.jump-button {
+    background: var(--primary-color);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid purple; /* 紫色边框 */
+    border-radius: 0;          /* 直角边框 */
+    font-size: 1rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.jump-button:hover,
+.jump-button:focus {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px 2px rgba(128, 0, 128, 0.7); /* 荧光效果 */
+    outline: none;
+    border-color: #cc00ff; /* 悬停时边框加亮 */
+}
+
+@media (max-width: 600px) {
+    .jump-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .jump-button {
+        width: 100%;
+        font-size: 1.05rem;
+    }
+}
