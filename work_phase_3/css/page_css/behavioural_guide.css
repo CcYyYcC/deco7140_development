@@ -1,3 +1,6 @@
+@import "../component_skeletons/behavioural_guide.css";
+
+
 .link {
     color: #0000ee !important; /* 标准蓝色 */
     text-decoration: underline;
@@ -85,10 +88,11 @@
     color: white;
     padding: 0.75rem 1.5rem;
     border: 2px solid purple; /* 紫色边框 */
-    border-radius: 0;          /* 直角边框 */
+    border-radius: 0; /* 直角边框 */
     font-size: 1rem;
     text-decoration: none;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+        border-color 0.2s ease;
 }
 
 .jump-button:hover,
@@ -109,4 +113,77 @@
         width: 100%;
         font-size: 1.05rem;
     }
+}
+
+/* 输入框荧光紫边框样式 */
+.glow-input {
+    width: 90%;
+    padding: 0.75rem;
+    border: 2px solid var(--accent-color);
+    background: var(--background-color);
+    color: white;
+    border-radius: 0;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    box-shadow: none;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.glow-input:focus {
+    border-color: var(--accent-color);
+    outline: none;
+    box-shadow: 0 0 8px 2px rgba(204, 0, 255, 0.5);
+}
+
+/* 标签与输入框分组 */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.jump-button {
+    background: var(--primary-color);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid purple;
+    border-radius: 0;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+        border-color 0.2s ease;
+    cursor: pointer;
+}
+
+.jump-button:hover,
+.jump-button:focus {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px 2px rgba(128, 0, 128, 0.7);
+    outline: none;
+    border-color: #cc00ff;
+}
+
+/* 响应式优化 */
+@media (max-width: 600px) {
+    .form-group {
+        width: 100%;
+    }
+
+    .jump-button {
+        width: 100%;
+        font-size: 1.05rem;
+    }
+}
+
+.feedback-box {
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 2px solid purple;
+    background-color: rgba(255, 255, 255, 0.05); /* 半透明背景 */
+    color: white;
+    border-radius: 4px;
+    box-shadow: 0 0 8px 2px rgba(204, 0, 255, 0.3); /* 荧光柔光 */
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    min-height: 2.5rem;
 }

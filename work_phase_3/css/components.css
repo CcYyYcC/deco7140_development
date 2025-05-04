@@ -7,6 +7,17 @@
     margin-top: 20px;
     margin-bottom: 20px;
 }
+.highlight-text {
+    font-weight: bold;
+    color: #00bfff; /* Bright cyan color */
+    text-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.highlight-text:hover {
+    color: #ffffff; /* White on hover */
+    text-shadow: 0 0 20px #00bfff, 0 0 30px #00bfff;
+}
 
 /* Helper classes for margin */
 .m-y-20 {
@@ -441,7 +452,7 @@ nav a.active {
     z-index: 1;
 }
 
-/*  悬停特效 */ 
+/*  悬停特效 */
 .feature-card:hover {
     /* 光效增强 */
     box-shadow: 0 0 25px 8px rgba(128, 0, 128, 0.6),
@@ -454,7 +465,7 @@ nav a.active {
     filter: brightness(1.1);
 }
 
-/*  文字标签 */ 
+/*  文字标签 */
 .card-label {
     /* 定位 */
     position: absolute;
@@ -477,7 +488,7 @@ nav a.active {
     animation: text-glow 1s infinite alternate;
 }
 
-/*  动画定义 */ 
+/*  动画定义 */
 @keyframes text-glow {
     from {
         text-shadow: 0 0 10px var(--accent-color);
@@ -579,7 +590,6 @@ nav a.active {
         flex: 1 1 calc(33% - 1rem); /* 每行3个卡片 */
     }
 }
-
 
 /*button style*/
 /*白色more按钮*/

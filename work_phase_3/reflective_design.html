@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>visceral_design</title>
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/style_guide.css" />
+        <link rel="stylesheet" href="css/page_css/visceral_design.css" />
+        <link rel="stylesheet" href="css/page_css/behavioural_guide.css" />
+        <link rel="stylesheet" href="css/page_css/reflective_design.css" />
+        <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
+    </head>
+
+    <body>
+        <!-- START: PAGE STRUCTURE -->
+        <!-- 添加到其他界面 -->
+
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html"><span class="icon">🏠</span></a>
+                </li>
+                <li>
+                    <a href="site_map.html"><span class="icon">🧭</span></a>
+                </li>
+
+                <!-- [改动]：给 style guide 加 has-dropdown-mobile -->
+                <li class="has-dropdown-mobile">
+                    <a href="style_guide.html"><span class="icon">🎨</span></a>
+
+                    <!-- [新增] 隐藏的复选框，用于切换下拉 -->
+                    <input
+                        type="checkbox"
+                        id="toggle-style"
+                        class="toggle-dropdown-mobile"
+                    />
+
+                    <!-- [新增] 箭头，绑定到上面复选框 -->
+                    <label for="toggle-style" class="dropdown-arrow"></label>
+
+                    <!-- 下拉菜单 -->
+                    <ul class="dropdown-mobile">
+                        <li>
+                            <a href="style_guide.html">Style Guide</a>
+                        </li>
+                        <li>
+                            <a href="behavioural_design.html"
+                                >Behavioural Guide</a
+                            >
+                        </li>
+                        <li>
+                            <a href="visceral_design.html">Visceral Design</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="ethical_response.html"
+                        ><span class="icon">⚖️</span></a
+                    >
+                </li>
+                <li>
+                    <a href="genai_mt_acknowledgement.html"
+                        ><span class="icon">🤖</span></a
+                    >
+                </li>
+            </ul>
+        </nav>
+
+        <!-- 桌面端导航 -->
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">WP3 Home</a></li>
+                <li><a href="site_map.html">Site Map</a></li>
+
+                <li class="has-dropdown-desktop">
+                    <a href="reflective_design.html" class="active"
+                        >Reflective Design</a
+                    >
+                    <ul class="dropdown-desktop">
+                        <li>
+                            <a href="style_guide.html">Style Guide</a>
+                        </li>
+                        <li>
+                            <a href="behavioural_design.html"
+                                >Behavioural Guide</a
+                            >
+                        </li>
+                        <li>
+                            <a href="visceral_design.html">Visceral Design</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a href="ethical_response.html">Ethics Response</a></li>
+                <li><a href="genai_mt_acknowledgement.html">Gen AI</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="container">
+                <!--index-->
+                <h4>Homepage > Style Guide > Reflective Design</h4>
+
+                <h1 class="m-y-5">Reflective Design</h1>
+                <div class="glow-divider"></div>
+                <p>
+                    The Reflective Design interface explores the integration of
+                    value mapping, imagery, and tone language to enhance the
+                    user experience. It thoughtfully expresses values through
+                    design elements, ensuring inclusivity and accessibility. It
+                    also includes reports and reflections on any issues present
+                    on the website, aiming for continuous improvement of user
+                    interaction and overall design.
+                </p>
+                <section class="jump-links m-y-4">
+                    <a href="#values-mapping" class="jump-button">Values Mapping</a>
+                    <a href="#imag&tone" class="jump-button">Imagery and Tone</a>
+                    <a href="#language&expression" class="jump-button">Language and Expression</a>
+                    <a href="#Seeing ourselves" class="jump-button">Seeing ourselves</a>
+                    <a href="#report" class="jump-button">Issue Report</a>
+                </section>
+                <div class="glow-divider"></div>
+                <!--mapping-->
+                <article id="values-mapping">
+                    <h2 class="m-t-3">Values Mapping</h2>
+                    <div class="glow-divider"></div>
+                    <p>
+                        Value Mapping is a method that directly connects core
+                        user values to design decisions, aiming to ensure that
+                        product features align with user needs, ethical goals,
+                        and accessibility standards. In this project, we use
+                        value mapping to link key values of the fighting game
+                        community—such as inclusiveness, guidance, and a sense
+                        of connection—with specific design elements and relevant
+                        WCAG 2.2 accessibility criteria. This creates a
+                        meaningful bridge between user experience,
+                        accessibility, and cultural identity.
+                    </p>
+                    <div class="value-card">
+                        <h3>Inclusiveness</h3>
+                        <p>
+                            <strong>Design Implication:</strong> Support users
+                            of varying skill levels through accessible design.
+                        </p>
+                        <em
+                            ><strong>Annotation:</strong> Many fighting game
+                            beginners feel lost, and inclusive design helps
+                            build confidence and encourages participation.</em
+                        >
+
+                        <div class="section-title">Specific Elements:</div>
+                        <ul>
+                            <li>
+                                Tiered matchmaking system: Avoid having
+                                beginners face experienced players to create a
+                                fair learning environment.
+                            </li>
+                            <li>
+                                Beginner and advanced tutorials: Push content
+                                based on user skill level to lower entry
+                                barriers.
+                            </li>
+                            <li>
+                                Clear icons and text: Use simple and intuitive
+                                language to aid in understanding interface
+                                functions.
+                            </li>
+                        </ul>
+
+                        <div class="section-title">
+                            WCAG 2.2 Corresponding Standards:
+                        </div>
+                        <div class="wcag">
+                            - 3.1.5 Reading Level<br />
+                            - 1.3.1 Info and Relationships<br />
+                            - 2.1.1 Keyboard Operability
+                        </div>
+                    </div>
+
+                    <div class="value-card">
+                        <h3>Guidance</h3>
+                        <p>
+                            <strong>Design Implication:</strong> Provide clear
+                            pathways and interaction cues.
+                        </p>
+                        <em
+                            ><strong>Annotation:</strong> Especially for
+                            first-time users, a clear navigation system can
+                            reduce anxiety and confusion.</em
+                        >
+
+                        <div class="section-title">Specific Elements:</div>
+                        <ul>
+                            <li>
+                                Fixed navigation bar and clear labels: Help
+                                users know their position on the page at all
+                                times.
+                            </li>
+                            <li>
+                                Prominent buttons and guiding language: Phrases
+                                like "How to play" encourage exploration.
+                            </li>
+                            <li>
+                                Hover tips and focus feedback: Provide visual
+                                feedback for mouse or keyboard interactions.
+                            </li>
+                        </ul>
+
+                        <div class="section-title">
+                            WCAG 2.2 Corresponding Standards:
+                        </div>
+                        <div class="wcag">
+                            - 2.4.4 Link Purpose<br />
+                            - 1.4.13 Content Hover and Focus<br />
+                            - 2.4.6 Headings and Labels
+                        </div>
+                    </div>
+
+                    <div class="value-card">
+                        <h3>Community Engagement & Connection</h3>
+                        <p>
+                            <strong>Design Implication:</strong> Create spaces
+                            and opportunities for players to interact and feel a
+                            sense of belonging.
+                        </p>
+                        <em
+                            ><strong>Annotation:</strong> Positive interaction
+                            helps build community engagement and reduces
+                            isolation.</em
+                        >
+
+                        <div class="section-title">Specific Elements:</div>
+                        <ul>
+                            <li>
+                                Categorized forums and interactive components:
+                                Encourage users to discuss shared interests.
+                            </li>
+                            <li>
+                                Post and reply mechanisms: Reinforce community
+                                interaction and increase participation.
+                            </li>
+                        </ul>
+
+                        <div class="section-title">
+                            WCAG 2.2 Corresponding Standards:
+                        </div>
+                        <div class="wcag">
+                            - 1.3.1 Info and Relationships<br />
+                            - 2.4.1 Avoid Blocking<br />
+                            - 3.3.3 Error Suggestions
+                        </div>
+                    </div>
+
+                    <div class="value-card">
+                        <h3>Sharing & Learning</h3>
+                        <p>
+                            <strong>Design Implication:</strong> Support
+                            knowledge exchange through well-structured content.
+                        </p>
+                        <em
+                            ><strong>Annotation:</strong> Peer-to-peer learning
+                            is a key driver of community growth.</em
+                        >
+
+                        <div class="section-title">Specific Elements:</div>
+                        <ul>
+                            <li>
+                                Tutorial section (text/video/tips): Support
+                                various learning preferences (visual, auditory).
+                            </li>
+                        </ul>
+
+                        <div class="section-title">
+                            WCAG 2.2 Corresponding Standards:
+                        </div>
+                        <div class="wcag">
+                            - 1.3.2 Meaningful Sequence<br />
+                            - 3.3.1 Error Identification
+                        </div>
+                    </div>
+
+                    <div class="value-card">
+                        <h3>Competitive Tournaments</h3>
+                        <p>
+                            <strong>Design Implication:</strong> Spark player
+                            interest and engagement by making current
+                            tournaments highly visible and easy to explore.<br />
+                        </p>
+                        <em
+                            ><strong>Annotation:</strong> By prominently
+                            displaying recent and popular events, players are
+                            encouraged to follow competitive play, stay informed
+                            about the scene, and feel more invested in the
+                            game.</em
+                        >
+
+                        <p><strong>Specific Elements:</strong></p>
+                        <ul>
+                            <li>
+                                <strong>Featured Event Display:</strong>
+                                Highlight recent or trending tournaments to
+                                catch users' attention and showcase the ongoing
+                                competitive landscape.
+                            </li>
+                            <li>
+                                <strong>"Learn More" Links:</strong> Provide
+                                accessible links for each event to view detailed
+                                information, such as schedules, rules, or how to
+                                join, supporting both newcomers and active
+                                participants.
+                            </li>
+                        </ul>
+
+                        <p>
+                            <strong>WCAG 2.2 Corresponding Standards:</strong>
+                        </p>
+                        <ul>
+                            <li>3.3.4 Error Prevention</li>
+                            <li>1.3.1 Info and Relationships</li>
+                        </ul>
+                    </div>
+
+                    <div class="value-card">
+                        <h3>Atmosphere & Culture</h3>
+                        <p>
+                            <strong>Design Implication:</strong> Visually
+                            reflect fighting game culture and aesthetics.
+                        </p>
+                        <em
+                            ><strong>Annotation:</strong> Enhancing cultural
+                            belonging and creating an immersive experience.</em
+                        >
+
+                        <div class="section-title">Specific Elements:</div>
+                        <ul>
+                            <li>
+                                Dark background with strong purple neon color
+                                scheme: Reference arcade culture, creating an
+                                atmosphere of energy and vibrancy.
+                            </li>
+                            <li>
+                                Hover animation feedback: Enhance gamified
+                                experience and add energy to the interface.
+                            </li>
+                        </ul>
+
+                        <div class="section-title">
+                            WCAG 2.2 Corresponding Standards:
+                        </div>
+                        <div class="wcag">
+                            - 1.4.3 Contrast (Minimum)<br />
+                            - 2.2.2 Pause, Stop, Hide (Animation Control)
+                        </div>
+                    </div>
+                    <div class="glow-divider"></div>
+                </article>
+                <!--Imagery,tone-->
+                <article id="imag&tone">
+                    <h2 class="m-t-3">Imagery and Tone</h2>
+                    <div class="glow-divider"></div>
+                    <section class="value-card">
+                        <h3>Website Identity</h3>
+                        <p>
+                            The website should have an
+                            <span class="highlight-text">
+                                inclusive, competitive, and immersive identity </span
+                            >. Its main audience is fighting game fans, from
+                            beginners to experienced players. The design
+                            reflects the energy of the fighting game world while
+                            creating a welcoming space for learning, community,
+                            and growth. The strong use of neon purple and black
+                            gives the site a bold look that matches the game's
+                            style and enhances the user experience.
+                        </p>
+                        <p>
+                            The site will provide easy access to ranked matches,
+                            tutorials, and community interactions, all while
+                            making users feel part of a larger, vibrant gaming
+                            culture.
+                        </p>
+                    </section>
+
+                    <section class="value-card">
+                        <h3>Intended Identity & Emotional Tone</h3>
+                        <p>
+                            The site presents a
+                            <span class="highlight-text">
+                                bold and competitive identity </span
+                            >, fostering a strong sense of belonging and
+                            confidence. Its energetic, immersive tone is
+                            achieved through vibrant visual contrasts and
+                            glowing effects that reflect the fighting game
+                            culture.
+                        </p>
+                        <p>
+                            Emotionally, the tone is both motivating and
+                            welcoming, designed to inspire newcomers while
+                            celebrating skill mastery and community engagement.
+                        </p>
+                    </section>
+                    <!--img-->
+                    <section class="value-card">
+                        <h3 class="rubik-heading m-y-2">Imagery Examples</h3>
+
+                        <ul>
+                            <li>
+                                <strong>Image 1 for Homepage </strong>
+                                — A strong image of various fighter characters
+                                poised and ready for action. The lineup shows a
+                                sense of power and anticipation, setting the
+                                stage for intense competition and energy.
+                            </li>
+
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/site_img/hompage.jpg"
+                                    alt="Fighter Character Lineup"
+                                />
+                            </section>
+                            <p>
+                                Image source:
+                                <a
+                                    href="https://www.redbull.com/au-en/street-fighter-6-fighter-characters-overview"
+                                    class="link"
+                                    >Red Bull - Street Fighter 6 Fighter
+                                    Characters Overview</a
+                                >
+                            </p>
+
+                            <li>
+                                <strong>Image 2 for forum page </strong>
+                                — A bright and soft-toned image that evokes a
+                                sense of inclusiveness, showing active
+                                engagement within the community
+                            </li>
+
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/site_img/forum.jpg"
+                                    alt="Community Page Snapshot"
+                                />
+                            </section>
+                            <p>
+                                Image source:
+                                <a
+                                    href="https://www.redbull.com/au-en/street-fighter-6-season-2-features"
+                                    class="link"
+                                    >Red Bull - Street Fighter 6 Season 2
+                                    Features</a
+                                >
+                            </p>
+                            <li>
+                                <strong>Image 3 for battle page</strong> — A
+                                dramatic image of two fighters in battle, with
+                                intense color contrasts and a fierce sense of
+                                opposition, perfectly capturing the competitive
+                                and high-energy nature of the page.
+                            </li>
+                            <section class="gallery m-t-3">
+                                <img
+                                    src="assets/site_img/rank.jpg"
+                                    alt="Combat Page Showdown"
+                                />
+                            </section>
+                            <p>
+                                Image source:
+                                <a
+                                    href="https://www.cbr.com/dark-secrets-street-fighter-akuma/"
+                                    class="link"
+                                    >CBR - Dark Secrets of Street Fighter's
+                                    Akuma</a
+                                >
+                            </p>
+                        </ul>
+                    </section>
+                    <section class="value-card">
+                        <h3>Homepage Text Example</h3>
+                        <p class="m-y-2">
+                            <span class="font-example">
+                                Welcome to the Ultimate Fighting !<br />
+                                Learn, fight, and level up — together.
+                            </span>
+                        </p>
+                        <p class="m-y-2">
+                            This short message sets a
+                            <span class="highlight-text">
+                                dynamic and inclusive
+                            </span>
+                            tone, welcoming users into a competitive yet
+                            community-driven space. It highlights learning,
+                            action, and connection — the core experiences
+                            offered by the site. Its strong language aligns with
+                            the energetic design and reinforces the identity of
+                            a growth-focused fighting game hub.
+                        </p>
+                    </section>
+                    <div class="glow-divider"></div>
+                </article>
+                <!--language expression-->
+                <article id="language&expression">
+                    <h2 class="m-t-3">Language & Expression</h2>
+                    <div class="glow-divider"></div>
+                    <section class="value-card">
+                        <h3>Checklist</h3>
+                        <ul>
+                            <li>
+                                Use neutral terms like “beginner” or “new
+                                player” instead of derogatory ones like “noob”
+                            </li>
+                            <li>
+                                If fighting game jargon is included, explain it
+                                or provide plain-language alternatives
+                            </li>
+                            <li>
+                                Keep tone respectful and encouraging, avoiding
+                                blame or condescension
+                            </li>
+                            <li>
+                                Terms and descriptions should support learning
+                                and be accessible to a general audience
+                            </li>
+                            <li>
+                                Follow WCAG 3.1.1: Language should be readable
+                                by users with a basic level of English
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="value-card">
+                        <h3>Text Revision</h3>
+
+                        <div class="text-revision">
+                            <div class="original-text">
+                                <strong>Original Text:</strong>
+                                <p>
+                                    If you keep losing in neutral, your movement
+                                    and anti-airs aren't good enough. Getting
+                                    stunned just means you didn't learn how to
+                                    block or escape pressure properly. Don't
+                                    mash like a noob.
+                                </p>
+                            </div>
+
+                            <div class="arrow">
+                                <span>&#8594;</span>
+                            </div>
+
+                            <div class="revised-text">
+                                <strong>Revised Text:</strong>
+                                <p>
+                                    If you often get hit during neutral—when
+                                    both players are moving and looking for an
+                                    opening—it may help to slow down, observe
+                                    your opponent, and be more selective with
+                                    your actions.
+                                </p>
+                                <p>
+                                    Being stunned happens when you take a lot of
+                                    hits in a row without blocking. To avoid it,
+                                    try learning defensive options like
+                                    blocking, backdashing, or jumping away to
+                                    escape pressure safely.
+                                </p>
+                            </div>
+                        </div>
+
+                        <h3>Annotation</h3>
+                        <p>
+                            This revision replaces the negative term “noob” with
+                            inclusive language. The tone has been softened to
+                            encourage learning rather than blame. Jargon like
+                            “neutral” and “stun” is introduced but immediately
+                            explained in context to support understanding for
+                            beginners.
+                        </p>
+                        <ul>
+                            <li>
+                                <strong>Target Users</strong>: Newcomers and
+                                casual players trying to understand fighting
+                                game basics
+                            </li>
+                            <li>
+                                <strong>User Needs Addressed</strong>: Avoid
+                                elitist terms, explain technical language, keep
+                                a positive learning tone
+                            </li>
+                            <li>
+                                <strong>Client Goals Supported</strong>:
+                                Promotes a more inclusive, beginner-friendly
+                                environment
+                            </li>
+                            <li>
+                                <strong>User Feedback Response </strong>:
+                                Reflects user desire for less judgmental, more
+                                welcoming learning resources
+                            </li>
+                        </ul>
+                    </section>
+                    <div class="glow-divider"></div>
+                </article>
+                <!--get info-->
+                <article id="Seeing ourselves">
+                    <h2 class="m-t-3">Seeing ourselves</h2>
+
+                    <div class="glow-divider"></div>
+
+                    <section class="value-card">
+                        <p>
+                            This space invites players to shape their experience
+                            directly. Users can choose communities they connect
+                            with, share messages, and explore how others are
+                            playing and learning. By engaging here, players
+                            don't just observe the site—they help build it.
+                        </p>
+                        <p>
+                            Whether picking a favorite group, leaving a comment,
+                            or joining a discussion, every action strengthens
+                            connection and belonging. It's designed to make each
+                            player feel seen—not just as a visitor, but as part
+                            of something growing together.
+                        </p>
+
+                        <section id="community-list"></section>
+                    </section>
+                </article>
+                <!--report-->
+                <article id="report">
+                    <h2 class="m-t-3">Issue Report</h2>
+                    <div class="glow-divider"></div>
+
+                    <section class="value-card">
+                        <h3>
+                            Issue 1: Background image lacks text alternative
+                            (feature-card)
+                        </h3>
+
+                        <div class="section-title">WCAG Criteria:</div>
+                        <div class="wcag">-1.1.1 Non-text Content</div>
+
+                        <p>
+                            <strong>Affected Element:</strong> div with class
+                            "feature-card"
+                        </p>
+                        <p>
+                            <strong>Impact:</strong> Users who rely on system
+                            high contrast mode may not see background images. If
+                            those images carry important meaning, users will
+                            miss that information completely.
+                        </p>
+                        <p>
+                            <strong>Solution:</strong> Ensure that any important
+                            visual content presented in background images on
+                            buttons is also described with text. For example, if
+                            a button like "How to Play" or "Contact" has a
+                            background image, you can use the aria-label
+                            attribute to provide a descriptive alternative.
+                        </p>
+                    </section>
+                    <section class="value-card">
+                        <h3>
+                            Issue 2: Missing fieldset to group related input
+                            elements
+                        </h3>
+
+                        <div class="section-title">WCAG Criteria:</div>
+                        <div class="wcag">
+                            -1.3.1 Info and Relationships Content
+                        </div>
+                        <p>
+                            <strong>Affected Element:</strong> Input field for
+                            uploading a photo
+                        </p>
+                        <p>
+                            <strong>Impact:</strong> Without clear grouping,
+                            users of screen readers may find it difficult to
+                            understand how different form fields relate to each
+                            other, making the form harder to use or complete.
+                        </p>
+                        <p>
+                            <strong>Solution:</strong> Group related form inputs
+                            together using a fieldset element, and provide a
+                            short heading (legend) to explain what the group is
+                            for. This gives context and improves navigation for
+                            assistive technologies.
+                        </p>
+                    </section>
+                    <section class="value-card">
+                        <h3>
+                            Issue 3: Background image lacks text alternative
+                            (nav-desktop)
+                        </h3>
+
+                        <div class="section-title">WCAG Criteria:</div>
+                        <div class="wcag">-1.1.1 Non-text Content</div>
+                        <p>
+                            <strong>Affected Element:</strong> Navigation
+                            section with ID "nav-desktop"
+                        </p>
+                        <p>
+                            <strong>Impact:</strong> If the navigation depends
+                            on background images for its layout or icons, those
+                            may be hidden in high contrast mode, confusing users
+                            who depend on visual clarity or keyboard navigation.
+                        </p>
+                        <p>
+                            <strong>Solution:</strong> Provide a clear text
+                            description of the navigation purpose, either inside
+                            the navigation element or as accessible text. Avoid
+                            relying solely on visual images to communicate
+                            meaning.
+                        </p>
+                    </section>
+
+                    <section id="community-list"></section>
+                </article>
+
+                <div class="glow-divider"></div>
+            </div>
+        </main>
+
+        <!-- END: PAGE STRUCTURE -->
+        <!--linking external javacripts-->
+        <script type="module" src="js/reflective_design.js"></script>
+        <script type="module" src="js/view.js"></script>
+    </body>
+</html>

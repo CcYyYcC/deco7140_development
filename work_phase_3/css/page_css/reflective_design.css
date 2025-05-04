@@ -1,0 +1,168 @@
+.value-card {
+    border: 2px solid #800080;
+    background-color: #000000;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    transition: box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+    box-shadow: 0 0 12px 4px #800080;
+}
+
+.value-card h3 {
+    margin-top: 0;
+}
+
+.section-title {
+    font-weight: bold;
+    color: #cccccc;
+    margin-top: 1rem;
+}
+
+.value-card ul {
+    padding-left: 1.2rem;
+}
+
+.value-card li {
+    margin-bottom: 0.5rem;
+}
+
+.wcag {
+    background-color: #1e1e1e;
+    padding: 0.5rem;
+    border-radius: 6px;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #ddccff;
+}
+
+.font-example {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #c56eff; /* 明亮紫色文字 */
+    -webkit-text-stroke: 0.5px #ffffff; /* 白色轻描边增加清晰度 */
+    text-shadow: 0 0 4px #c56eff, 0 0 8px #8000ff, 0 0 12px #8000ff,
+        0 0 16px #400080;
+    display: inline-block;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+/* 移动端优化 */
+@media (max-width: 768px) {
+    .font-example {
+        font-size: 1.2rem;
+        padding: 0.25rem;
+    }
+}
+.link {
+    color: #0000ee !important; /* 标准蓝色 */
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+/* 鼠标悬停时变亮一点 */
+.link:hover {
+    color: var(--link-color) !important; /* DodgerBlue */
+}
+
+/* 用户访问过的链接 */
+.link:visited {
+    color: var(--accent-color); /* 紫色，常用于已访问链接 */
+}
+
+/* 键盘聚焦时可见轮廓，提升可访问性 */
+.link:focus {
+    outline: 2px solid var(--link-color) !important;
+    outline-offset: 2px;
+}
+
+/* Text Revision */
+.text-revision {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.original-text,
+.revised-text {
+    background-color: #1a1a1a; /* 浅黑背景 */
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #f0f0f0;
+    flex: 1;
+}
+
+.arrow {
+    font-size: 2.5rem; /* 控制箭头大小 */
+    color: transparent;
+    -webkit-text-stroke: 3px #a462ea; /* 更粗的描边线条 */
+    text-shadow: 0 0 4px #a462ea, 0 0 6px #8040c0;
+    background: transparent;
+    display: inline-block;
+    line-height: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .text-revision {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .original-text,
+    .revised-text {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .arrow {
+        display: none;
+    }
+}
+
+.community-card {
+    background-color: var(--background-color); /* 保持整体背景颜色 */
+    padding: 1rem; /* 保持内边距 */
+    border-radius: 12px; /* 保持圆角 */
+    display: flex; /* 使用flexbox确保name和message并排显示 */
+    justify-content: flex-start; /* 左对齐 */
+    align-items: center; /* 垂直居中对齐内容 */
+    min-height: 80px; /* 设置最小高度，确保卡片内容有足够空间 */
+
+
+}
+
+.community-name-box {
+    background-color: #333333; /* 较深的灰色背景 */
+    
+    padding: 8px;
+    
+    min-height: 80px;
+    margin-right: 0.5rem; /* name和message之间的间隔 */
+    width: 150px; /* 设置name部分的固定宽度 */
+    flex-shrink: 0; /* 防止名字部分被压缩 */
+}
+
+.community-message-box {
+    background-color: #444444; /* 中等深度的灰色背景 */
+    min-height: 80px;
+    padding: 8px;
+    
+    flex-grow: 1; /* 使message部分占满剩余空间 */
+}
+
+.community-name {
+    font-weight: bold;
+    color: #ffffff;
+    margin: 0;
+}
+
+.community-message {
+    color: #dddddd;
+    margin: 0;
+}

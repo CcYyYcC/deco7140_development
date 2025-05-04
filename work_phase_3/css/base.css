@@ -19,7 +19,7 @@
     --accent-color: #800080; /* purple, accent color */
     --text-color: #ffffff; /* White, primary text color */
     --link-color: #00bfff; /* Deep blue, link color */
-    
+
     --space-1: 0.25rem; /* 4px */
     --space-2: 0.5rem; /* 8px */
     --space-3: 0.75rem; /* 12px */
@@ -83,25 +83,28 @@ h2 {
 }
 h3 {
     font-size: 1.75rem;
-    color: #c792ea /* 24px */
+    color: #c792ea; /* 24px */
 }
 h4 {
     font-size: 1rem; /* 32px */
     font-weight: bold;
     color: var(--secondary-color);
-    flex-grow: 1; 
+    flex-grow: 1;
 }
 h5 {
     font-size: 1rem; /* 12px */
     font-weight: bold;
-    color: var(--text-color); 
+    color: var(--text-color);
 }
 h6 {
-    font-size: 0.75;
+    font-size: 1.75rem;
     font-weight: bold;
-    color: var(--secondary-color); 
+
+    color: #ffccff;
+    margin-top: 0;
 }
-p{
+
+p {
     font-size: 1rem;
 }
 p {
@@ -123,8 +126,7 @@ h4,
 h5,
 h6,
 p,
-li 
-{
+li {
     line-height: 1.5;
 }
 /* Page Title */

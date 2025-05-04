@@ -12,7 +12,7 @@
         <link rel="stylesheet" href="css/page_css/style_guide.css" />
         <link rel="stylesheet" href="css/page_css/visceral_design.css" />
         <link rel="stylesheet" href="css/page_css/behavioural_guide.css" />
-
+        <link rel="stylesheet" href="css/page_css/reflective_design.css" />
         <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
     </head>
 
@@ -51,6 +51,7 @@
                         <li>
                             <a href="visceral_design.html">Visceral Guide</a>
                         </li>
+                        <a href="reflective_design.html">Reflective Design</a>
                     </ul>
                 </li>
 
@@ -84,6 +85,7 @@
                         <li>
                             <a href="visceral_design.html">Visceral Design</a>
                         </li>
+                        <a href="reflective_design.html">Reflective Design</a>
                     </ul>
                 </li>
 
@@ -100,10 +102,12 @@
                 <h1 class="m-y-5">Behavioural Guide</h1>
                 <div class="glow-divider"></div>
                 <p>
-                    This section presents the Visceral Design concepts developed
-                    for both the desktop and mobile versions of the website. All
-                    following pictures were created using Miro.
-                    
+                    The Behavioral Design interface focuses on the design of
+                    website components, emphasizing user behavior and
+                    interaction. It includes the use of Figma for collaborative
+                    design, prototypes, and form creation, ensuring an
+                    intuitive, accessible, and cohesive user experience across
+                    different sections of the website.
                 </p>
                 <section class="jump-links m-y-4">
                     <a href="#link-style" class="jump-button">Link Style</a>
@@ -201,27 +205,28 @@
                             The screenshot below illustrates the design and
                             layout of the navigation menu.
                         </p>
+                        <section class="value-card">
+                            <!-- gallery of small images -->
+                            <h3>For desktop</h3>
+                            <section class="gallery m-t-3">
+                                <!--desktop-->
 
-                        <!-- gallery of small images -->
-                        <h3>For desktop</h3>
-                        <section class="gallery m-t-3">
-                            <!--desktop-->
+                                <img
+                                    src="assets/frame/bigscreen_menu.png"
+                                    alt="Menu for desktop"
+                                />
+                            </section>
+                            <h3>For mobile</h3>
 
-                            <img
-                                src="assets/frame/bigscreen_menu.png"
-                                alt="Menu for desktop"
-                            />
-                        </section>
-                        <h3>For mobile</h3>
+                            <!-- gallery of small images -->
+                            <section class="gallery m-t-3">
+                                <!--mobile-->
 
-                        <!-- gallery of small images -->
-                        <section class="gallery m-t-3">
-                            <!--mobile-->
-
-                            <img
-                                src="assets/frame/mobile_menu.png"
-                                alt="Menu fo mobile"
-                            />
+                                <img
+                                    src="assets/frame/mobile_menu.png"
+                                    alt="Menu fo mobile"
+                                />
+                            </section>
                         </section>
                         <div class="glow-divider"></div>
                     </article>
@@ -468,9 +473,126 @@
                         <div class="glow-divider"></div>
                     </article>
 
-                    <!--Form-->
+                    <!-- Form -->
                     <article id="forms">
                         <h2 class="m-t-3">Forms</h2>
+                        <div class="glow-divider"></div>
+
+                        
+                        <p>
+                            Forms on this website are designed to reflect the
+                            overall aesthetic and inclusive values of the
+                            fighting game community. The design emphasizes
+                            <strong>minimalist aesthetics</strong> while
+                            incorporating key accessibility features to ensure
+                            ease of use for all users.
+                        </p>
+
+                        <p>
+                            <strong
+                                >Key features of the form style include:</strong
+                            >
+                        </p>
+                        <ul>
+                            <li>
+                                <strong>Vertical Layout:</strong> Clear, stacked
+                                structure for easy navigation.
+                            </li>
+                            <li>
+                                <strong>Purple Border Inputs:</strong> Distinct
+                                purple borders for a cohesive design.
+                            </li>
+
+                            <li>
+                                <strong>Soft Glow for Focused Inputs:</strong>
+                                Submit buttons have a soft glow effect when
+                                focused, offering clear visual feedback.
+                            </li>
+                            <li>
+                                <strong>Minimalist Aesthetic:</strong> Clean
+                                design with subtle colors and simple borders.
+                            </li>
+                            <li>
+                                <strong>Mobile-Friendly:</strong> Fully
+                                responsive for smooth interaction on both mobile
+                                and desktop.
+                            </li>
+                        </ul>
+
+                        <p>
+                            These design elements not only support the visual
+                            identity of the site but also prioritize usability,
+                            creating a
+                            <strong>welcoming, functional</strong> environment
+                            for the fighting game community.
+                        </p>
+
+                        <div id="community-list">
+                            <form
+                                id="community-form"
+                                enctype="multipart/form-data"
+                                class="community-form"
+                            >
+                                <div class="form-group">
+                                    <label for="name"
+                                        >Full Name (required):</label
+                                    >
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        required
+                                        placeholder="Enter your full name"
+                                        class="glow-input"
+                                    />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email (required):</label>
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        required
+                                        placeholder="Enter a valid email address"
+                                        class="glow-input"
+                                    />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message"
+                                        >Message (optional):</label
+                                    >
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        placeholder="Introduce yourself (optional)"
+                                        class="glow-input"
+                                    ></textarea>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="photo"
+                                        >Photo (optional, max 10MB):</label
+                                    >
+                                    <input
+                                        type="file"
+                                        id="photo"
+                                        name="photo"
+                                        accept="image/*"
+                                        class="glow-input"
+                                    />
+                                </div>
+
+                                <button type="submit" class="jump-button">
+                                    Join the community
+                                </button>
+                            </form>
+
+                            <!-- Feedback message area -->
+                            <p id="form-feedback" aria-live="polite"></p>
+                        </div>
+
                         <div class="glow-divider"></div>
                     </article>
 
