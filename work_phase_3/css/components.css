@@ -7,6 +7,19 @@
     margin-top: 20px;
     margin-bottom: 20px;
 }
+
+.font-text {
+    font-weight: 700;
+    color: transparent; /* 字体内部透明 */
+    -webkit-text-stroke: 2px #c56eff; /* 边框紫色发光，调节粗细 */
+    text-shadow: 0 0 15px var(--accent-color), 0 0 20px var(--accent-color); /* 字体发光效果 */
+    display: inline-block;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+
+
 .highlight-text {
     font-weight: bold;
     color: #00bfff; /* Bright cyan color */
