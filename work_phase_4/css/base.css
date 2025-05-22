@@ -1,0 +1,139 @@
+
+/*Font Settings*/
+.rubik-heading {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Define Color & space Variables */
+:root {
+    --background-color: #000000; /* Black, main background color */
+    --primary-color: linear-gradient(
+        0deg,
+        rgba(128, 0, 128, 0.6) 0%,
+        rgba(75, 0, 130, 0.4) 60%,
+        transparent 100%
+    );
+    --secondary-color: grey; /* White, secondary highlight color */
+    --accent-color: #800080; /* purple, accent color */
+    --text-color: #ffffff; /* White, primary text color */
+    --link-color: #00bfff; /* Deep blue, link color */
+
+    --space-1: 0.25rem; /* 4px */
+    --space-2: 0.5rem; /* 8px */
+    --space-3: 0.75rem; /* 12px */
+    --space-4: 1rem; /* 16px */
+    --space-5: 1.5rem;
+    --card-size: 120px;
+}
+
+/*辅助类*/
+/* 垂直边距 */
+.m-y-1 {
+    margin-top: var(--space-1);
+    margin-bottom: var(--space-1);
+}
+.m-y-2 {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-2);
+}
+.m-y-3 {
+    margin-top: var(--space-3);
+    margin-bottom: var(--space-3);
+}
+.m-y-4 {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+/* 水平边距 */
+.m-x-1 {
+    margin-left: var(--space-1);
+    margin-right: var(--space-1);
+}
+.m-x-2 {
+    margin-left: var(--space-2);
+    margin-right: var(--space-2);
+}
+.m-x-3 {
+    margin-left: var(--space-3);
+    margin-right: var(--space-3);
+}
+.m-x-4 {
+    margin-left: var(--space-4);
+    margin-right: var(--space-4);
+}
+
+/* Apply Background Color and Text Color */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: "Rubik", sans-serif;
+}
+
+/* Typography (Using Golden Ratio) */
+h1 {
+    font-size: 4.2rem; /* 2.6 x 1.618 rounded */
+    color: var(--text-color);
+}
+
+h2 {
+    font-size: 3rem; /* 48px */
+}
+h3 {
+    font-size: 1.75rem;
+    color: #c792ea; /* 24px */
+}
+h4 {
+    font-size: 1rem; /* 32px */
+    font-weight: bold;
+    color: var(--secondary-color);
+    flex-grow: 1;
+}
+h5 {
+    font-size: 1rem; /* 12px */
+    font-weight: bold;
+    color: var(--text-color);
+}
+h6 {
+    font-size: 1.75rem;
+    font-weight: bold;
+
+    color: #ffccff;
+    margin-top: 0;
+}
+
+p {
+    font-size: 1rem;
+}
+p {
+    margin-bottom: 1.6rem;
+}
+
+/*ul li:last-child {
+    margin-bottom: 1.6rem;
+}
+
+/**/
+section {
+    margin-bottom: 2rem;
+}
+
+/*line height*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li {
+    line-height: 1.5;
+}
+/* Page Title */
+.page-title {
+    text-align: center;
+    font-size: 2rem; /* Mobile font size */
+}

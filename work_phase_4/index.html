@@ -3,12 +3,13 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>work phase 3</title>
+        <title>work phase 4</title>
         <!-- CSS Linking -->
         <link rel="stylesheet" href="css/reset.css" />
         <link rel="stylesheet" href="css/base.css" />
         <link rel="stylesheet" href="css/layout.css" />
         <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/homepage.css" />
 
         <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
     </head>
@@ -16,65 +17,153 @@
     <body>
         <!-- START: PAGE STRUCTURE -->
 
-        <!--here
-        
-        <nav id="nav-mobile" aria-label="Main Navigation">
-            <ul>
-                <li>
-                    <a href="index.html"><span class="icon">🏠</span></a>
-                </li>
-                <li>
-                    <a href="site_map.html"><span class="icon">🧭</span></a>
-                </li>
-                <li>
-                    <a href="style_guide.html"><span class="icon">🎨</span></a>
-                </li>
-                <li>
-                    <a href="ethical_response.html"
-                        ><span class="icon">⚖️</span></a
-                    >
-                </li>
-                <li>
-                    <a href="genai_mt_acknowledgement.html"
-                        ><span class="icon">🤖</span></a
-                    >
-                </li>
-            </ul>
-        </nav>
+        <!--mobile
+        <nav id="nav-mobile" aria-label="Mobile Navigation">
+            <div class="nav-left-mobile">
+                <ul class="nav-menu-mobile">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="site_map.html">Map</a></li>
+                    <li><a href="style_guide.html">Style</a></li>
+                </ul>
+            </div>
+            <div class="nav-right-mobile">
+                <a href="login.html" class="btn">Login</a>
+                <a href="signup.html" class="btn signup">Signup</a>
+            </div>
+        </nav>-->
+        <!-- HTML导航栏结构示例 -->
         <nav id="nav-desktop" aria-label="Main Navigation">
-            <ul>
-                <li>
-                    <a href="index.html" class="active">WP3 Home</a>
-                </li>
-                <li>
-                    <a href="site_map.html">Site Map</a>
-                </li>
-                <li>
-                    <a href="style_guide.html">Style Guide</a>
-                </li>
-                <li>
-                    <a href="ethical_response.html">Ethics Respone</a>
-                </li>
-                <li>
-                    <a href="genai_mt_acknowledgement.html">Gen AI</a>
-                </li>
+            <div class="nav-left">
+                <!--hambeurger-->
+                <button class="hamburger" id="hamburger-menu">☰</button>
+                <!-- ✅ logo -->
+                <img src="assets/site_img/logo.png" alt="Site Logo" class="logo" />
+            </div>
+            
+            
+            <!-- ✅ 菜单项（可折叠） -->
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <!-- ✅ 登录注册按钮（右） -->
+            <div class="nav-right">
+                <a href="#" class="btn login">Login</a>
+                <a href="#" class="btn signup">Sign up</a>
+            </div>
         </nav>
-    -->
+
+        <!---->
+
+        <header class="hero-banner">
+            <img
+                src="assets/site_img/homepage3.PNG"
+                alt="Street Fighter 6 Hero Banner"
+            />
+            <div class="glow-divider-strong"></div>
+        </header>
 
         <main>
-            <div class="container">
-                <h4>Homepage</h4>
-                <h1 class="font-text">Welcome to My WP4 Website !</h1>
-                <div class="glow-divider"></div>
-                <p>
-                    ........
-                </p>
+            <div class="container-front">
+
+                <div class="hero-content-row">
+                    <div class="hero-title">
+                        <!--主标题-->
+                        <h1 class="font-text"></h1>
+                        <img
+                            src="assets/site_img/logo.png"
+                            alt="Site Logo"
+                            class="logo-big"
+                        />
+                    </div>
+                    <!--按钮-->
+                    <div class="cards-container">
+                        <div class="feature-card">
+                            <img
+                                src="assets/icons/about.svg"
+                                alt="About"
+                                class="card-image"
+                            />
+                            <div class="card-label">About</div>
+                        </div>
+                        <div class="feature-card">
+                            <img
+                                src="assets/icons/rank.svg"
+                                alt="Rank"
+                                class="card-image"
+                            />
+                            <div class="card-label">Rank</div>
+                        </div>
+                        <div class="feature-card">
+                            <img
+                                src="assets/icons/events.svg"
+                                alt="Events"
+                                class="card-image"
+                            />
+                            <div class="card-label">Events</div>
+                        </div>
+                        <div class="feature-card">
+                            <img
+                                src="assets/icons/howtoplay.svg"
+                                alt="How to Play"
+                                class="card-image"
+                            />
+                            <div class="card-label">How to Play</div>
+                        </div>
+                        <div class="feature-card">
+                            <img
+                                src="assets/icons/forum.svg"
+                                alt="Forum"
+                                class="card-image"
+                            />
+                            <div class="card-label">Forum</div>
+                        </div>
+                        <div class="feature-card">
+                            <img
+                                src="assets/icons/contact.svg"
+                                alt="Contact"
+                                class="card-image"
+                            />
+                            <div class="card-label">Contact</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-spacer"></div>
                 
-                <div class="glow-divider"></div>
+                <h4>Homepage</h4>
+                <p>
+                    This website presents the design foundation for a proposed
+                    community hub focused on the
+                    <span class="highlight-text">fighting game scene</span>. It
+                    includes the <span class="highlight-text">sitemap</span>,
+                    <span class="highlight-text">style guide</span>,
+                    <span class="highlight-text">ethical response</span>, and
+                    <span class="highlight-text">GenAI reflection</span>
+                    developed for my client project.
+                </p>
+                <p>
+                    My aim is to create an inclusive and accessible platform
+                    where fighting game players can connect, share knowledge,
+                    and grow together—whether they're beginners or tournament
+                    veterans. Throughout this site, I reflect on both design and
+                    ethical choices, including how I used tools like AI and WCAG
+                    guidelines to support usability, inclusivity, and data
+                    responsibility.
+                </p>
+                <p>
+                    Each section shows how I planned and justified the key parts
+                    of the website, ensuring that the final product is
+                    thoughtful, user-centered, and aligned with community needs.
+                </p>
+                <div class="glow-divider-strong"></div>
             </div>
         </main>
 
         <!-- END: PAGE STRUCTURE -->
+        <!--linking external javacripts-->
+        <script type="module" src="js/main.js"></script>
     </body>
 </html>

@@ -1,0 +1,133 @@
+/* PAGE CONTAINER */
+/* Mobile */
+.container-content {
+    min-height: 100vh;
+    width: 90vw;
+    margin: 0 auto;
+}
+.container-front {
+    min-height: 100vh;
+    width: 90vw;
+    margin: 0 auto;
+}
+
+.hero-content-row {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    z-index: 2;
+}
+
+.hero-title {
+    flex: 1 1 35%;
+    max-width: 35%;
+    padding: 1rem;
+}
+
+/*调整绝对定位容器布局*/
+/* ✅ 小屏幕（< 768px） */
+@media (max-width: 767px) {
+.hero-spacer {
+    margin-top: clamp(6rem, 50vh, 22rem);  /* 小屏更大间距 */
+}
+}
+
+
+/* ✅ 大屏幕（≥ 768px） */
+@media (min-width: 768px) {
+    .hero-spacer {
+        margin-top: clamp(1rem, 8vh, 4rem); /* 大屏布局更紧凑，间距更小 */
+    }
+}
+
+/* 主页卡片容器 */
+.cards-container {
+    flex: 1 1 65%;
+    max-width: 65%;
+    display: flex;
+    flex-wrap: nowrap; /*  不换行 */
+    justify-content: space-between;
+    gap: 2px; /*  调整间距以适配 6 个按钮 */
+    padding: 1rem;
+}
+
+.glow-divider-strong {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    height: 1.5px;
+    background-color: rgba(217, 166, 230, 0.8);
+    box-shadow: 0 0 12px 5px rgba(186, 85, 211, 0.8);
+    border-radius: 4px;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+/*段落分隔线*/
+.glow-divider {
+    height: 2px;
+    width: 100%;
+    margin: 2rem 0;
+
+    /* 渐变线条 */
+    background: linear-gradient(
+        to right,
+        rgba(128, 0, 128, 0) 0%,
+        rgba(186, 85, 211, 1) 50%,
+        rgba(128, 0, 128, 0) 100%
+    );
+
+    /* 荧光效果 */
+    box-shadow: 0 0 12px 2px rgba(186, 85, 211, 0.8);
+    border: none;
+}
+/* mobile */
+@media (min-width: 768px) {
+    .container-content {
+        width: 70vw; /* 70% of viewport width */
+        margin: 0 auto;
+    }
+    .container-front {
+        width: 90vw; /* 70% of viewport width */
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content-row {
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+        width: 100%;
+        gap: 0rem; /* ✅ 设置子元素间距 */
+    }
+
+    .hero-content-row {
+        top: 40%;
+
+        flex-direction: column; /* ✅ 垂直排列 */
+        align-items: center;
+        padding: 1rem;
+        width: 100%;
+    }
+
+    .hero-title {
+        flex: none; /* ✅ 取消桌面端的 flex 比例 */
+        max-width: 100%; /* ✅ 允许撑满行宽 */
+        max-height: 80%;
+        width: 100%;
+        height: 80%;
+        text-align: center;
+        margin-bottom: 0.25rem; /* ✅ 更小的底部间距 */
+        padding: 0.5rem 1rem; /* 可调节内部空间 */
+    }
+}

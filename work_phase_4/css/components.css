@@ -1,0 +1,316 @@
+/* Hero Banner Section */
+
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 75vh;
+
+    overflow: hidden;
+    margin-top: -100px;
+    padding-top: 100px;
+    z-index: 0;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    z-index: 0;
+    position: relative;
+}
+
+/*荧光字体效果*/
+.font-text {
+    font-weight: 700;
+    color: transparent; /* 字体内部透明 */
+    -webkit-text-stroke: 2px #c56eff; /* 边框紫色发光，调节粗细 */
+    text-shadow: 0 0 15px var(--accent-color), 0 0 20px var(--accent-color); /* 字体发光效果 */
+    display: inline-block;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .font-text {
+        font-size: 1.5rem; /* ✅ 移动端缩小字体 */
+        -webkit-text-stroke: 1px #c56eff;
+    }
+}
+
+/*链接样式*/
+.link {
+    color: #0000ee !important; /* 标准蓝色 */
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+/* 鼠标悬停时变亮一点 */
+.link:hover {
+    color: var(--link-color) !important; /* DodgerBlue */
+}
+
+/* 用户访问过的链接 */
+.link:visited {
+    color: var(--accent-color); /* 紫色，常用于已访问链接 */
+}
+
+/* 键盘聚焦时可见轮廓，提升可访问性 */
+.link:focus {
+    outline: 2px solid var(--link-color) !important;
+    outline-offset: 2px;
+}
+
+/*高光样式*/
+.highlight-text {
+    font-weight: bold;
+    color: #00bfff; /* Bright cyan color */
+    text-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.highlight-text:hover {
+    color: #ffffff; /* White on hover */
+    text-shadow: 0 0 20px #00bfff, 0 0 30px #00bfff;
+}
+
+/* Helper classes for margin */
+.m-y-20 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.m-y-30 {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Desktop-specific Media Query */
+@media (min-width: 768px) {
+    .page-title {
+        font-size: 3rem; /* Larger font size for desktop */
+        text-align: left; /* Align left on desktop */
+    }
+
+    .hero-text {
+        text-align: left; /* Align left on desktop */
+        font-size: 1.5rem; /* Larger font size for desktop */
+    }
+}
+
+/* MENUS */
+
+#nav-desktop {
+    height: 4.5rem;
+    position: fixed;
+    display: flex;
+    box-sizing: border-box;
+    flex-wrap: nowrap; /*  禁止换行 */
+    align-items: center; /* 垂直居中对齐 */
+    justify-content: space-between; /* logo菜单左，按钮右*/
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+
+    /* 渐变背景：从紫色过渡到顶部黑色 */
+    background: linear-gradient(
+        to top,
+        rgba(186, 85, 211, 0.8) 0%,
+        /* 底部：淡紫色（可读性） */ rgba(0, 0, 0, 0.8) 100%
+            /* 顶部：深黑透明（增强文字对比） */
+    );
+
+    backdrop-filter: blur(3px);
+
+    padding: 0.75rem 2rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 底部霓虹线 */
+#nav-desktop::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1.5px;
+    background-color: rgba(241, 221, 246, 0.8);
+    box-shadow: 0 0 12px 5px rgba(186, 85, 211, 0.8);
+    pointer-events: none;
+    z-index: 10000;
+}
+
+/*菜单栏点击*/
+#nav-desktop ul li a:active {
+    transform: scale(1.1); /* 点击时放大 */
+}
+
+/*当前页菜单效果*/
+nav a.active,
+nav li.active > a {
+    text-shadow: 0 0 6px var(--accent-color), 0 0 12px var(--accent-color),
+        0 0 18px var(--accent-color), 0 0 24px var(--accent-color);
+    font-weight: bold;
+}
+
+/* 左侧布局（logo + 菜单） */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* logo 图片大小控制 */
+.logo {
+    height: auto;
+    max-height: 3.5rem; /* 主控制项，避免图片撑破菜单栏 */
+    width: auto;
+    display: block;
+}
+.logo-big {
+    height: auto;
+    max-width: 100%; /* 设置上限 */
+    display: block;
+}
+@media (max-width: 768px) {
+    .logo-big {
+        display: block;
+        margin: 0 auto;      /* ✅ 居中 block 元素（如 img） */
+        max-width: 500px;    /* ✅ 可调整大小 */
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* 菜单项 */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    margin-right: auto; 
+}
+
+.nav-menu li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0; /* ✅ 重置列表项默认下边距 */
+    line-height: normal; /* ✅ 不使用 global 的 1.5 值 */
+}
+
+.nav-menu li a {
+    padding: 0 1rem;
+    line-height: 1.25; /* 避免撑高*/
+    font-size: 1.1rem;
+    vertical-align: middle;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: text-shadow 0.3s;
+}
+
+.nav-menu li a:hover {
+    text-shadow: 0 0 6px #c56eff, 0 0 12px #c56eff;
+}
+
+/* 右侧按钮 */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    text-decoration: none;
+    border: 1px solid #c56eff;
+    color: #fff;
+    border-radius: 6px;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    background: #c56eff;
+    box-shadow: 0 0 10px #c56eff;
+}
+
+.signup {
+    font-weight: bold;
+    background-color: transparent; /*  背景透明 */
+    border: 1px solid transparent; /*  边框透明 */
+    color: white; /*  白色字体 */
+    text-decoration: underline; /*  下划线 */
+    text-underline-offset: 2px; /*  下划线距离更自然 */
+}
+
+/* 默认隐藏汉堡按钮，桌面不显示 */
+.hamburger {
+    display: none;
+}
+/*  移动端隐藏菜单，启用汉堡 */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 4.5rem;
+        left: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.95);
+        padding: 1rem 0;
+        z-index: 999;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 1.8rem;
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: var(--text-color);
+    }
+
+    .logo {
+        max-height: 2.5rem;
+    }
+
+    .nav-right {
+        display: flex;
+        gap: 0.5rem;
+    }
+}
+
+
+
+/*背景图修正*/
+body {
+    background-image: url("../assets/site_img/background.jpg");
+    background-size: cover; /* 背景图填满整个视口 */
+    background-position: center; /* 居中显示 */
+    background-repeat: no-repeat; /* 不重复平铺 */
+    background-attachment: fixed; /* 页面滚动时背景固定 */
+    color: var(--text-color); /* 保持文字颜色 */
+    font-family: "Rubik", sans-serif;
+
+    padding-top: 0px; /* 为顶部菜单栏留出空间 */
+    padding-bottom: 0px; /* 为底部菜单栏留出空间（尤其在移动端） */
+
+    position: relative; /* 让伪元素定位参照 */
+    z-index: 0;
+}
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5); /* 深黑遮罩，提升背景暗度 */
+    backdrop-filter: brightness(0.5) blur(2px); /* 降低亮度并模糊背景 */
+    z-index: -1;
+    pointer-events: none; /* 确保点击不被拦截 */
+}
