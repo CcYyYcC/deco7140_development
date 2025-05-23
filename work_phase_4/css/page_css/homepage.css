@@ -1,16 +1,13 @@
-/*主页按钮*/
-
-
-
+/*导航按钮-应用于全部页*/
 /*  卡片基础样式 */
 .feature-card {
     flex: 0 0 calc((100% - 5rem) / 6); /* 6卡片+5间距 */
     max-width: calc((100% - 5rem) / 6);
     min-width: 60px;
-    aspect-ratio: 1 / 1;              /* 宽高比始终为正方形 */
+    aspect-ratio: 1 / 1; /* 宽高比始终为正方形 */
     box-sizing: border-box;
-    margin: 0;                        /*  取消外部 margin：用 gap 控间距 */
-    
+    margin: 0; /*  取消外部 margin：用 gap 控间距 */
+
     background: linear-gradient(
         0deg,
         rgb(128, 0, 128) 0%,
@@ -29,7 +26,7 @@
     text-align: center;
 
     transition: transform 0.3s ease,
-                box-shadow 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     isolation: isolate;
 }
 
@@ -58,8 +55,10 @@
 }
 
 /* 悬停特效 */
-.feature-card:hover {
-    box-shadow: 0 0 25px 8px rgba(128, 0, 128, 0.6),
+.feature-card:hover,
+.feature-card.active {
+    border: 1.5px solid rgba(217, 166, 230, 0.8);
+    box-shadow: 0 0 25px 8px rgba(186, 79, 213, 0.8),
         inset 0 0 15px 2px rgba(255, 255, 255, 0.1);
     transform: scale(1.05);
     z-index: 10;
@@ -67,6 +66,16 @@
     filter: brightness(1.1);
 }
 
+/* 当前页效果 */
+.feature-card.active {
+    border: 2px solid rgba(255, 200, 255, 0.95);
+    box-shadow: 0 0 28px 10px rgba(200, 120, 255, 0.8),
+        inset 0 0 15px 2px rgba(255, 255, 255, 0.15);
+    transform: scale(1.04);
+    z-index: 12;
+    opacity: 1;
+    filter: brightness(1.15);
+}
 /* 卡片文字标签 */
 .card-label {
     font-size: 0.8rem;
@@ -94,25 +103,25 @@
 /* 响应式设计 */
 @media (max-width: 768px) {
     .cards-container {
-        flex: none;          /* ✅ 取消桌面端的 flex 比例 */
-        max-width: 100%;     /* ✅ 允许撑满行宽 */
+        flex: none; /* 取消桌面端的 flex 比例 */
+        max-width: 100%; /* 允许撑满行宽 */
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        column-gap: 12px;  /* ✅ 每列之间固定 12px 间距 */
-        row-gap: 8px;       /* ✅ 每行之间的间距（可选） */
+        column-gap: 12px; /* 每列之间固定 12px 间距 */
+        row-gap: 8px; /* 每行之间的间距（可选） */
         padding: 1rem;
         box-sizing: border-box;
         justify-items: center;
     }
-    
 
     .feature-card {
         width: 100%;
+        aspect-ratio: 1 / 1;
         max-width: 175px;
         height: 175px; /* 第一行卡片 */
         padding: 0.25rem;
         display: flex;
-        
+
         flex-direction: column;
         align-items: center;
         justify-content: center;
@@ -136,9 +145,9 @@
         width: 90%;
     }
 
-    /* ✅ 第二行缩小卡片 */
+    /*  第二行缩小卡片 */
     .feature-card:nth-child(n + 4) {
-        height: 75px; /* 保持“高度减半”视觉 */
+        height: 75px; /* 高度减半 */
         padding: 0.25rem;
     }
 
@@ -155,5 +164,151 @@
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
+    }
+}
+
+/*主页赛事卡片*/
+.event-card {
+    display: flex;
+    flex-direction: row; /* 明确水平排列 */
+    align-items: stretch; /* ✨ 保证左右两边等高 */
+    flex-wrap: wrap;
+    background: linear-gradient(
+        0deg,
+        rgb(92, 1, 92) 0%,
+        rgb(94, 1, 136) 80%,
+        rgb(30, 1, 34) 100%
+    );
+    border: 3px solid var(--accent-color);
+    box-shadow: 0 0 15px 3px rgba(128, 0, 128, 0.5);
+    border-radius: 0px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.3);
+    margin: 2rem auto;
+    max-width: 1200px;
+    max-height: 475px;
+    
+    padding-bottom: 0; /* 防止撑高 */
+    align-items: stretch; /* 让子元素等高 */
+}
+
+.event-image {
+    flex-shrink: 0;
+    width: 20vw;
+    display: flex;
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;         /* ✅ 和右侧一样高 */
+    object-fit: cover;    /* ✅ 填满区域并自动裁剪 */
+    display: block;
+    opacity: 0.75;
+}
+
+.event-info {
+    flex: 1;
+    padding: 1.5rem;
+    position: relative;
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.event-date {
+    color: #7edaff;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.event-button {
+    background-color: var(--text-color);
+    color: var(--background-color);
+    font-weight: bold;
+    padding: 0.5rem 1.5rem;
+    border: 2px solid var(--text-color);
+    border-radius: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.event-button:hover {
+    box-shadow: 0 0 12px var(--accent-color); /* 紫色光晕 */
+    border: 2px solid var(--accent-color); /* 边框变成紫色 */
+    background-color: var(--text-color); /* 背景继续是白色 */
+    color: var(--background-color); /* 保持黑字 */
+}
+
+.event-title {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+    color: #00ccff;
+}
+
+.event-subtitle {
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+    color: #c0c0c0;
+}
+
+.event-info ul {
+    list-style-type: disc; /* 使用实心圆点 */
+    padding-left: 1.5rem; /* 给列表整体左侧空出距离 */
+    margin-top: 0.5rem;
+}
+
+.event-info li {
+    margin-bottom: 0.4rem;   
+    font-size: 0.95rem;
+    line-height: 1.5rem;
+}
+@media (max-width: 768px) {
+    .event-card {
+        flex-direction: column;       /* 改为垂直排列 */
+        max-height: none;             /* 移除高度限制 */
+        border-width: 2px;
+        margin: 1.5rem 1rem;
+    }
+
+    .event-image {
+        display: none;               /* ✅ 移动端隐藏图片部分 */
+    }
+
+    .event-info {
+        padding: 1rem 1rem 1.5rem;   /* 缩小边距，更紧凑 */
+    }
+
+    .event-title {
+        font-size: 1.3rem;
+        margin-top: 0;
+    }
+
+    .event-subtitle {
+        font-size: 0.85rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .event-info ul {
+        padding-left: 1rem;
+        margin-top: 0.3rem;
+    }
+
+    .event-info li {
+        font-size: 0.9rem;
+        margin-bottom: 0.3rem;
+        line-height: 1.4rem;
+    }
+
+    .event-button {
+        font-size: 0.9rem;
+        padding: 0.4rem 1rem;
+        margin-top: 1rem;
     }
 }

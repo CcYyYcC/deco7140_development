@@ -2,7 +2,7 @@
 /* Mobile */
 .container-content {
     min-height: 100vh;
-    width: 90vw;
+    width: 60vw;
     margin: 0 auto;
 }
 .container-front {
@@ -13,10 +13,10 @@
 
 .hero-content-row {
     position: absolute;
-    top: 45%;
+    top: 100%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 90%;
+    width: 100%;
     max-width: 1200px;
     display: flex;
     justify-content: space-between;
@@ -35,7 +35,7 @@
 /* ✅ 小屏幕（< 768px） */
 @media (max-width: 767px) {
 .hero-spacer {
-    margin-top: clamp(6rem, 50vh, 22rem);  /* 小屏更大间距 */
+    margin-top: clamp(5rem, 42vh, 20rem);  /* 小屏更大间距 */
 }
 }
 
@@ -43,7 +43,7 @@
 /* ✅ 大屏幕（≥ 768px） */
 @media (min-width: 768px) {
     .hero-spacer {
-        margin-top: clamp(1rem, 8vh, 4rem); /* 大屏布局更紧凑，间距更小 */
+        margin-top: clamp(1.5rem, 10vh, 6rem); /* 大屏布局更紧凑，间距更小 */
     }
 }
 
@@ -66,12 +66,22 @@
 
     height: 1.5px;
     background-color: rgba(217, 166, 230, 0.8);
-    box-shadow: 0 0 12px 5px rgba(186, 85, 211, 0.8);
+    box-shadow: 0 0 15px 10px rgba(186, 85, 211, 0.8);
+    border-radius: 4px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.glow-divider-bottom {
+    width: 100%;
+    height: 1.5px;
+    margin-top: 3rem; /* 距离上方内容 */
+    background-color: rgba(217, 166, 230, 0.8);
+    box-shadow: 0 0 15px 10px rgba(186, 85, 211, 0.8);
     border-radius: 4px;
     z-index: 1000;
     pointer-events: none;
 }
-
 /*段落分隔线*/
 .glow-divider {
     height: 2px;
@@ -90,6 +100,8 @@
     box-shadow: 0 0 12px 2px rgba(186, 85, 211, 0.8);
     border: none;
 }
+
+
 /* mobile */
 @media (min-width: 768px) {
     .container-content {
@@ -112,7 +124,7 @@
     }
 
     .hero-content-row {
-        top: 40%;
+        top: 100%;
 
         flex-direction: column; /* ✅ 垂直排列 */
         align-items: center;
