@@ -82,6 +82,7 @@
     z-index: 1000;
     pointer-events: none;
 }
+
 /*段落分隔线*/
 .glow-divider {
     height: 2px;
@@ -91,9 +92,9 @@
     /* 渐变线条 */
     background: linear-gradient(
         to right,
-        rgba(128, 0, 128, 0) 0%,
+        rgba(173, 2, 173, 0) 0%,
         rgba(186, 85, 211, 1) 50%,
-        rgba(128, 0, 128, 0) 100%
+        rgba(163, 1, 163, 0) 100%
     );
 
     /* 荧光效果 */

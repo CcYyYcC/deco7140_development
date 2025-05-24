@@ -1,0 +1,246 @@
+/* === 整体论坛区域布局 === */
+.forum-panel {
+    max-width: 960px; /* 最大宽度限制，居中显示 */
+    margin: auto;
+    padding: 2rem;
+}
+
+/* === 发帖表单卡片样式 === */
+.post-create-card {
+    background: linear-gradient(0deg, #3d0154, #1e002d);
+    padding: 1.5rem 2.5rem; /* ✅ 左右 padding 保证内部不贴边 */
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(128, 0, 128, 0.4);
+    margin-bottom: 2rem;
+}
+
+/* === 发帖表单输入框和文本区域 === */
+#chat-form input,
+#chat-form textarea {
+    width: 100%;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem; /* ✅ 上下 0.8rem，左右 1.5rem */
+    border: 2px solid purple; /* 紫色边框 */
+    border-radius: 0px;
+    font-size: 1rem;
+    background: #1a1a2e; /* 深色背景 */
+    color: #eee; /* 浅色文字 */
+    box-sizing: border-box; /* ✅ 确保 padding 不影响宽度计算 */
+}
+
+#chat-form textarea {
+    resize: vertical;
+    min-height: 100px; /* 限制最小高度 */
+
+}
+#chat-form input[type="file"] {
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    background: #1a1a2e;
+    border: 2px solid purple;
+    border-radius: 0px;
+    color: #ccc;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+/* === 发帖按钮样式 === */
+#chat-form button {
+    background: var(--primary-color);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid purple; /* 紫色边框 */
+    border-radius: 0; /* 直角边框 */
+    font-size: 1rem;
+    text-decoration: none;
+    display: block; /* 转为块级元素 */
+    margin-right: auto;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+#chat-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px 2px rgba(128, 0, 128, 0.7); /* 荧光效果 */
+    outline: none;
+    border-color: #cc00ff; /* 悬停时边框加亮 */
+}
+
+/* === 提交成功或错误反馈提示 === */
+.form-feedback {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #90f990; /* 成功绿色反馈文字 */
+}
+
+/* === 每个帖子卡片容器 === */
+.chat-card {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    overflow: hidden;
+    border-top: 1px solid #444; /* 用灰色分隔线隔开帖子 */
+}
+
+/* === 帖子整体横向布局：左右分区 === */
+.post-wrapper {
+    display: flex;
+    width: 100%;
+    min-height: 100px;
+}
+
+/* === 左侧：用户名区域 === */
+.post-left {
+    background-color: #320044; /* 深紫色背景 */
+    color: #fff;
+    padding: 1rem;
+    font-weight: bold;
+    font-size: 1rem;
+    width: 180px; /* 固定宽度 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-right: 2px solid #4c0066; /* 与右侧内容分隔线 */
+}
+
+/* === 右侧：帖子内容区域 === */
+.post-right {
+    background-color: #1a1a2a; /* 深灰背景 */
+    flex-grow: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* === 正文消息图片内容区域 === */
+/* 外层结构 */
+.post-message {
+    padding: 1rem;
+    background-color: #1c1c2a;
+    border-radius: 4px;
+    
+    margin-bottom: 1.2rem;
+}
+
+/* 标题样式 */
+.post-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #f8f8f8;
+    border-bottom: 1px solid #444;  /* ✅ 分割线 */
+    padding-bottom: 0.4rem;
+    margin-bottom: 0.8rem;          /* ✅ 与正文有间距 */
+}
+
+/* 正文样式 */
+.post-body {
+    font-size: 0.95rem;
+    color: #cccccc;
+    line-height: 1.6;
+}
+.post-image {
+    max-width: 100%;
+    margin-top: 0.75rem;
+    border-radius: 2px;
+    box-shadow: 0 0 10px rgba(128, 0, 128, 0.3);
+}
+
+/* === 评论输入区（嵌套在右侧）=== */
+.comment-form {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.comment-form input {
+    flex: 1;
+    padding: 0.4rem;
+    background: #2a2a40;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+}
+.reply-list {
+    margin-top: 0.5rem;
+    padding-left: 1rem;
+    border-left: 2px solid #444;
+}
+
+.reply-item {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+}
+
+/* === 评论按钮样式 === */
+.comment-form button {
+    padding: 0.4rem 1rem;
+    background: var(--primary-color);
+    border: 2px solid purple; /* 紫色边框 */
+    border-radius: 0px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.comment-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px 2px rgba(128, 0, 128, 0.7); /* 荧光效果 */
+    outline: none;
+    border-color: #cc00ff; /* 悬停时边框加亮 */
+}
+
+/* === 评论反馈信息 === */
+.comment-feedback {
+    margin-top: 0.25rem;
+    font-size: 0.85rem;
+    color: #90f990; /* 回复成功提示 */
+}
+@media (max-width: 600px) {
+    /* 整体外边距适配 */
+    .forum-panel {
+        padding: 1rem;
+    }
+
+    .post-left {
+        width: 30%; /* 左占 30% */
+    }
+    .post-right {
+        width: 70%; /* 右占 70% */
+    }
+
+    .post-create-card {
+        padding: 1rem 1.25rem;
+    }
+
+    #community-form input,
+    #community-form textarea {
+        font-size: 0.95rem;
+        padding: 0.7rem 1rem;
+    }
+
+    #community-form button {
+        width: 100%;
+        margin: 0 auto;
+        font-size: 1rem;
+    }
+
+    /* ✅ 保持帖子左右结构，不修改 .community-card/.post-wrapper/.post-left/.post-right */
+
+    /* ✅ 评论输入垂直排布（可选） */
+    .comment-form {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .comment-form input,
+    .comment-form button {
+        width: 100%;
+    }
+}

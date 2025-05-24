@@ -118,7 +118,7 @@
         width: 100%;
         aspect-ratio: 1 / 1;
         max-width: 175px;
-        height: 175px; /* 第一行卡片 */
+        height: 140px; /* 第一行卡片 */
         padding: 0.25rem;
         display: flex;
 

@@ -1,4 +1,3 @@
-
 /*Font Settings*/
 .rubik-heading {
     font-family: "Rubik", sans-serif;
@@ -136,4 +135,8 @@ li {
 .page-title {
     text-align: center;
     font-size: 2rem; /* Mobile font size */
+}
+
+html {
+    scroll-behavior: smooth;
 }

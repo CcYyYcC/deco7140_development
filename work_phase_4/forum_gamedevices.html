@@ -10,7 +10,7 @@
         <link rel="stylesheet" href="css/layout.css" />
         <link rel="stylesheet" href="css/components.css" />
         <link rel="stylesheet" href="css/page_css/homepage.css" />
-        <link rel="stylesheet" href="css/page_css/forum.css" />
+        <link rel="stylesheet" href="css/page_css/forum_gamedevice.css" />
 
         <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
     </head>
@@ -142,8 +142,9 @@
             <div class="container-front">
                 <div class="hero-spacer"></div>
 
-                <h4>Homepage > Forum</h4>
+                <h4>Homepage > Forum > Game Devices</h4>
                 <h1 class="font-text">Game Devices</h1>
+                <div class="glow-divider"></div>
                 <p>
                     This website presents the design foundation for a proposed
                     community hub focused on the
@@ -169,189 +170,60 @@
                     thoughtful, user-centered, and aligned with community needs.
                 </p-->
 
-                <div class="forum-pagination-container">
-                    <!-- 加上 ID -->
-                    <div id="forum-cards-page" class="forum-cards-container">
-                        <!-- 示例卡片 1 -->
-                        <a href="forum-topic.html" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/device.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Game Devices</div>
-                                <div class="forum-description">
-                                    Share tips and reviews on arcade sticks,
-                                    controllers, hitboxes, and other gear.
-                                </div>
-                            </div>
-                        </a>
+                <section class="forum-post-section">
+                    <!-- ✅ 发帖区域 -->
+                    <h2 class="font-text">Create a New Post</h2>
 
-                        <!-- 示例卡片 2 -->
-                        <a href="forum-topic.html" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/idea.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">
-                                    Matchup Discussions
-                                </div>
-                                <div class="forum-description">
-                                    Talk about character counters and tier
-                                    placements.
-                                </div>
-                            </div>
-                        </a>
+                    <form id="chat-form" enctype="multipart/form-data">
+                        <!-- 姓名 -->
+                        <!--label for="name">Full Name (required):</label-->
+                        <input
+                            type="text"
+                            id="name"
+                            name="person_name"
+                            placeholder="Your name"
+                            required
+                        />
 
-                        <!-- 示例卡片 3 -->
-                        <a href="forum-topic.html" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/tech.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Tech Lab</div>
-                                <div class="forum-description">
-                                    Share advanced mechanics, OS setups, and
-                                    discoveries.
-                                </div>
-                            </div>
-                        </a>
-                        <!--以下用做测试-->
-                        <a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div>
-                        </a>
-                        <a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div> </a
-                        ><a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div> </a
-                        ><a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div> </a
-                        ><a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div> </a
-                        ><a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div> </a
-                        ><a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div> </a
-                        ><a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div> </a
-                        ><a href="#" class="forum-card">
-                            <div class="forum-icon">
-                                <img
-                                    src="assets/icons/fix.png"
-                                    alt="Forum Icon"
-                                />
-                            </div>
-                            <div class="forum-content">
-                                <div class="forum-title">Test</div>
-                                <div class="forum-description">
-                                    This card used for test.
-                                </div>
-                            </div>
-                        </a>
+                        <!-- 帖子标题 -->
+                        <input
+                            type="text"
+                            id="title"
+                            name="chat_post_title"
+                            placeholder="Post title"
+                            required
+                        />
+
+                        <!-- 发帖内容 -->
+                        <!--label for="me1">Content (optional):</label-->
+                        <textarea
+                            id="message"
+                            name="chat_post_content"
+                            placeholder="What do you want to share?"
+                            required
+                        ></textarea>
+                        <!--label for="image">Attach Image (optional):</label-->
+                        <input
+                            type="file"
+                            id="image"
+                            name="image"
+                            accept="image/*"
+                        />
+
+                        <!-- 提交按钮 -->
+                        <button type="submit">Submit Post</button>
+                        <p id="form-feedback" class="form-feedback"></p>
+                    </form>
+
+                    <!-- ✅ 展示所有帖子 + 回帖框 -->
+                    <div class="post-list-area">
+                        <h2 class="font-text">Community Posts</h2>
+
+                        <div id="chat-list">
+                            <!-- JS 生成的帖子卡片会被插入在这里 -->
+                        </div>
                     </div>
-                    <!-- 分页按钮控制区域 -->
-                    <div class="pagination-controls">
-                        <button id="prev-page" disabled>&laquo; Prev</button>
-                        <span id="page-info">Page 1</span>
-                        <button id="next-page">Next &raquo;</button>
-                    </div>
-                </div>
+                </section>
             </div>
         </main>
         <div class="glow-divider-bottom"></div>
@@ -359,5 +231,7 @@
         <!-- END: PAGE STRUCTURE -->
         <!--linking external javacripts-->
         <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/forum.js"></script>
+        <script type="module" src="js/view.js"></script>
     </body>
 </html>

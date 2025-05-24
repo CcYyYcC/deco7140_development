@@ -2,7 +2,7 @@
 
 export function initPagination({
     containerId = "forum-cards-page",
-    cardSelector = ".forum-card",
+    cardSelector = ".forum-card, .rank-card",
     prevId = "prev-page",
     nextId = "next-page",
     infoId = "page-info",
