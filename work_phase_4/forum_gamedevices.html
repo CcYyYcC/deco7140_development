@@ -18,26 +18,12 @@
     <body>
         <!-- START: PAGE STRUCTURE -->
 
-        <!--mobile
-        <nav id="nav-mobile" aria-label="Mobile Navigation">
-            <div class="nav-left-mobile">
-                <ul class="nav-menu-mobile">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="site_map.html">Map</a></li>
-                    <li><a href="style_guide.html">Style</a></li>
-                </ul>
-            </div>
-            <div class="nav-right-mobile">
-                <a href="login.html" class="btn">Login</a>
-                <a href="signup.html" class="btn signup">Signup</a>
-            </div>
-        </nav>-->
         <!-- HTML导航栏结构示例 -->
         <nav id="nav-desktop" aria-label="Main Navigation">
             <div class="nav-left">
                 <!--hambeurger-->
                 <button class="hamburger" id="hamburger-menu">☰</button>
-                <!-- ✅ logo -->
+                <!--  logo -->
                 <img
                     src="assets/site_img/logo.png"
                     alt="Site Logo"
@@ -45,14 +31,14 @@
                 />
             </div>
 
-            <!-- ✅ 菜单项（可折叠） -->
+            <!-- 菜单项（可折叠） -->
             <ul class="nav-menu">
                 <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
 
-            <!-- ✅ 登录注册按钮（右） -->
+            <!--  登录注册按钮（右） -->
             <div class="nav-right">
                 <a href="#" class="btn login">Login</a>
                 <a href="#" class="btn signup">Sign up</a>
@@ -145,34 +131,58 @@
                 <h4>Homepage > Forum > Game Devices</h4>
                 <h1 class="font-text">Game Devices</h1>
                 <div class="glow-divider"></div>
-                <p>
-                    This website presents the design foundation for a proposed
-                    community hub focused on the
-                    <span class="highlight-text">fighting game scene</span>. It
-                    includes the <span class="highlight-text">sitemap</span>,
-                    <span class="highlight-text">style guide</span>,
-                    <span class="highlight-text">ethical response</span>, and
-                    <span class="highlight-text">GenAI reflection</span>
-                    developed for my client project.
-                </p>
-                <!--p>
-                    My aim is to create an inclusive and accessible platform
-                    where fighting game players can connect, share knowledge,
-                    and grow together—whether they're beginners or tournament
-                    veterans. Throughout this site, I reflect on both design and
-                    ethical choices, including how I used tools like AI and WCAG
-                    guidelines to support usability, inclusivity, and data
-                    responsibility.
-                </p>
-                <p>
-                    Each section shows how I planned and justified the key parts
-                    of the website, ensuring that the final product is
-                    thoughtful, user-centered, and aligned with community needs.
-                </p-->
+                
 
-                <section class="forum-post-section">
-                    <!-- ✅ 发帖区域 -->
-                    <h2 class="font-text">Create a New Post</h2>
+
+                <div class="paragraph-container">
+                    <h3>Posting Guidelines</h3>
+                    
+                    <p>
+                        All participants are expected to follow the platform's
+                        community standards when submitting posts or replies. To
+                        ensure a respectful and constructive environment, the
+                        following rules apply:
+                    </p>
+                    <ul>
+                        <li>
+                            Do not post abusive, discriminatory, or inflammatory
+                            content.
+                        </li>
+                        <li>
+                            Stay on topic and use appropriate language related
+                            to the forum category.
+                        </li>
+                        <li>
+                            Avoid spamming or repeatedly posting the same
+                            content.
+                        </li>
+                        <li>
+                            Report violations through the contact form or
+                            designated moderators.
+                        </li>
+                        <li>
+                            Posts may be removed if they violate platform
+                            policies.
+                        </li>
+                    </ul>
+                </div>
+                <p class="note">
+                    Posts can be submitted by providing a
+                    <span class="highlight-text">title</span>,
+                    <span class="highlight-text">content</span>, and optional
+                    <span class="highlight-text">image attachment</span>. A
+                    reply field is provided for demonstration purposes; full
+                    interaction features such as threaded comments and
+                    notifications are currently under development.
+                </p>
+                
+                
+                <section>
+                    <!--  发帖区域 -->
+                    <div class="section-subtitle-container">
+                    <h3 >Create a New Post</h3>
+                </div>
+                    
 
                     <form id="chat-form" enctype="multipart/form-data">
                         <!-- 姓名 -->
@@ -215,12 +225,12 @@
                         <p id="form-feedback" class="form-feedback"></p>
                     </form>
 
-                    <!-- ✅ 展示所有帖子 + 回帖框 -->
+                    <!--  展示所有帖子 + 回帖框 -->
                     <div class="post-list-area">
-                        <h2 class="font-text">Community Posts</h2>
-
+                        <h3 class="section-subtitle-container">Community Posts</h3>
+                        
                         <div id="chat-list">
-                            <!-- JS 生成的帖子卡片会被插入在这里 -->
+                            <!-- 生成的帖子卡片 -->
                         </div>
                     </div>
                 </section>

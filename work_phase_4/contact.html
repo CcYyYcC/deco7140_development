@@ -10,7 +10,7 @@
         <link rel="stylesheet" href="css/layout.css" />
         <link rel="stylesheet" href="css/components.css" />
         <link rel="stylesheet" href="css/page_css/homepage.css" />
-
+        <link rel="stylesheet" href="css/page_css/contact.css" />
         <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
     </head>
 
@@ -97,10 +97,7 @@
 
                     <!--跳转首页events标题-->
 
-                    <a
-                        href="index.html#events-section"
-                        class="feature-card"
-                    >
+                    <a href="index.html#events-section" class="feature-card">
                         <img
                             src="assets/icons/events.svg"
                             alt="Events"
@@ -141,45 +138,83 @@
 
         <main>
             <div class="container-front">
-
-
                 <div class="hero-spacer"></div>
 
                 <h4>Homepage > Contact</h4>
                 <h1 class="font-text">Contact</h1>
                 <div class="glow-divider"></div>
-                <p>
-                    This website presents the design foundation for a proposed
-                    community hub focused on the
-                    <span class="highlight-text">fighting game scene</span>. It
-                    includes the <span class="highlight-text">sitemap</span>,
-                    <span class="highlight-text">style guide</span>,
-                    <span class="highlight-text">ethical response</span>, and
-                    <span class="highlight-text">GenAI reflection</span>
-                    developed for my client project.
-                </p>
-                <p>
-                    My aim is to create an inclusive and accessible platform
-                    where fighting game players can connect, share knowledge,
-                    and grow together—whether they're beginners or tournament
-                    veterans. Throughout this site, I reflect on both design and
-                    ethical choices, including how I used tools like AI and WCAG
-                    guidelines to support usability, inclusivity, and data
-                    responsibility.
-                </p>
-                <p>
-                    Each section shows how I planned and justified the key parts
-                    of the website, ensuring that the final product is
-                    thoughtful, user-centered, and aligned with community needs.
+                <p class="paragraph-container">
+                    Use the form below to share your feedback with us. You are
+                    welcome to report a
+                    <span class="highlight-text">bug</span>, suggest
+                    improvements for
+                    <span class="highlight-text">website functionality</span>,
+                    <span class="highlight-text">report a player</span>, or
+                    provide your
+                    <span class="highlight-text">general experience</span> using
+                    the platform.
                 </p>
 
                 
-                <div class="glow-divider-strong"></div>
+
+                <!--反馈部分-->
+                <section>
+                    <div class="forum-pagination-container">
+                        <div class="section-subtitle-container ">
+                            <h3>Submit Feedback</h3>
+                        </div>
+                    
+                    <p class="note">
+                        To help us respond effectively, all fields including
+                        <span class="highlight-text">name</span>,
+                        <span class="highlight-text">email</span>,
+                        <span class="highlight-text">subject</span>, and
+                        <span class="highlight-text">message</span> are
+                        <strong>required</strong>. Please fill in the details and
+                        click <strong>"Submit"</strong>.
+                    
+                        If you experience any difficulties using the feedback form
+                        below, feel free to contact us directly via email at
+                        <a
+                            href="mailto:support@fightinghub.com"
+                            class="highlight-text"
+                            >support@fightinghub.com</a
+                        >.
+                    </p>
+                    <form id="feedback-form" class="feedback-form">
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Your name"
+                            required
+                        />
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Your email"
+                            required
+                        />
+                        <input
+                            type="text"
+                            name="subject"
+                            placeholder="Subject"
+                            required
+                        />
+                        <textarea
+                            name="message"
+                            placeholder="Your message..."
+                            required
+                        ></textarea>
+                        <button type="submit">Submit feedback</button>
+                        <p id="feedback-msg" class="feedback-message"></p>
+                    </form>
+                </section>
             </div>
         </main>
 
         <!-- END: PAGE STRUCTURE -->
         <!--linking external javacripts-->
         <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/contact.js"></script>
     </body>
 </html>

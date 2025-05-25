@@ -1,0 +1,47 @@
+
+
+
+/* 外部包裹容器，带边框阴影、渐变背景 */
+.video-scroll-shell {
+    background: var(--background-color);
+    padding: 1.5rem 1rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(128, 0, 128, 0.3);
+    margin-bottom: 2rem;
+    overflow: hidden;
+    
+    position: relative;
+}
+
+/*  横向滚动容器 */
+.video-scroll-container {
+    display: flex;
+    gap: 1.5rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    
+    padding-bottom: 0.5rem;
+}
+
+/*  自适应视频卡片 */
+.video-wrapper-scroll {
+    flex: 0 0 auto;
+    width: 500px;
+    aspect-ratio: 16 / 9;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 12px rgba(197, 110, 255, 0.25);
+    background: #000;
+}
+
+/* 嵌入视频填充卡片 */
+.video-wrapper-scroll iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: none;
+    top: 0;
+    left: 0;
+}
+

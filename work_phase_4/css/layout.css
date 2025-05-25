@@ -34,11 +34,10 @@
 /*调整绝对定位容器布局*/
 /* ✅ 小屏幕（< 768px） */
 @media (max-width: 767px) {
-.hero-spacer {
-    margin-top: clamp(5rem, 42vh, 20rem);  /* 小屏更大间距 */
+    .hero-spacer {
+        margin-top: clamp(5rem, 42vh, 20rem); /* 小屏更大间距 */
+    }
 }
-}
-
 
 /* ✅ 大屏幕（≥ 768px） */
 @media (min-width: 768px) {
@@ -102,7 +101,6 @@
     border: none;
 }
 
-
 /* mobile */
 @media (min-width: 768px) {
     .container-content {
@@ -121,26 +119,85 @@
         align-items: center;
         padding: 1rem;
         width: 100%;
-        gap: 0rem; /* ✅ 设置子元素间距 */
+        gap: 0rem; /*  设置子元素间距 */
     }
 
     .hero-content-row {
         top: 100%;
 
-        flex-direction: column; /* ✅ 垂直排列 */
+        flex-direction: column; /*  垂直排列 */
         align-items: center;
         padding: 1rem;
         width: 100%;
     }
 
     .hero-title {
-        flex: none; /* ✅ 取消桌面端的 flex 比例 */
-        max-width: 100%; /* ✅ 允许撑满行宽 */
+        flex: none; /*  取消桌面端的 flex 比例 */
+        max-width: 100%; /*  允许撑满行宽 */
         max-height: 80%;
         width: 100%;
         height: 80%;
         text-align: center;
-        margin-bottom: 0.25rem; /* ✅ 更小的底部间距 */
+        margin-bottom: 0.25rem; /*  更小的底部间距 */
         padding: 0.5rem 1rem; /* 可调节内部空间 */
+    }
+}
+/*段落效果框*/
+.paragraph-container {
+    position: relative;
+    background: rgba(128, 0, 128, 0.15); /* 半透明紫色背景 */
+    color: #fff;
+    padding: 1.5rem 2rem;
+    margin: 2rem 0;
+    transform: skew(-10deg); /*  平行四边形形变 */
+    border: 2px solid #c56eff;
+    box-shadow: 0 0 3px rgba(197, 110, 255, 0.6),
+        0 0 5px rgba(197, 110, 255, 0.4), 0 0 10px rgba(197, 110, 255, 0.25); /*  紫色荧光 */
+    backdrop-filter: blur(4px); /* 模糊背景形成磨砂质感 */
+    border-radius: 4px;
+    
+}
+
+/* 文字保持水平对齐 */
+.paragraph-container p {
+    transform: skew(10deg); /* 抵消容器倾斜效果 */
+    margin-bottom: 0rem;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.paragraph-container p:not(:last-child) {
+    margin-bottom: 1rem; /*  只给中间段落留间距 */
+}
+.paragraph-container ul{
+    transform: skew(0deg); 
+    list-style-type: disc; /* 使用实心圆点 */
+    padding-left: 3rem; /* 给列表整体左侧空出距离 */
+    margin-top: 1rem;
+}
+.paragraph-container li{
+    transform: skew(0deg); 
+    margin-bottom: 0.8rem;   
+    font-size: 0.95rem;
+    line-height: 1.5rem;
+}
+@media (max-width: 768px) {
+    .paragraph-container {
+        transform: none; /* ✅ 移除平行四边形形变 */
+        padding: 1rem 1.25rem; /* 调整边距以适配小屏 */
+    }
+
+    .paragraph-container p {
+        transform: none; /* ✅ 移除文字反向倾斜 */
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .paragraph-container ul {
+        padding-left: 1.5rem;
+    }
+
+    .paragraph-container li {
+        font-size: 0.9rem;
+        line-height: 1.4rem;
     }
 }

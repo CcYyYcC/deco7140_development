@@ -1,0 +1,53 @@
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 100%;
+    margin: 2rem auto;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    background: #1a1a2e;
+    color: #eee;
+    border: 2px solid purple;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.feedback-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.feedback-form button {
+    background: var(--primary-color);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid purple; /* 紫色边框 */
+    border-radius: 0; /* 直角边框 */
+    font-size: 1rem;
+    text-decoration: none;
+    display: block; /* 转为块级元素 */
+    width: 100%;
+    margin-right: auto;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+        border-color 0.2s ease;
+
+}
+
+.feedback-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px 2px rgba(128, 0, 128, 0.7); /* 荧光效果 */
+    outline: none;
+    border-color: #cc00ff; /* 悬停时边框加亮 */
+}
+
+.feedback-message {
+    font-size: 0.9rem;
+    color: #90f990;
+    margin-top: -0.5rem;
+}
