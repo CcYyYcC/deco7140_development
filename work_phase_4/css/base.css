@@ -141,3 +141,11 @@ li {
 html {
     scroll-behavior: smooth;
 }
+
+html, body {
+    min-height: 100%;
+    height: auto;
+    position: relative;
+    overflow-x: hidden; /* 防止产生横向滚动条 */
+}
+

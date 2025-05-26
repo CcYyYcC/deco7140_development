@@ -72,6 +72,7 @@
     color: #f0c674;
     font-size: 0.95rem;
     backdrop-filter: blur(12px);
+    line-height: 1.6;
 }
 .note ul {
     list-style-type: disc; /* 使用实心圆点 */
@@ -305,6 +306,9 @@ nav li.active > a {
 }
 
 @media (max-width: 768px) {
+    .logo{
+        display: none;
+    }
     .logo-big {
         display: block;
         margin: 0 auto; /* ✅ 居中 block 元素（如 img） */
@@ -438,10 +442,10 @@ body::before {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100vw;
-    height: 100vh;
-    background-color: rgba(0, 0, 0, 0.5); /* 深黑遮罩，提升背景暗度 */
-    backdrop-filter: brightness(0.5) blur(2px); /* 降低亮度并模糊背景 */
-    z-index: -1;
-    pointer-events: none; /* 确保点击不被拦截 */
+    right: 0;       /* ✅ 替代 width: 100vw，防止右侧未遮住 */
+    bottom: 0;      /* ✅ 替代 height: 100vh，确保垂直覆盖 */
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: brightness(0.5) blur(2px);
+    z-index: -1;    /* ✅ 确保在背景图之上，内容之下 */
+    pointer-events: none;
 }
