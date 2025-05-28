@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>imlpementation</title>
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/homepage.css" />
+        <link rel="stylesheet" href="css/page_css/implementation.css" />
+
+        <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
+    </head>
+
+    <body>
+        <!-- START: PAGE STRUCTURE -->
+
+        <!-- HTML导航栏结构示例 -->
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <div class="nav-left">
+                <!--hambeurger-->
+                <button class="hamburger" id="hamburger-menu">☰</button>
+                <!--  logo -->
+                <img
+                    src="assets/site_img/logo.png"
+                    alt="Site Logo"
+                    class="logo"
+                />
+            </div>
+
+            <!-- 菜单项（可折叠） -->
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!--  登录注册按钮（右） -->
+            <div class="nav-right">
+                <a href="#" class="btn login">Login</a>
+                <a href="#" class="btn signup">Sign up</a>
+            </div>
+        </nav>
+
+        <!---->
+
+        <main>
+            <div class="container-front">
+                <div class="hero-spacer"></div>
+
+                <h4>Homepage > Implementation</h4>
+                <h1 class="font-text page-title">Implementation Rationale</h1>
+                <div class="glow-divider"></div>
+
+                <section>
+                    <div class="paragraph-container2">
+                        <p>
+                            This page documents the key decisions, refinements,
+                            and strategies used during the implementation phase
+                            of the project. It provides a rationale for how the
+                            final website aligns with client goals, user needs,
+                            and ethical standards. Each section reflects how
+                            accessibility, community values, and practical
+                            constraints were addressed through deliberate design
+                            choices. The content also highlights where the final
+                            implementation varied from the original proposal and
+                            how challenges were resolved to ensure
+                            functionality, usability, and visual consistency.
+                        </p>
+                    </div>
+                </section>
+
+                <!--Alignment with Client Needs-->
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>Alignment with Client and User Needs</h3>
+                    </div>
+
+                    <div class="paragraph-container2">
+                        <p>
+                            This website was developed in accordance with the
+                            <span class="highlight-text"
+                                >goals outlined in the A3 Design Proposal</span
+                            >
+                            and the broader mission of the
+                            <span class="highlight-text"
+                                >Connect Communities Initiative (CCI)</span
+                            >. The design promotes inclusiveness, learning, and
+                            a sense of connection within the fighting game
+                            community through ethical, accessible, and
+                            culturally appropriate decisions.
+                        </p>
+
+                        <p>
+                            Value Mapping was used to connect user needs to
+                            concrete design implementations. The following
+                            outlines how core values were translated into
+                            specific features and accessibility considerations:
+                        </p>
+
+                        <h3><strong>Inclusiveness</strong></h3>
+                        <p>
+                            Beginner-friendly mechanisms such as
+                            <span class="highlight-text"
+                                >skill-based matchmaking</span
+                            >,
+                            <span class="highlight-text">tutorial content</span
+                            >, and
+                            <span class="highlight-text"
+                                >intuitive iconography</span
+                            >
+                            were integrated to ensure usability across all skill
+                            levels.
+                        </p>
+                        <h4>WCAG 2.2 compliance:</h4>
+                        <div class="wcag">
+                            <ul>
+                                <li>3.1.5 Reading Level</li>
+                                <li>1.3.1 Info and Relationships</li>
+                                <li>2.1.1 Keyboard Operability</li>
+                            </ul>
+                        </div>
+
+                        <h3><strong>Guidance</strong></h3>
+                        <p>
+                            Persistent navigation, clear labeling, and
+                            hover/focus feedback were implemented to reduce
+                            friction and help users confidently navigate the
+                            interface.
+                        </p>
+                        <h4>WCAG 2.2 compliance:</h4>
+                        <div class="wcag">
+                            <ul>
+                                <li>2.4.4 Link Purpose</li>
+                                <li>2.4.6 Headings and Labels</li>
+                                <li>1.4.13 Content Hover and Focus</li>
+                            </ul>
+                        </div>
+
+                        <h3><strong>Community Engagement</strong></h3>
+                        <p>
+                            Interactive forums and reply features provide spaces
+                            for user dialogue, encouraging connection and
+                            reducing isolation.
+                        </p>
+                        <div class="wcag">
+                            <ul>
+                                <li>1.3.1 Info and Relationships</li>
+                                <li>2.4.1 Avoid Blocking</li>
+                                <li>3.3.3 Error Suggestions</li>
+                            </ul>
+                        </div>
+
+                        <h3><strong>Sharing & Learning</strong></h3>
+                        <p>
+                            A centralized tutorial hub supports content in
+                            multiple formats (text, video, tips), while
+                            discussion forums offer a channel for collaborative
+                            problem-solving and experience exchange.
+                        </p>
+                        <div class="wcag">
+                            <ul>
+                                <li>1.3.2 Meaningful Sequence</li>
+                                <li>3.3.1 Error Identification</li>
+                            </ul>
+                        </div>
+
+                        <h3><strong>Competitive Participation</strong></h3>
+                        <p>
+                            Featured tournament cards and “Learn More” links
+                            improve visibility and encourage active involvement.
+                            Ranked match rooms and a live section for trending
+                            events keep players engaged and informed about the
+                            competitive scene.
+                        </p>
+
+                        <h4>WCAG 2.2 compliance:</h4>
+                        <div class="wcag">
+                            <ul>
+                                <li>3.3.4 Error Prevention</li>
+                                <li>1.3.1 Info and Relationships</li>
+                            </ul>
+                        </div>
+
+                        <h3><strong>Culture & Atmosphere</strong></h3>
+                        <p>
+                            A purple neon arcade aesthetic and glowing interface
+                            elements were chosen to evoke fighting game heritage
+                            and arcade culture. These choices were balanced with
+                            accessibility adjustments to maintain readability
+                            and visual comfort.
+                        </p>
+
+                        <p>
+                            Through the alignment of values with design choices,
+                            the site provides not only functional utility but
+                            also
+                            <span class="highlight-text"
+                                >a meaningful and community-oriented
+                                experience</span
+                            >—in support of CCI's mission to foster digital
+                            inclusion, belonging, and participation.
+                        </p>
+                    </div>
+                </section>
+
+                <!--无障碍与伦理-->
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>Accessibility and Ethical Considerations</h3>
+                    </div>
+                    <div class="paragraph-container2">
+                        <p>
+                            Accessibility and ethics were central to the
+                            implementation process, ensuring the platform
+                            remained inclusive, transparent, and respectful of
+                            user rights. Guided by the findings from the A2
+                            Design Research, each design choice was evaluated
+                            through the lenses of
+                            <span class="highlight-text"
+                                >usability, privacy, and community values</span
+                            >.
+                        </p>
+                    
+                        <h3>
+                            <strong>Accessibility Design Principles</strong>
+                        </h3>
+                        <p>
+                            WCAG 2.2 standards informed layout, navigation, and
+                            interaction design. Key implementations included
+                            keyboard operability, readable contrast ratios,
+                            consistent focus states, and semantic HTML
+                            structure. These ensured the site is accessible to
+                            users with vision impairments, motor limitations, or
+                            those navigating without a mouse.
+                        </p>
+                        <p>
+                            Clear iconography and tiered content (e.g., beginner
+                            vs. advanced tutorials) also supported users with
+                            varying cognitive familiarity with the interface.
+                            Content readability was improved through simple
+                            language, short sentences, and intuitive
+                            grouping—all mapped to guidelines such as
+                            <strong>3.1.5 Reading Level</strong> and
+                            <strong>2.4.6 Headings and Labels</strong>.
+                        </p>
+                    
+                        <h3>
+                            <strong
+                                >Ethical Evaluation of Plugin
+                                Integration</strong
+                            >
+                        </h3>
+                        <p>
+                            A key ethical challenge involved evaluating a
+                            third-party subscription plugin proposed by the
+                            sponsor. While the plugin aimed to promote events
+                            and increase engagement, it raised serious
+                            <span class="highlight-text"
+                                >privacy and consent concerns</span
+                            >. The plugin defaulted to automatic data collection
+                            without providing clear opt-in mechanisms or
+                            transparent explanations.
+                        </p>
+                        <p>
+                            Referencing the
+                            <strong>ACS Code of Ethics</strong> and A2 research,
+                            the risks were clear:
+                            <strong
+                                >users may be enrolled without explicit
+                                consent</strong
+                            >
+                            (violating ACS 2.3 and 4.4),
+                            <strong>trust could be undermined</strong> if users
+                            discovered undisclosed data capture (ACS 1.2, 4.2),
+                            and
+                            <strong
+                                >community-first values may be
+                                contradicted</strong
+                            >
+                            by surveillance-like features (ACS 1.1).
+                        </p>
+                    
+                        <h3>
+                            <strong>Ethical Implementation Strategy</strong>
+                        </h3>
+                        <p>
+                            In response, the following strategies were defined
+                            and documented:
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <strong>Explicit Opt-In:</strong> No user should
+                                be automatically subscribed; instead, opt-in
+                                must require an active choice without
+                                pre-checked boxes.
+                            </li>
+                            <li>
+                                <strong>Transparent Privacy Messaging:</strong>
+                                Every subscription prompt includes simple, clear
+                                text like “We'll email you about tournaments.
+                                You can unsubscribe anytime.”
+                            </li>
+                            <li>
+                                <strong>Reconfiguration or Replacement:</strong>
+                                If the plugin cannot meet these standards, it
+                                must be replaced or re-coded to ensure full
+                                alignment with ethical expectations.
+                            </li>
+                        </ul>
+                    
+                        <h3>
+                            <strong
+                                >Balancing Client Expectations and User
+                                Rights</strong
+                            >
+                        </h3>
+                        <p>
+                            While the client may prioritize engagement metrics,
+                            ethical design brings long-term benefits:
+                            <span class="highlight-text"
+                                >enhanced trust, stronger community loyalty,
+                                risk mitigation, and regulatory compliance</span
+                            >. These advantages ultimately support both platform
+                            success and sponsor credibility.
+                        </p>
+                        <p>
+                            As reflected throughout the site, ethical alignment
+                            does not come at the cost of effectiveness. Instead,
+                            <strong
+                                >transparency and user control were used to
+                                reinforce participation</strong
+                            >
+                            in a way that empowers rather than exploits. This
+                            approach supports the platform's inclusive mission
+                            and affirms its accountability to users.
+                        </p>
+                    </div>
+                </section>
+                <!--设计改动-->
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>Variations from A3 Design Proposal</h3>
+                    </div>
+                    <div class="paragraph-container2">
+                        <p>
+                            During the implementation phase, several refinements
+                            were made to the original A3 design proposal in
+                            response to usability insights, technical
+                            constraints, and visual clarity improvements. All
+                            modifications remained consistent with the site's
+                            core objectives and design intent.
+                        </p>
+                    
+                        <h3>Navigation Bar and Layout Adjustments</h3>
+                        <p>
+                            The color scheme of the
+                            <span class="highlight-text">navigation bar</span>
+                            was updated to use a
+                            <span class="highlight-text"
+                                >lighter, brighter purple</span
+                            >
+                            for greater visibility. A
+                            <span class="highlight-text">glowing border</span>
+                            was added to the bottom edge to enhance contrast and
+                            define the bar's position more clearly.
+                        </p>
+                        <p>
+                            The original six-button center layout was replaced
+                            with a new structure featuring a
+                            <span class="highlight-text"
+                                >large logo on the left</span
+                            >
+                            and
+                            <span class="highlight-text"
+                                >six buttons aligned to the right</span
+                            >. This redesigned component was applied
+                            consistently across all major pages.
+                        </p>
+                    
+                        <h3>Contact Page Enhancements</h3>
+                        <p>
+                            The
+                            <span class="highlight-text">contact form</span> was
+                            revised to include fields for collecting
+                            <span class="highlight-text">user name</span>,
+                            <span class="highlight-text">email</span>, and other
+                            essential details. This change improves
+                            communication quality while reinforcing a more
+                            professional and complete interface.
+                        </p>
+                    
+                        <h3>Rank Page Card Structure</h3>
+                        <p>
+                            On the rank page, action buttons were
+                            <span class="highlight-text"
+                                >relocated inside each rank card</span
+                            >
+                            rather than positioned beneath them. This adjustment
+                            resulted in a
+                            <span class="highlight-text"
+                                >cleaner, more compact layout</span
+                            >
+                            that aligns visually with the rest of the site.
+                        </p>
+                    
+                        <h3>Mobile Responsiveness Revisions</h3>
+                        <p>
+                            On small screens, the
+                            <span class="highlight-text"
+                                >bottom navigation bar was removed</span
+                            >
+                            in favor of a
+                            <span class="highlight-text">unified top bar</span>.
+                            To improve flow and spatial clarity,
+                            <span class="highlight-text"
+                                >page titles were repositioned below the hero
+                                image</span
+                            >.
+                        </p>
+                    
+                        <h3>Forum Page Simplification</h3>
+                        <p>
+                            The forum system was simplified by combining
+                            <span class="highlight-text"
+                                >posting and replying</span
+                            >
+                            into a
+                            <span class="highlight-text"
+                                >single-page experience</span
+                            >, eliminating the need for a subpage. This
+                            streamlines the interaction flow and reduces page
+                            switching.
+                        </p>
+                        <p>
+                            The post display layout was also adjusted.
+                            <span class="highlight-text"
+                                >Author name boxes</span
+                            >
+                            were recolored to
+                            <span class="highlight-text">purple</span> to better
+                            align with the overall visual theme.
+                        </p>
+                    
+                        <h3>Button State Visuals</h3>
+                        <p>
+                            Functional buttons were refined to appear
+                            <span class="highlight-text"
+                                >fully opaque by default</span
+                            >, making them easier to distinguish. Additionally,
+                            an
+                            <span class="highlight-text"
+                                >active state highlight</span
+                            >
+                            was added to indicate current context and improve
+                            orientation.
+                        </p>
+                    </div>
+                </section>
+
+                <!--挑战与方案-->
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>Challenges and Strategies</h3>
+                    </div>
+                    <div class="paragraph-container2">
+                        <p>
+                            Several technical and design challenges emerged
+                            during the implementation phase. These required
+                            iterative testing, research, and creative
+                            problem-solving to ensure consistency,
+                            functionality, and visual polish across both desktop
+                            and mobile views.
+                        </p>
+                    
+                        <h3>Pagination Functionality</h3>
+                        <p>
+                            Implementing a
+                            <span class="highlight-text"
+                                >pagination system</span
+                            >
+                            for content-heavy pages was one of the key
+                            challenges. Initial attempts led to layout
+                            instability and event listener conflicts. The issue
+                            was addressed by studying modular solutions on
+                            <span class="highlight-text">W3Schools</span> and
+                            adapting them with the help of
+                            <span class="highlight-text"
+                                >AI-generated logic guidance</span
+                            >. A functional solution was developed using clean
+                            DOM manipulation and consistent event binding to
+                            render dynamic content across pages.
+                        </p>
+                    
+                        <h3>Navigation Button Overlay and Positioning</h3>
+                        <p>
+                            Another challenge was the integration of
+                            <span class="highlight-text"
+                                >navigation buttons within a layered
+                                container</span
+                            >
+                            while maintaining layout integrity. This was solved
+                            by embedding the navigation component inside a flex
+                            container and applying
+                            <span class="highlight-text"
+                                >absolute positioning aligned to top: 100%</span
+                            >
+                            relative to the parent. This method ensured visual
+                            alignment without disturbing page flow or
+                            responsiveness.
+                        </p>
+                    
+                        <h3>Animated Logo Enhancement</h3>
+                        <p>
+                            To enhance the site's branding and visual dynamics,
+                            an animated logo was added with a
+                            <span class="highlight-text"
+                                >fading pulse effect</span
+                            >. The solution involved using
+                            <span class="highlight-text">CSS keyframes</span> to
+                            define alternating opacity levels combined with
+                            subtle box-shadow glow, creating a soft blinking
+                            animation that reinforced the arcade theme without
+                            being distracting.
+                        </p>
+                    
+                        <p>
+                            Embedding external video resources within a
+                            scrollable layout presented a challenge, especially
+                            on smaller screens. To resolve this, a
+                            <span class="highlight-text"
+                                >dedicated scrollable container</span
+                            >
+                            was implemented with controlled height and padding.
+                            The <code>&lt;iframe&gt;</code> elements were
+                            wrapped in responsive containers using
+                            <span class="highlight-text"
+                                >CSS overflow management</span
+                            >, ensuring videos remained accessible and
+                            well-integrated across different viewports without
+                            breaking layout structure.
+                        </p>
+                    </div>
+                </section>
+                <!--可访问性测试-->
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>Accessibility Audit</h3>
+                    </div>
+                    <div class="paragraph-container2">
+                        <p>
+                            The final website was tested using IBM's
+                            <span class="highlight-text"
+                                >Equal Access Accessibility Checker</span
+                            >. Below is the screenshot of the audit results,
+                            which confirmed successful adherence to WCAG
+                            checkpoints including proper semantic structure, alt
+                            text usage, and heading hierarchy.
+                        </p>
+                        <img
+                            src="assets/screenshots/accessibility_audit.png"
+                            alt="Accessibility Audit Screenshot"
+                            style="
+                                width: 100%;
+                                max-width: 600px;
+                                margin: 1rem 0;
+                                border: 2px solid var(--accent-color);
+                            "
+                        />
+                        <p>
+                            These outcomes reinforced confidence in the
+                            website's usability for all users, including those
+                            with assistive technologies.
+                        </p>
+                    </div>
+                </section>
+                <!--github-->
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>GitHub Repository</h3>
+                    </div>
+
+                    <div class="paragraph-container2">
+                        <p>
+                            You can view the full project source code on GitHub
+                            via the link below:
+                        </p>
+                        <p>
+                            <a
+                                href="https://github.com/your-username/fighting-game-community"
+                                class="highlight-text"
+                                target="_blank"
+                            >
+                                https://github.com/CcYyYcC/deco7140_development</a
+                            >
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <div class="glow-divider-bottom"></div>
+        <!-- END: PAGE STRUCTURE -->
+        <!--linking external javacripts-->
+        <script type="module" src="js/main.js"></script>
+    </body>
+</html>

@@ -10,6 +10,7 @@
         <link rel="stylesheet" href="css/layout.css" />
         <link rel="stylesheet" href="css/components.css" />
         <link rel="stylesheet" href="css/page_css/homepage.css" />
+        <link rel="stylesheet" href="css/page_css/about.css" />
 
         <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
     </head>
@@ -17,26 +18,12 @@
     <body>
         <!-- START: PAGE STRUCTURE -->
 
-        <!--mobile
-        <nav id="nav-mobile" aria-label="Mobile Navigation">
-            <div class="nav-left-mobile">
-                <ul class="nav-menu-mobile">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="site_map.html">Map</a></li>
-                    <li><a href="style_guide.html">Style</a></li>
-                </ul>
-            </div>
-            <div class="nav-right-mobile">
-                <a href="login.html" class="btn">Login</a>
-                <a href="signup.html" class="btn signup">Signup</a>
-            </div>
-        </nav>-->
         <!-- HTML导航栏结构示例 -->
         <nav id="nav-desktop" aria-label="Main Navigation">
             <div class="nav-left">
                 <!--hambeurger-->
                 <button class="hamburger" id="hamburger-menu">☰</button>
-                <!-- ✅ logo -->
+                <!--  logo -->
                 <img
                     src="assets/site_img/logo.png"
                     alt="Site Logo"
@@ -44,14 +31,14 @@
                 />
             </div>
 
-            <!-- ✅ 菜单项（可折叠） -->
+            <!--  菜单项（可折叠） -->
             <ul class="nav-menu">
                 <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
 
-            <!-- ✅ 登录注册按钮（右） -->
+            <!--  登录注册按钮（右） -->
             <div class="nav-right">
                 <a href="#" class="btn login">Login</a>
                 <a href="#" class="btn signup">Sign up</a>
@@ -143,6 +130,7 @@
                 <h4>Homepage > About</h4>
                 <h1 class="font-text">About us</h1>
                 <div class="glow-divider"></div>
+
                 <div class="paragraph-container">
                     <p>
                         This platform was established as part of the
@@ -169,144 +157,130 @@
                         needs and values of the community itself.
                     </p>
                 </div>
-                <section>
-                    <div class="section-subtitle-container">
-                        <h3>Our Mission</h3>
+                <!--implementation and genai-->
+                <div class="card-grid">
+                    <div class="feature-card-2">
+                        <h3>Implementation Rationale</h3>
+                        <p>Explains key technical decisions and tools used.</p>
+                        <div class="card-button-wrapper">
+                            <a
+                                href="implementation_rationale.html"
+                                class="event-button"
+                                >More</a
+                            >
+                        </div>
                     </div>
-                    <p class="paragraph-container">
-                        The core mission of the platform is to empower the
-                        fighting game community through
-                        <span class="highlight-text">accessibility</span>,
-                        <span class="highlight-text">equity</span>, and
-                        <span class="highlight-text"
-                            >community-led development</span
-                        >. By supporting collaboration between players,
-                        tournament organisers, and developers, the platform
-                        helps bridge skill levels, backgrounds, and
-                        cultures—creating a unified space for growth and
-                        participation.
+                    <div class="feature-card-2">
+                        <h3>GenAI & MT Reflection</h3>
+                        <p>
+                            Insights on the ethical use of AI and translation
+                            tools.
+                        </p>
+                        <div class="card-button-wrapper">
+                            <a
+                                href="genai_mt_acknowledgement.html"
+                                class="event-button"
+                                >More</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-subtitle-container">
+                    <h3>Our Mission</h3>
+                </div>
+                <p class="paragraph-container">
+                    The core mission of the platform is to empower the fighting
+                    game community through
+                    <span class="highlight-text">accessibility</span>,
+                    <span class="highlight-text">equity</span>, and
+                    <span class="highlight-text">community-led development</span
+                    >. By supporting collaboration between players, tournament
+                    organisers, and developers, the platform helps bridge skill
+                    levels, backgrounds, and cultures—creating a unified space
+                    for growth and participation.
+                </p>
+
+                <div class="section-subtitle-container">
+                    <h3>What We Offer</h3>
+                </div>
+                <div class="paragraph-container">
+                    <ul>
+                        <li>
+                            A
+                            <span class="highlight-text">forum system</span>
+                            for sharing strategies, matchups, technical
+                            knowledge, and game experiences.
+                        </li>
+                        <li>
+                            A
+                            <span class="highlight-text"
+                                >room-based matchmaking space</span
+                            >
+                            to help players of similar skill levels connect for
+                            online sets.
+                        </li>
+                        <li>
+                            Event promotion support for
+                            <span class="highlight-text"
+                                >community tournaments</span
+                            >, local gatherings, and online brackets.
+                        </li>
+                        <li>
+                            Resources for
+                            <span class="highlight-text">content creators</span
+                            >, including space for showcasing videos, mods, and
+                            guides.
+                        </li>
+                        <li>
+                            Design practices rooted in
+                            <span class="highlight-text"
+                                >ethical principles</span
+                            >—no intrusive tracking, ads, or monetisation.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section-subtitle-container">
+                    <h3>Design Philosophy</h3>
+                </div>
+                <div class="paragraph-container">
+                    <p>
+                        Every part of this site has been designed with a focus
+                        on
+                        <span class="highlight-text">clarity</span>,
+                        <span class="highlight-text">inclusivity</span>, and
+                        <span class="highlight-text">cultural respect</span>.
+                        Language choices, interface structure, and visual
+                        elements all reflect an intentional effort to remove
+                        barriers and avoid stereotypes while celebrating the
+                        uniqueness of the fighting game community.
                     </p>
 
-                    <div class="section-subtitle-container">
-                        <h3>What We Offer</h3>
-                    </div>
-                    <div class="paragraph-container">
-                        <ul>
-                            <li>
-                                A
-                                <span class="highlight-text">forum system</span>
-                                for sharing strategies, matchups, technical
-                                knowledge, and game experiences.
-                            </li>
-                            <li>
-                                A
-                                <span class="highlight-text"
-                                    >room-based matchmaking space</span
-                                >
-                                to help players of similar skill levels connect
-                                for online sets.
-                            </li>
-                            <li>
-                                Event promotion support for
-                                <span class="highlight-text"
-                                    >community tournaments</span
-                                >, local gatherings, and online brackets.
-                            </li>
-                            <li>
-                                Resources for
-                                <span class="highlight-text"
-                                    >content creators</span
-                                >, including space for showcasing videos, mods,
-                                and guides.
-                            </li>
-                            <li>
-                                Design practices rooted in
-                                <span class="highlight-text"
-                                    >ethical principles</span
-                                >—no intrusive tracking, ads, or monetisation.
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!--div class="section-subtitle-container">
-                        <h3 class="section-subtitle">Community Focus</h3>
-                    </div>
-                    <div class="paragraph-container">
-                        <p>
-                            The platform is designed to reflect the diversity
-                            and vibrancy of the fighting game scene. It supports
-                            a range of stakeholders, including:
-                        </p>
-                        <ul class="feature-list">
-                            <li>
-                                <strong>Competitive players</strong> - seeking
-                                high-level opponents and game knowledge.
-                            </li>
-                            <li>
-                                <strong>Casual fans</strong> - exploring the
-                                culture and learning at their own pace.
-                            </li>
-                            <li>
-                                <strong>Event organisers</strong> - promoting
-                                tournaments and community events.
-                            </li>
-                            <li>
-                                <strong>Content creators</strong> - sharing
-                                tutorials, highlight reels, and commentary.
-                            </li>
-                            <li>
-                                <strong>Developers and modders</strong> -
-                                contributing tools, balance insights, and
-                                creative mods.
-                            </li>
-                            <li>
-                                <strong>Accessibility advocates</strong> -
-                                ensuring inclusive participation across all
-                                users.
-                            </li>
-                        </ul>
-                    </div-->
-                    <div class="section-subtitle-container">
-                        <h3>Design Philosophy</h3>
-                    </div>
-                    <div class="paragraph-container">
-                        <p>
-                            Every part of this site has been designed with a
-                            focus on
-                            <span class="highlight-text">clarity</span>,
-                            <span class="highlight-text">inclusivity</span>, and
-                            <span class="highlight-text">cultural respect</span
-                            >. Language choices, interface structure, and visual
-                            elements all reflect an intentional effort to remove
-                            barriers and avoid stereotypes while celebrating the
-                            uniqueness of the fighting game community.
-                        </p>
-
-                        <p>
-                            Accessibility is at the core of the user experience,
-                            with adherence to WCAG 2.2 guidelines and support
-                            for assistive technologies. Mobile compatibility and
-                            responsive layouts ensure access across devices,
-                            regardless of a user's technical background or
-                            location.
-                        </p>
-                    </div>
-                    <div class="section-subtitle-container">
-                        <h3>Looking Forward</h3>
-                    </div>
-
-                    <p class="paragraph-container">
-                        This platform is continuously evolving in collaboration
-                        with the community. Feature suggestions, bug reports,
-                        and volunteer contributions are welcomed through the
-                        contact page. Future updates will expand on current
-                        systems, introduce new ways to connect, and further
-                        support the global fighting game ecosystem—while always
-                        remaining free, ethical, and community-led.
+                    <p>
+                        Accessibility is at the core of the user experience,
+                        with adherence to WCAG 2.2 guidelines and support for
+                        assistive technologies. Mobile compatibility and
+                        responsive layouts ensure access across devices,
+                        regardless of a user's technical background or location.
                     </p>
-                </section>
+                </div>
+                <div class="section-subtitle-container">
+                    <h3>Looking Forward</h3>
+                </div>
+
+                <p class="paragraph-container">
+                    This platform is continuously evolving in collaboration with
+                    the community. Feature suggestions, bug reports, and
+                    volunteer contributions are welcomed through the contact
+                    page. Future updates will expand on current systems,
+                    introduce new ways to connect, and further support the
+                    global fighting game ecosystem—while always remaining free,
+                    ethical, and community-led.
+                </p>
             </div>
         </main>
+
         <div class="glow-divider-bottom"></div>
 
         <!-- END: PAGE STRUCTURE -->

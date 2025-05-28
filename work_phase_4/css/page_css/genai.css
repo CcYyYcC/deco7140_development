@@ -1,0 +1,85 @@
+.usage-checklist {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #fff;
+    background: rgba(128, 0, 128, 0.08); /* 淡紫背景 */
+    border: 1.5px solid #c56eff;
+    box-shadow: 0 0 6px rgba(197, 110, 255, 0.3);
+    backdrop-filter: blur(3px);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.usage-checklist th,
+.usage-checklist td {
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(197, 110, 255, 0.3);
+    text-align: left;
+    vertical-align: top;
+    
+}
+
+.usage-checklist th {
+    background-color: rgba(197, 110, 255, 0.2);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.03rem;
+    color: #e5d1ff;
+}
+
+.usage-checklist tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.usage-checklist tbody tr:hover {
+    background-color: rgba(197, 110, 255, 0.08);
+}
+
+
+@media (max-width: 768px) {
+    .usage-checklist,
+    .usage-checklist thead,
+    .usage-checklist tbody,
+    .usage-checklist th,
+    .usage-checklist td,
+    .usage-checklist tr {
+        display: block;
+        width: 100%;
+    }
+
+    .usage-checklist thead {
+        display: none; /* 隐藏表头 */
+    }
+
+    .usage-checklist tr {
+        margin-bottom: 1.5rem;
+        background: rgba(128, 0, 128, 0.05);
+        border: 1px solid rgba(197, 110, 255, 0.3);
+        border-radius: 4px;
+        padding: 0.5rem;
+        box-shadow: 0 0 4px rgba(197, 110, 255, 0.2);
+    }
+
+    .usage-checklist td {
+        padding: 0.75rem 1rem;
+        text-align: left;
+        position: relative;
+        padding-left: 45%;
+        border: none;
+        border-bottom: 1px solid rgba(197, 110, 255, 0.2);
+    }
+
+    .usage-checklist td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 1rem;
+        top: 0.75rem;
+        font-weight: bold;
+        color: #cfa7ff;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 0.03rem;
+    }
+}

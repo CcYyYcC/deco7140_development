@@ -201,3 +201,91 @@
         line-height: 1.4rem;
     }
 }
+
+/*段落效果框without skew*/
+.paragraph-container2 {
+    position: relative;
+    background: rgba(128, 0, 128, 0.15); /* 半透明紫色背景 */
+    color: #fff;
+    padding: 1.5rem 2rem;
+    margin: 2rem 0;
+    
+    border: 2px solid #c56eff;
+    box-shadow: 0 0 3px rgba(197, 110, 255, 0.6),
+        0 0 5px rgba(197, 110, 255, 0.4), 0 0 10px rgba(197, 110, 255, 0.25); /*  紫色荧光 */
+    backdrop-filter: blur(4px); /* 模糊背景形成磨砂质感 */
+    border-radius: 4px;
+    
+}
+.paragraph-container2 h3 {
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.5rem;
+    color: #c792ea;
+    font-weight: bold;
+}
+
+.paragraph-container2 p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.paragraph-container2 p:last-child {
+    margin-bottom: 0;
+}
+
+.paragraph-container2 p:not(:last-child) {
+    margin-bottom: 1rem; /*  只给中间段落留间距 */
+    .paragraph-container2 h3 {
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.2rem;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.paragraph-container2 p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.paragraph-container2 p:last-child {
+    margin-bottom: 0;
+}
+
+}
+.paragraph-container ul{
+    transform: skew(0deg); 
+    list-style-type: disc; /* 使用实心圆点 */
+    padding-left: 3rem; /* 给列表整体左侧空出距离 */
+    margin-top: 1rem;
+}
+.paragraph-container2 li{
+    transform: skew(0deg); 
+    margin-bottom: 0.8rem;   
+    font-size: 0.95rem;
+    line-height: 1.5rem;
+}
+@media (max-width: 768px) {
+    .paragraph-container2 {
+        
+        padding: 1rem 1.25rem; /* 调整边距以适配小屏 */
+    }
+
+    .paragraph-container2 p {
+        
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .paragraph-container2 ul {
+        padding-left: 1.5rem;
+    }
+
+    .paragraph-container2 li {
+        font-size: 0.9rem;
+        line-height: 1.4rem;
+    }
+}

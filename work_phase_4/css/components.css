@@ -140,7 +140,7 @@
 .highlight-text {
     font-weight: bold;
     color: #00bfff; /* Bright cyan color */
-    text-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff;
+    text-shadow: 0 0 5px #00bfff, 0 0 15px #00bfff;
     transition: color 0.3s ease, text-shadow 0.3s ease;
 }
 
@@ -311,8 +311,8 @@ nav li.active > a {
     }
     .logo-big {
         display: block;
-        margin: 0 auto; /* ✅ 居中 block 元素（如 img） */
-        max-width: 500px; /* ✅ 可调整大小 */
+        margin: 0 auto; /*  居中 block 元素（如 img） */
+        max-width: 500px; /* 可调整大小 */
         width: 100%;
         height: auto;
     }
@@ -331,8 +331,8 @@ nav li.active > a {
 .nav-menu li {
     display: flex;
     align-items: center;
-    margin-bottom: 0; /* ✅ 重置列表项默认下边距 */
-    line-height: normal; /* ✅ 不使用 global 的 1.5 值 */
+    margin-bottom: 0; /*  重置列表项默认下边距 */
+    line-height: normal; /* 不使用 global 的 1.5 值 */
 }
 
 .nav-menu li a {

@@ -79,8 +79,9 @@ h1 {
 }
 
 h2 {
-    font-size: 3rem; /* 48px */
-    color: #ab59e2
+    font-size: 1.5rem; /* 48px */
+    color: white;
+    margin-bottom: 1rem;
 }
 h3 {
     font-size: 1.75rem;
@@ -104,6 +105,8 @@ h6 {
     color: #ffccff;
     margin-top: 0;
 }
+
+ 
 
 p {
     font-size: 1rem;

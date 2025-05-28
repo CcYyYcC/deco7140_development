@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>genai</title>
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/homepage.css" />
+        <link rel="stylesheet" href="css/page_css/genai.css" />
+
+        <link rel="icon" type="image/x-icon" href="assets/favicon_io/" />
+    </head>
+
+    <body>
+        <!-- START: PAGE STRUCTURE -->
+
+        <!-- HTML导航栏结构示例 -->
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <div class="nav-left">
+                <!--hambeurger-->
+                <button class="hamburger" id="hamburger-menu">☰</button>
+                <!--  logo -->
+                <img
+                    src="assets/site_img/logo.png"
+                    alt="Site Logo"
+                    class="logo"
+                />
+            </div>
+
+            <!-- 菜单项（可折叠） -->
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!--  登录注册按钮（右） -->
+            <div class="nav-right">
+                <a href="#" class="btn login">Login</a>
+                <a href="#" class="btn signup">Sign up</a>
+            </div>
+        </nav>
+
+        <!---->
+
+        <main>
+            <div class="container-front">
+                <div class="hero-spacer"></div>
+
+                <h4>Homepage > Reflection of Gen AI & MT</h4>
+                <h1 class="font-text page-title">Reflection of Gen AI & MT </h1>
+                <div class="glow-divider"></div>
+
+                <section>
+                    <div class="paragraph-container2">
+                        <p>
+                            This page documents the key decisions, refinements,
+                            and strategies used during the implementation phase
+                            of the project. It provides a rationale for how the
+                            final website aligns with client goals, user needs,
+                            and ethical standards. Each section reflects how
+                            accessibility, community values, and practical
+                            constraints were addressed through deliberate design
+                            choices. The content also highlights where the final
+                            implementation varied from the original proposal and
+                            how challenges were resolved to ensure
+                            functionality, usability, and visual consistency.
+                        </p>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>GenAI and MT Acknowledgement</h3>
+                    </div>
+
+                    <div class="paragraph-container2">
+                        <p>
+                            Throughout the development of this website, I used
+                            Generative AI tools (mainly
+                            <span class="highlight-text">ChatGPT</span>) and
+                            machine translation tools to support tasks such as
+                            ideation, content layout generation, accessibility
+                            refinement, and
+                            <span class="highlight-text"
+                                >code and functional optimization</span
+                            >. These technologies were used as
+                            <em>assistants</em>—not substitutes—and every output
+                            was
+                            <span class="highlight-text"
+                                >critically reviewed, edited, or rewritten</span
+                            >
+                            to ensure accuracy, appropriateness, and consistency
+                            with academic integrity.
+                        </p>
+                        <p>
+                            All usage complied with the
+                            <strong>GenAI and MT Usage Framework</strong> and
+                            supported ethical design goals. No content was
+                            published without active human oversight, and all
+                            decisions remained accountable to the creator.
+                        </p>
+
+                        <h3>GenAI and MT Usage Checklist</h3>
+                        <table class="usage-checklist">
+                            <thead>
+                                <tr>
+                                    <th>Page</th>
+                                    <th>GenAI Used?</th>
+                                    <th>MT Used?</th>
+                                    <th>Purpose of Use</th>
+                                    <th>Modified After Use?</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td data-label="Page">Homepage</td>
+                                    <td data-label="GenAI Used?">✅ Yes</td>
+                                    <td data-label="MT Used?">❌ No</td>
+                                    <td data-label="Purpose of Use">
+                                        Dynamic effect of logo, fade-in
+                                        transition, structure layout, cards and
+                                        buttons design, navigation menu
+                                    </td>
+                                    <td data-label="Modified After Use?">
+                                        ✅ Yes
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Page">About</td>
+                                    <td data-label="GenAI Used?">✅ Yes</td>
+                                    <td data-label="MT Used?">✅ Yes</td>
+                                    <td data-label="Purpose of Use">
+                                        Body text, inclusive tone
+                                    </td>
+                                    <td data-label="Modified After Use?">
+                                        ✅ Yes
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Page">Events</td>
+                                    <td data-label="GenAI Used?">✅ Yes</td>
+                                    <td data-label="MT Used?">❌ No</td>
+                                    <td data-label="Purpose of Use">
+                                        Tournament card structure, category
+                                        labeling
+                                    </td>
+                                    <td data-label="Modified After Use?">
+                                        ✅ Yes
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Page">Rank</td>
+                                    <td data-label="GenAI Used?">✅ Yes</td>
+                                    <td data-label="MT Used?">❌ No</td>
+                                    <td data-label="Purpose of Use">
+                                        Card structure, pagination JS
+                                        suggestions
+                                    </td>
+                                    <td data-label="Modified After Use?">
+                                        ✅ Yes
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Page">Forum</td>
+                                    <td data-label="GenAI Used?">✅ Yes</td>
+                                    <td data-label="MT Used?">✅ Yes</td>
+                                    <td data-label="Purpose of Use">
+                                        Form structure, reply logic, tone checks
+                                    </td>
+                                    <td data-label="Modified After Use?">
+                                        ✅ Yes
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Page">How to Play</td>
+                                    <td data-label="GenAI Used?">✅ Yes</td>
+                                    <td data-label="MT Used?">✅ Yes</td>
+                                    <td data-label="Purpose of Use">
+                                        Scroll function, language
+                                        simplification, tone checks
+                                    </td>
+                                    <td data-label="Modified After Use?">
+                                        ✅ Yes
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Page">Contact</td>
+                                    <td data-label="GenAI Used?">✅ Yes</td>
+                                    <td data-label="MT Used?">✅ Yes</td>
+                                    <td data-label="Purpose of Use">
+                                        Form label phrasing, accessibility tips
+                                    </td>
+                                    <td data-label="Modified After Use?">
+                                        ✅ Yes
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section>
+                    <section>
+                        <div class="section-subtitle-container">
+                            <h3>Reflection on GenAI/MT Usage</h3>
+                        </div>
+
+                        <div class="paragraph-container2">
+                            <p>
+                                GenAI and machine translation (MT) tools
+                                contributed significantly during the
+                                implementation phase, particularly in shaping
+                                the website's
+                                <span class="highlight-text"
+                                    >functional architecture</span
+                                >
+                                and
+                                <span class="highlight-text"
+                                    >debugging key components</span
+                                >. AI-assisted ideation enabled efficient
+                                generation of CSS and JavaScript logic—for
+                                example, in resolving layout inconsistencies and
+                                improving responsive design. Tools like ChatGPT
+                                provided
+                                <span class="highlight-text"
+                                    >initial prototypes of feature logic</span
+                                >, such as pagination effects, which were then
+                                refined through manual testing and code
+                                revision. This collaborative workflow greatly
+                                accelerated the
+                                <span class="highlight-text"
+                                    >design-to-implementation cycle</span
+                                >
+                                while enhancing technical clarity and
+                                cross-device consistency.
+                            </p>
+
+                            <h3>Homepage</h3>
+                            <p>
+                                On the homepage,
+                                <span class="highlight-text"
+                                    >Generative AI tools</span
+                                >
+                                supported the rapid development of structural
+                                components, including the
+                                <strong>navigation bar</strong>,
+                                <strong>feature cards</strong>, and
+                                <strong>responsive layout containers</strong>. I
+                                guided the layout strategy and used AI to
+                                streamline repetitive coding tasks, improve
+                                markup efficiency, and validate syntax during
+                                initial construction. This approach enhanced
+                                productivity while maintaining control over
+                                design intent.
+                            </p>
+                            <p>
+                                A key visual element is the
+                                <span class="highlight-text">animated logo</span
+                                >, which I designed to exhibit a smooth neon
+                                effect consistent with the site's
+                                arcade-inspired aesthetic. AI-assisted
+                                iterations helped me fine-tune
+                                <code>@keyframes</code> parameters, such as
+                                <code>opacity</code> transitions and
+                                <code>box-shadow</code> glow intensity. The
+                                final animation cycles between subtle glow
+                                states, adding rhythm and energy without
+                                distracting from content.
+                            </p>
+                            <p>
+                                I also implemented a
+                                <span class="highlight-text"
+                                    >fade-in transition</span
+                                >
+                                for the background image to enhance the first
+                                visual impression. AI examples provided
+                                reference patterns for controlling
+                                <code>opacity</code> and
+                                <code>transform</code> with timing functions
+                                like <code>ease-in-out</code>. These were
+                                customized to create a fluid and engaging entry
+                                sequence compatible with mobile and desktop
+                                screens.
+                            </p>
+                            <p>
+                                Across all effects, AI tools acted as technical
+                                enhancers—supporting my implementation goals by
+                                offering quick references and logic scaffolding.
+                                Final adjustments were made based on visual
+                                testing, accessibility checks, and intended
+                                tone. This integration of tool-assisted
+                                refinement allowed for
+                                <span class="highlight-text"
+                                    >faster iteration</span
+                                >
+                                and
+                                <span class="highlight-text"
+                                    >greater precision</span
+                                >
+                                in achieving the homepage's functional and
+                                aesthetic standards.
+                            </p>
+
+                            <h3>About & Contact Pages</h3>
+                            <p>
+                                The <strong>About</strong> and
+                                <strong>Contact</strong> pages required language
+                                that reflects an
+                                <span class="highlight-text"
+                                    >inclusive, user-oriented, and professional
+                                    tone</span
+                                >.
+                                <span class="highlight-text"
+                                    >Generative AI tools</span
+                                >
+                                were employed to review sentence clarity,
+                                enhance tone consistency, and suggest
+                                improvements for overall accessibility.
+                                <span class="highlight-text"
+                                    >Machine translation (MT)</span
+                                >
+                                was used selectively during the editing process
+                                to test simpler, more universally readable
+                                phrasing across sections.
+                            </p>
+                            <p>
+                                For the <strong>Contact page</strong>, AI tools
+                                provided <strong>design reminders</strong> on
+                                best practices for feedback and communication
+                                pages—such as clearly labeling form fields,
+                                grouping inputs logically, and offering
+                                confirmation feedback. It also helped
+                                <span class="highlight-text"
+                                    >synthesize design suggestions</span
+                                >
+                                based on patterns from accessibility-aware
+                                websites. Using these insights, the contact form
+                                was structured with
+                                <span class="highlight-text"
+                                    >semantic labels</span
+                                >, , and
+                                <span class="highlight-text"
+                                    >placeholder guidance</span
+                                >. These drafts were further refined to ensure
+                                alignment with HTML5 standards and
+                                <strong>WCAG 2.2 compliance</strong>,
+                                particularly in regard to visual clarity, form
+                                validation, and responsive layout.
+                            </p>
+
+                            <h3>Forum & Rank Pages</h3>
+                            <p>
+                                For the <strong>Forum page</strong>, GenAI tools
+                                played a role in refining the
+                                <span class="highlight-text"
+                                    >post and reply structure</span
+                                >, enabling a single-page experience for
+                                user-generated content. This included logic for
+                                displaying threads, reply alignment, and
+                                handling empty input cases. AI suggestions were
+                                particularly useful in setting up modular
+                                container structures that facilitated content
+                                stacking and responsive layouts.
+                            </p>
+                            <p>
+                                In the <strong>Rank page</strong>, AI
+                                contributed to the development of
+                                <span class="highlight-text"
+                                    >rank room cards</span
+                                >
+                                and suggested methods to integrate a
+                                <span class="highlight-text"
+                                    >JavaScript-based pagination system</span
+                                >. Although the core logic was adapted from AI
+                                examples, all JS was
+                                <strong>manually optimized</strong> for
+                                performance, visual clarity, and compatibility
+                                across screen sizes. These adjustments included
+                                dynamic DOM rendering, flex container control,
+                                and transition responsiveness.
+                            </p>
+
+                            <h3>How to Play & Events Pages</h3>
+                            <p>
+                                These pages emphasized
+                                <span class="highlight-text"
+                                    >instructional clarity</span
+                                >
+                                and
+                                <span class="highlight-text"
+                                    >accessibility optimization</span
+                                >. GenAI tools were primarily used to support
+                                the development of scrollable content
+                                structures, particularly for embedding tutorial
+                                videos in a way that maintained usability on
+                                small screens.
+                            </p>
+                            <p>
+                                On the
+                                <span class="highlight-text">How to Play</span>
+                                page, AI-assisted techniques helped create
+                                <span class="highlight-text"
+                                    >scrollable containers</span
+                                >
+                                with defined height and padding, allowing video
+                                content to be embedded without breaking layout
+                                structure. These containers were manually
+                                optimized for responsiveness and readability
+                                across devices. GenAI also provided guidance on
+                                maintaining
+                                <span class="highlight-text"
+                                    >WCAG-aligned language simplicity</span
+                                >
+                                and suggested layout patterns that supported
+                                step-based user learning.
+                            </p>
+                            <p>
+                                For the
+                                <span class="highlight-text">Events</span> page,
+                                GenAI contributed to improving layout
+                                responsiveness, assisting with the alignment and
+                                spacing of tournament cards. Suggestions focused
+                                on
+                                <span class="highlight-text"
+                                    >maintaining consistent visibility</span
+                                >
+                                across screen sizes and
+                                <span class="highlight-text"
+                                    >enhancing semantic labeling</span
+                                >
+                                for category sections. All layout components
+                                were refined manually to align with the site's
+                                structural and accessibility goals.
+                            </p>
+                            <h3>Challenges and Evaluation Strategy</h3>
+                            <p>
+                                One core challenge was evaluating whether GenAI
+                                suggestions were
+                                <span class="highlight-text"
+                                    >technically appropriate</span
+                                >
+                                for implementation. For instance, when AI was
+                                used to assist with multi-page
+                                <span class="highlight-text"
+                                    >card layout generation</span
+                                >, the initial code often lacked
+                                <span class="highlight-text"
+                                    >responsive behavior</span
+                                >
+                                or missed important structural tags. Each draft
+                                required manual benchmarking against layout
+                                requirements, followed by
+                                <span class="highlight-text"
+                                    >adjustments to DOM compatibility</span
+                                >
+                                and visual alignment.
+                            </p>
+                            <p>
+                                Another recurring issue was the use of
+                                <span class="highlight-text"
+                                    >abstract or generic phrasing</span
+                                >
+                                in AI-generated content. Much of the text lacked
+                                detail or audience-specific relevance. To
+                                resolve this, I consistently reviewed AI outputs
+                                for
+                                <span class="highlight-text"
+                                    >clarity, tone, and specificity</span
+                                >, rewriting or simplifying language where
+                                necessary to improve user understanding.
+                            </p>
+                            <p>
+                                A further limitation was that GenAI responses
+                                often lacked
+                                <span class="highlight-text"
+                                    >logical sequencing</span
+                                >
+                                or internal consistency, especially in more
+                                complex suggestions like CSS animations or form
+                                logic. Some content even included
+                                <span class="highlight-text"
+                                    >fabricated syntax or non-existent
+                                    properties</span
+                                >, which required verification against
+                                documentation or testing in the browser.
+                            </p>
+                            <p>
+                                To manage these challenges, I applied a
+                                consistent evaluation strategy: all AI-generated
+                                content was
+                                <span class="highlight-text"
+                                    >tested, validated, and modified</span
+                                >
+                                to ensure it met functional goals, design
+                                consistency, and accessibility expectations.
+                                This critical process was essential for aligning
+                                the technology with professional standards and
+                                academic integrity.
+                            </p>
+
+                            <p>
+                                The combination of technical support and
+                                editorial refinement allowed more time for
+                                testing, user alignment, and accessibility
+                                review. Overall, AI functioned as a
+                                <em>development partner</em>—delivering base
+                                materials and logic frameworks, which were then
+                                adapted into polished, ethical, and user-focused
+                                outcomes.
+                            </p>
+
+                            <h3>Future Use and Ethical Insight</h3>
+                            <p>
+                                From this project, several insights were gained.
+                                First, GenAI is most powerful when treated as a
+                                <span class="highlight-text"
+                                    >collaborator—not a final authority</span
+                                >. Second, ethical transparency must accompany
+                                AI use, especially in content that interfaces
+                                with users. Lastly, MT and AI need human-led
+                                contextual judgment to ensure alignment with
+                                <span class="highlight-text"
+                                    >accessibility, tone, and inclusive
+                                    values</span
+                                >.
+                            </p>
+                        </div>
+                    </section>
+                </section>
+
+                <section>
+                    <div class="section-subtitle-container">
+                        <h3>Integrity Statement</h3>
+                    </div>
+
+                    <div class="paragraph-container2">
+                        <p>
+                            I affirm that all use of Generative AI and Machine
+                            Translation tools in the creation of this website
+                            adhered strictly to the
+                            <span class="highlight-text"
+                                >GenAI and MT Usage Framework</span
+                            >
+                            and the
+                            <span class="highlight-text"
+                                >principles of academic integrity</span
+                            >
+                            outlined by the University. At no stage were these
+                            tools used to replace original thinking or
+                            misrepresent authorship. All outputs from GenAI and
+                            MT were critically reviewed, modified, and
+                            integrated with full transparency.
+                        </p>
+                        <p>
+                            The work presented is my own, and every decision
+                            reflects a commitment to ethical standards,
+                            responsible use of AI technology, and respect for
+                            user rights.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <div class="glow-divider-bottom"></div>
+        <!-- END: PAGE STRUCTURE -->
+        <!--linking external javacripts-->
+        <script type="module" src="js/main.js"></script>
+    </body>
+</html>
