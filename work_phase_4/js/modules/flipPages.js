@@ -16,7 +16,7 @@ export function initPagination({
 
     // 克隆所有卡片，避免被 innerHTML 清空后失效
     const originalCards = Array.from(document.querySelectorAll(cardSelector));
-    const cards = originalCards.map(card => card.cloneNode(true)); // ✅克隆卡片保留
+    const cards = originalCards.map(card => card.cloneNode(true)); // 克隆卡片保留
 
     if (!container || !prevBtn || !nextBtn || !pageInfo || cards.length === 0) {
         console.warn("分页初始化失败：缺少 DOM 元素或卡片为空");

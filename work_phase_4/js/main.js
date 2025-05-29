@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
         cardsPerPage: 9, // 固定为每页 9 张
     });
 
-    // ✅ 强制重启 .logo-big 的动画
+    //  强制重启 .logo-big 的动画
     const logo = document.querySelector(".logo-big");
     if (logo) {
         logo.style.animation = "none"; // 先移除动画

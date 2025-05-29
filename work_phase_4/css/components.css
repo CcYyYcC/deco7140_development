@@ -1,34 +1,35 @@
-/* Hero Banner Section */
-
+/*  Hero Banner  */
 .hero-banner {
-    position: relative;
-    width: 100%;
-    height: 85vh;
+    position: relative;       
+    width: 100%;              /* 占满整个页面宽度 */
+    height: 85vh;             /* 高度为视口高度的 85% */
 
-    margin-top: -100px;
-    padding-top: 100px;
-    z-index: 0;
+    margin-top: -100px;       /* 向上拉伸，与其他部分重叠 */
+    padding-top: 100px;       /* 补偿拉伸距离，避免内容被遮挡 */
+    z-index: 0;               /* 设置层级，通常位于背景层 */
 }
 
+/*  Hero Banner背景图像 */
 .hero-banner img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    z-index: 0;
+    width: 100%;             
+    height: 100%;             
+    object-fit: cover;        /* 保持图片比例并覆盖容器区域 */
+    display: block;           /* 避免图片下方出现空隙 */
+    z-index: 0;               
     position: relative;
-    opacity: 0; /* 初始透明 */
-    animation: fadeIn 1.8s ease-out forwards;
+    opacity: 0;               /* 初始透明（用于淡入动画） */
+    animation: fadeIn 1.8s ease-out forwards;  /* 应用淡入动画，结束后保持最终状态 */
 }
+
 
 @keyframes fadeIn {
     from {
-        opacity: 0;
-        transform: scale(1.02); /* 可选，轻微缩放增强动感 */
+        opacity: 0;                 /* 初始透明 */
+        transform: scale(1.02);     /* 稍微放大*/
     }
     to {
-        opacity: 1;
-        transform: scale(1);
+        opacity: 1;                 /* 不透明 */
+        transform: scale(1);        /* 恢复正常尺寸 */
     }
 }
 
@@ -115,14 +116,14 @@
 
 /*链接样式*/
 .link {
-    color: var(--link-color) !important; /* 链接蓝色 */
+    color: var(--link-color); /* 链接蓝色 */
     text-decoration: underline;
     transition: color 0.2s ease;
 }
 
-/* 鼠标悬停时变亮一点 */
+/* 鼠标悬停时变暗一点 */
 .link:hover {
-    color: rgb(9, 157, 243); /* DodgerBlue */
+    color:blue; 
 }
 
 /* 用户访问过的链接 */
@@ -132,7 +133,7 @@
 
 /* 键盘聚焦时可见轮廓，提升可访问性 */
 .link:focus {
-    outline: 2px solid var(--link-color) !important;
+    outline: 2px solid var(--link-color);
     outline-offset: 2px;
 }
 
@@ -442,10 +443,10 @@ body::before {
     position: fixed;
     top: 0;
     left: 0;
-    right: 0;       /* ✅ 替代 width: 100vw，防止右侧未遮住 */
-    bottom: 0;      /* ✅ 替代 height: 100vh，确保垂直覆盖 */
+    right: 0;       /*  替代 width: 100vw，防止右侧未遮住 */
+    bottom: 0;      /*  替代 height: 100vh，确保垂直覆盖 */
     background-color: rgba(0, 0, 0, 0.5);
     backdrop-filter: brightness(0.5) blur(2px);
-    z-index: -1;    /* ✅ 确保在背景图之上，内容之下 */
+    z-index: -1;    /* 确保在背景图之上，内容之下 */
     pointer-events: none;
 }

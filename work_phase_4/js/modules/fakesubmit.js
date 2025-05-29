@@ -5,7 +5,7 @@ export function initContactForm() {
     if (!form || !message) return;
 
     form.addEventListener("submit", (e) => {
-        e.preventDefault(); // ❌ 阻止页面刷新
+        e.preventDefault(); // 阻止页面刷新
 
         //  清空所有输入字段
         form.reset();

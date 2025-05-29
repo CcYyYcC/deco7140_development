@@ -1,10 +1,13 @@
 .card-grid {
     display: flex;
-    width: 100%;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 5rem;
+    gap: 2rem;
+
     padding: 1rem;
+    max-width: 1000px;   
+    margin: 0 auto;     /* 使容器居中 */
+    box-sizing: border-box;
 }
 
 
@@ -12,8 +15,10 @@
 
 /* 卡片样式 */
 .feature-card-2 {
-    
-    width: 430px;
+    width: 100%;           
+    max-width: 430px;      
+    box-sizing: border-box;/* 防止 padding 导致超出 */
+    margin: 0 auto;        /*  居中显示 */
     height: 200px;
 
     background: var(--primary-color);
@@ -28,10 +33,6 @@
     justify-content: space-between;
 
     transition: transform 0.3s ease, box-shadow 0.4s ease;
-}
-.feature-card-2:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0 25px 10px rgba(186, 85, 211, 0.6);
 }
 
 
@@ -51,9 +52,10 @@
         margin: 0 auto; /* 居中显示 */
     }
 
-    .feature-card-2 {
-        
-        max-width: 460px;           /* 防止过宽，适配大屏 */
-        min-width: 280px;
+    
+        .feature-card-2 {
+            width: 430px;
+            margin: 0; /* 取消居中，正常排列 */
+        }
     }
-    }
+    

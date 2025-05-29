@@ -32,14 +32,14 @@
 }
 
 /*调整绝对定位容器布局*/
-/* ✅ 小屏幕（< 768px） */
+/*  小屏幕（< 768px） */
 @media (max-width: 767px) {
     .hero-spacer {
         margin-top: clamp(5rem, 42vh, 20rem); /* 小屏更大间距 */
     }
 }
 
-/* ✅ 大屏幕（≥ 768px） */
+/* 0 大屏幕（≥ 768px） */
 @media (min-width: 768px) {
     .hero-spacer {
         margin-top: clamp(1.5rem, 10vh, 6rem); /* 大屏布局更紧凑，间距更小 */
@@ -182,12 +182,12 @@
 }
 @media (max-width: 768px) {
     .paragraph-container {
-        transform: none; /* ✅ 移除平行四边形形变 */
+        transform: none; /* 移除平行四边形形变 */
         padding: 1rem 1.25rem; /* 调整边距以适配小屏 */
     }
 
     .paragraph-container p {
-        transform: none; /* ✅ 移除文字反向倾斜 */
+        transform: none; /*  移除文字反向倾斜 */
         font-size: 0.95rem;
         line-height: 1.5;
     }

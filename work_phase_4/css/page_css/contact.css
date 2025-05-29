@@ -12,7 +12,7 @@
     font-size: 1rem;
     background: #1a1a2e;
     color: #eee;
-    border: 2px solid purple;
+    border: 2px solid var(--accent-color);
     border-radius: 4px;
     width: 100%;
     box-sizing: border-box;
@@ -27,7 +27,7 @@
     background: var(--primary-color);
     color: white;
     padding: 0.75rem 1.5rem;
-    border: 2px solid purple; /* 紫色边框 */
+    border: 2px solid var(--accent-color); /* 紫色边框 */
     border-radius: 0; /* 直角边框 */
     font-size: 1rem;
     text-decoration: none;

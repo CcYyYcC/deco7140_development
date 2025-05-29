@@ -1,7 +1,7 @@
 const postFormData = async (formEl, endpointUrl, customHeaders = {}) => {
     const formData = new FormData(formEl);
 
-    // 🔍 打印调试信息
+    //  打印调试信息
     for (let [key, value] of formData.entries()) {
         console.log(`Submitting ${key}: ${value}`);
     }
@@ -15,7 +15,7 @@ const postFormData = async (formEl, endpointUrl, customHeaders = {}) => {
 
         const data = await response.json();
 
-        // 🔍 打印响应内容
+        // 打印响应内容
         console.log("Server response:", data);
 
         return {

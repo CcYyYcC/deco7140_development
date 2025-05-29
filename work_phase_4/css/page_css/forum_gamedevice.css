@@ -8,7 +8,7 @@
 /* === 发帖表单卡片样式 === */
 .post-create-card {
     background: linear-gradient(0deg, #3d0154, #1e002d);
-    padding: 1.5rem 2.5rem; /* ✅ 左右 padding 保证内部不贴边 */
+    padding: 1.5rem 2.5rem; /*  左右 padding 保证内部不贴边 */
     border-radius: 12px;
     box-shadow: 0 0 15px rgba(128, 0, 128, 0.4);
     margin-bottom: 2rem;
@@ -20,13 +20,13 @@
     width: 100%;
     margin-bottom: 1rem;
     margin-top: 1rem;
-    padding: 0.8rem 1.5rem; /* ✅ 上下 0.8rem，左右 1.5rem */
+    padding: 0.8rem 1.5rem; /*  上下 0.8rem，左右 1.5rem */
     border: 2px solid purple; /* 紫色边框 */
     border-radius: 0px;
     font-size: 1rem;
     background: #1a1a2e; /* 深色背景 */
     color: #eee; /* 浅色文字 */
-    box-sizing: border-box; /* ✅ 确保 padding 不影响宽度计算 */
+    box-sizing: border-box; /*  确保 padding 不影响宽度计算 */
 }
 
 #chat-form textarea {
@@ -133,9 +133,9 @@
     font-size: 1.3rem;
     font-weight: bold;
     color: #f8f8f8;
-    border-bottom: 1px solid #444;  /* ✅ 分割线 */
+    border-bottom: 1px solid #444;  /*  分割线 */
     padding-bottom: 0.4rem;
-    margin-bottom: 0.8rem;          /* ✅ 与正文有间距 */
+    margin-bottom: 0.8rem;          /* 与正文有间距 */
 }
 
 /* 正文样式 */
@@ -232,9 +232,8 @@
         font-size: 1rem;
     }
 
-    /* ✅ 保持帖子左右结构，不修改 .community-card/.post-wrapper/.post-left/.post-right */
-
-    /* ✅ 评论输入垂直排布（可选） */
+    
+    /*  评论输入垂直排布*/
     .comment-form {
         flex-direction: column;
         gap: 0.5rem;
