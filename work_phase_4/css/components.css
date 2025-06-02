@@ -119,6 +119,7 @@
     color: var(--link-color); /* 链接蓝色 */
     text-decoration: underline;
     transition: color 0.2s ease;
+    word-break: break-word;
 }
 
 /* 鼠标悬停时变暗一点 */
