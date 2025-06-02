@@ -224,18 +224,19 @@
                                 >usability, privacy, and community values</span
                             >.
                         </p>
-                    
+
                         <h3>
                             <strong>Accessibility Design Principles</strong>
                         </h3>
                         <p>
                             WCAG 2.2 standards informed layout, navigation, and
                             interaction design. Key implementations included
-                            keyboard operability, readable contrast ratios,
-                            consistent focus states, and semantic HTML
-                            structure. These ensured the site is accessible to
-                            users with vision impairments, motor limitations, or
-                            those navigating without a mouse.
+                            readable contrast ratios, consistent focus states,
+                            semantic HTML structure, and clear labelling of
+                            functional regions using ARIA landmarks. These
+                            ensured the site is accessible to users with vision
+                            impairments, motor limitations, or those using
+                            screen readers.
                         </p>
                         <p>
                             Clear iconography and tiered content (e.g., beginner
@@ -244,10 +245,16 @@
                             Content readability was improved through simple
                             language, short sentences, and intuitive
                             grouping—all mapped to guidelines such as
-                            <strong>3.1.5 Reading Level</strong> and
-                            <strong>2.4.6 Headings and Labels</strong>.
+
+                            <span class="highlight-text"
+                                >3.1.5 Reading Level</span
+                            >
+                            and
+                            <span class="highlight-text"
+                                >2.4.6 Headings and Labels</span
+                            >.
                         </p>
-                    
+
                         <h3>
                             <strong
                                 >Ethical Evaluation of Plugin
@@ -283,7 +290,7 @@
                             >
                             by surveillance-like features (ACS 1.1).
                         </p>
-                    
+
                         <h3>
                             <strong>Ethical Implementation Strategy</strong>
                         </h3>
@@ -311,7 +318,7 @@
                                 alignment with ethical expectations.
                             </li>
                         </ul>
-                    
+
                         <h3>
                             <strong
                                 >Balancing Client Expectations and User
@@ -354,7 +361,7 @@
                             modifications remained consistent with the site's
                             core objectives and design intent.
                         </p>
-                    
+
                         <h3>Navigation Bar and Layout Adjustments</h3>
                         <p>
                             The color scheme of the
@@ -380,7 +387,7 @@
                             >. This redesigned component was applied
                             consistently across all major pages.
                         </p>
-                    
+
                         <h3>Contact Page Enhancements</h3>
                         <p>
                             The
@@ -392,7 +399,7 @@
                             communication quality while reinforcing a more
                             professional and complete interface.
                         </p>
-                    
+
                         <h3>Rank Page Card Structure</h3>
                         <p>
                             On the rank page, action buttons were
@@ -406,7 +413,7 @@
                             >
                             that aligns visually with the rest of the site.
                         </p>
-                    
+
                         <h3>Mobile Responsiveness Revisions</h3>
                         <p>
                             On small screens, the
@@ -421,7 +428,7 @@
                                 image</span
                             >.
                         </p>
-                    
+
                         <h3>Forum Page Simplification</h3>
                         <p>
                             The forum system was simplified by combining
@@ -444,7 +451,7 @@
                             <span class="highlight-text">purple</span> to better
                             align with the overall visual theme.
                         </p>
-                    
+
                         <h3>Button State Visuals</h3>
                         <p>
                             Functional buttons were refined to appear
@@ -475,7 +482,7 @@
                             functionality, and visual polish across both desktop
                             and mobile views.
                         </p>
-                    
+
                         <h3>Pagination Functionality</h3>
                         <p>
                             Implementing a
@@ -494,7 +501,7 @@
                             DOM manipulation and consistent event binding to
                             render dynamic content across pages.
                         </p>
-                    
+
                         <h3>Navigation Button Overlay and Positioning</h3>
                         <p>
                             Another challenge was the integration of
@@ -512,7 +519,7 @@
                             alignment without disturbing page flow or
                             responsiveness.
                         </p>
-                    
+
                         <h3>Animated Logo Enhancement</h3>
                         <p>
                             To enhance the site's branding and visual dynamics,
@@ -526,7 +533,7 @@
                             animation that reinforced the arcade theme without
                             being distracting.
                         </p>
-                    
+
                         <p>
                             Embedding external video resources within a
                             scrollable layout presented a challenge, especially
@@ -560,16 +567,40 @@
                             checkpoints including proper semantic structure, alt
                             text usage, and heading hierarchy.
                         </p>
-                        <img
-                            src="assets/screenshots/accessibility_audit.png"
-                            alt="Accessibility Audit Screenshot"
-                            style="
-                                width: 100%;
-                                max-width: 600px;
-                                margin: 1rem 0;
-                                border: 2px solid var(--accent-color);
-                            "
-                        />
+                        <!-- gallery of access check img -->
+                        <section class="gallery m-t-3">
+                            <img
+                                src="assets/access_img/homepage_check.png"
+                                alt="Accessibility for homepage"
+                            />
+                            <img
+                                src="assets/access_img/about_check.png"
+                                alt="Accessibility for about"
+                            />
+                            <img
+                                src="assets/access_img/contact_check.png"
+                                alt="Accessibility for contac1"
+                            />
+
+                            <img
+                                src="assets/access_img/rank_check.png"
+                                alt="Accessibility for rank"
+                            />
+
+                            <img
+                                src="assets/access_img/howtoplay_check.png"
+                                alt="Accessibility for tutorial"
+                            />
+
+                            <img
+                                src="assets/access_img/forum_check.png"
+                                alt="Accessibility for forum"
+                            />
+                            <img
+                                src="assets/access_img/forum_community_check.png"
+                                alt="Accessibility for a community page"
+                            />
+                        </section>
                         <p>
                             These outcomes reinforced confidence in the
                             website's usability for all users, including those
@@ -577,6 +608,16 @@
                         </p>
                     </div>
                 </section>
+
+                <!-- Large Image Viewer -->
+                <aside class="viewer" id="viewer" aria-hidden="true">
+                    <button id="close-viewer" aria-label="Close image viewer">
+                        ✖
+                    </button>
+                    <img id="viewer-img" src="" alt="" />
+                    <p id="viewer-caption"></p>
+                </aside>
+
                 <!--github-->
                 <section>
                     <div class="section-subtitle-container">
@@ -606,5 +647,6 @@
         <!-- END: PAGE STRUCTURE -->
         <!--linking external javacripts-->
         <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/implementation.js"></script>
     </body>
 </html>

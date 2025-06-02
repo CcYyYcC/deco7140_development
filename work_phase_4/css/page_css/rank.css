@@ -87,10 +87,10 @@
     text-shadow: 0 0 6px var(--accent-color);
 }
 
-/* ✅ 按钮组 */
+/*  按钮组 */
 .rank-btn-group {
     display: flex;
-    justify-content: center;        /* ✅ 居中 */
+    justify-content: center;        /* 居中 */
     width: 100%;
     margin-top: 1rem;
     margin-bottom: 1rem;
@@ -121,13 +121,13 @@
 
 
 
-/* ✅ 卡片内容区域（右侧文字） */
+/*  卡片内容区域（右侧文字） */
 .rank-content {
     flex-grow: 1;
     overflow: hidden;
 }
 
-/* ✅ 卡片标题 */
+/*  卡片标题 */
 .rank-title {
     font-weight: bold;
     font-size: 1rem;
@@ -137,7 +137,7 @@
     text-overflow: ellipsis;
 }
 
-/* ✅ 卡片描述内容 */
+/*  卡片描述内容 */
 .rank-description {
     font-size: 0.8rem;
     opacity: 0.9;
@@ -154,36 +154,36 @@
 
 
 @media (max-width: 600px) {
-    /* ✅ 卡片容器：垂直排列并居中 */
+    /*垂直排列并居中 */
     .rank-cards-container {
         width: 100%;
         flex-direction: column;
-        align-items: center;        /* ✅ 中心对齐所有卡片 */
-        padding: 0 1rem;              /* ✅ 整体左右保留边距 */
+        align-items: center;        /*  中心对齐所有卡片 */
+        padding: 0 1rem;              /*  整体左右保留边距 */
     }
 
-    /* ✅ 每张卡片样式 */
+    /*每张卡片样式 */
     .rank-card {
         flex: 0 1 auto;
         max-width: 100%;
         width: 90%;                 
         flex-direction: column;
-        align-items: center;        /* ✅ 内容居中对齐 */
+        align-items: center;        /*  内容居中对齐 */
         padding: 1rem;
-        margin-bottom: 1.2rem;      /* ✅ 卡片之间间距 */
+        margin-bottom: 1.2rem;      /* 卡片之间间距 */
     }
 
-    /* ✅ VS 图标缩小 */
+    /* VS 图标缩小 */
     .rank-icon img {
         width: 40px;
         height: 40px;
     }
 
-    /* ✅ 内容区域宽度适中，文本居中 */
+    /* 内容区域宽度适中，文本居中 */
     .rank-content {
         margin-top: 0.5rem;
         width: 100%;
-        text-align: center;         /* ✅ 文本居中 */
+        text-align: center;         /* 文本居中 */
     }
 
     .rank-title {
@@ -197,14 +197,14 @@
         white-space: normal;
     }
 
-    /* ✅ 按钮组也居中显示 */
+    /* 居中显示 */
     .rank-btn-group {
-        justify-content: center;    /* ✅ 水平居中按钮 */
+        justify-content: center;    /* 水平居中按钮 */
     }
 }
 
 
-/* ✅ 分页控制区域（不要改 ID） */
+/* 分页控制区域*/
 .pagination-controls {
     display: flex;
     justify-content: center;
@@ -213,7 +213,7 @@
     margin-top: 2rem;
 }
 
-/* ✅ 分页按钮样式 */
+/* 分页按钮样式 */
 .pagination-controls button {
     background: none;
     border: none;
@@ -229,7 +229,7 @@
     letter-spacing: 0.5px;
 }
 
-/* ✅ 悬停状态 */
+/* 悬停状态 */
 .pagination-controls button:hover {
     transform: scale(1.2);
     text-shadow:
@@ -238,7 +238,7 @@
     opacity: 0.95;
 }
 
-/* ✅ 按下状态 */
+/* 按下状态 */
 .pagination-controls button:active {
     transform: scale(0.95);
     text-shadow:
@@ -247,7 +247,7 @@
     opacity: 0.95;
 }
 
-/* ✅ 禁用状态 */
+/* 禁用状态 */
 .pagination-controls button:disabled {
     opacity: 0.4;
     text-shadow: none;

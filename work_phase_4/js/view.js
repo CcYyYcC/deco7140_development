@@ -50,12 +50,14 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
 
                         <!-- 评论输入表单（模拟回复） -->
-                        <form class="comment-form" id="comment-form-${index}">
+                        <form class="comment-form" id="comment-form-${index}" aria-label="Reply form for post ${index + 1}">
+
                             <input
                                 type="text"
                                 name="comment"
                                 placeholder="Write a reply..."
                                 required
+                                aria-label="reply"
                             />
                             <button type="submit">Reply</button>
                             <div class="comment-feedback" id="comment-feedback-${index}"></div>

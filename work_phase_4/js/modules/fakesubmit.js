@@ -14,3 +14,4 @@ export function initContactForm() {
         message.textContent = "Thank you for your feedback.";
     });
 }
+
